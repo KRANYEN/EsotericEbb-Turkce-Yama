@@ -1,0 +1,105 @@
+ID,TR
+FEAT_LONE_STR,Yalnız Ruhban
+FEAT_MEMORIZER_INT,Ezber Ustası
+FEAT_COMPANY_CHA,Candan Yoldaşlık
+FEAT_PARANOIA_DEX,Bulaşıcı Paranoya
+FEAT_SURVIVAL_CON,En Uygun Olanın Hayatta Kalması
+FEAT_EYE_CHA,Ortamı Okumak
+FEAT_LUCK_CHA,Budalanın Şansı
+FEAT_MUSH_DEX,Zindan Refleksleri
+FEAT_PROF_STR,Profesyonel Ruhban
+FEAT_BALANCE_INT,Eğri Ama Dengeli Çan
+FEAT_BELLY_CON,Ruhun Karanlık Karnı
+FEAT_HJARTA_WIS,Hjârtat Mitt
+FEAT_MAN_STR,İyi Bir Adam
+FEAT_FRAGILE_DEX,Kırılgan Ölümsüzlük
+FEAT_DREAM_INT,İmparatorluk Rüyası
+FEAT_LIE_CHA,Güzel Yalan
+FEAT_NAT_STR,Milliyetçi
+FEAT_FRE_DEX,Hürgezer
+FEAT_AZG_WIS,Azgalcı
+FEAT_ARC_INT,Arkanist
+FEAT_AGR_CON,Tarımcı
+FEAT_APO_CHA,Apolitik
+FEAT_MONEY_DEX,Para Konuşur
+FEAT_SPIRIT_WIS,Azgalcı Ruh
+FEAT_FEMI_WIS,Güzel Leydi
+FEAT_MASC_STR,Müstakbel Patrik
+FEAT_PRINT_INT,Kitle İletişim Propagandası
+FEAT_UNITY_WIS,İnsan-Cüce Birliği
+FEAT_ENDURE_CON,Azgalcı Tahammül
+FEAT_DEFEND_STR,Şehri Savun
+FEAT_TRUE_DEX,Hakiki Norvikli
+FEAT_MIGHT_CON,Leviathan Aygıtı
+FEAT_FORCE_STR,Durdurulamaz Kuvvet
+FEAT_HAND_DEX,Görünmez El
+FEAT_OBJECT_CHA,Sarsılmaz Nesne
+FEAT_VOICE_STR,Tanrının Sesi
+FEAT_STRING_INT,Tel Ustası
+FEAT_PATRON_CHA,Temas Eden Hami
+FEAT_LICH_INT,Neredeyse Lichlik
+FEAT_NEURO_WIS,Ezoterik Nevrotiklik
+FEAT_BLOOD_CON,Kan Büyüsü
+FEAT_CLERIC_STR,O Ruhban
+FEAT_ROGUE_DEX,Hıyar Düzenbaz
+FEAT_WIZARD_INT,Tanrı-İmparator Büyücü
+FEAT_BARB_CON,Askanii Barbar
+FEAT_BARD_CHA,Bilgi Peşindeki Ozan
+FEAT_DRUID_WIS,Mahallenin Dost Canlısı Druidi
+FEAT_LEYLINE_CHA,Ley Hattı Çengeli
+FEAT_MILL_CON,Binyılların Muhafızı
+FEAT_TINGLE_WIS,Olumlu Karıncalanma
+FEAT_SCRIBBLE_INT,Kenarlara Karala
+FEAT_DEM_DEX,Demokratik Haberci
+FEAT_LONE_STR_DESC,"Kısa Dinlenmenin başında, bitkinlik seviyen kadar fazladan iyileşirsin."
+FEAT_MEMORIZER_INT_DESC,Kısa Dinlenmende bir yerine iki rastgele Büyü Yuvası yenilenir.
+FEAT_COMPANY_CHA_DESC,Kısa Dinlenmelerde Can Zarını her zaman avantajla at. Snell de inisiyatif zarlarında ek uzmanlık kazanır.
+FEAT_PARANOIA_DEX_DESC,İnisiyatif zarlarında avantaj.
+FEAT_SURVIVAL_CON_DESC,Ölüm Kurtulma Zarında avantaj.
+FEAT_EYE_CHA_DESC,Gözlem zarlarında avantaj.
+FEAT_LUCK_CHA_DESC,Doğal 1 attığında d20'yi yeniden at ve 1d4 hasar al. Yeni sonuç da doğal 1 ise bu işlemi tekrarla. Bu hasar seni 1 HP'nin altına düşüremez.
+FEAT_MUSH_DEX_DESC,10 veya altı attığında zara ek uzmanlık ekle.
+FEAT_PROF_STR_DESC,Kritik başarısızlığa uğrayamazsın. (Doğal 1 attığında bu otomatik başarısızlık sayılmaz.)
+FEAT_BALANCE_INT_DESC,Herhangi bir d20 atıldığında Jor'un Telleri sonucun 10'a yaklaşmasını sağlar. Kritik sonuç ihtimali azalır.
+FEAT_BELLY_CON_DESC,Can Puanı %50'nin altındayken tüm hasarlara karşı Direnç.
+FEAT_HJARTA_WIS_DESC,Her bitkinlik seviyesi her d20 zarına -1 yerine +1 verir.
+FEAT_MAN_STR_DESC,Bir ölüm kurtulma zarından sağ çıktığında 1d20 HP ile ayağa kalkarsın.
+FEAT_FRAGILE_DEX_DESC,Ölüm Kurtulma Zarı atmazsın. 1 HP'nin üzerindeyken seni 0'a düşürecek bir hasar alırsan 1'de kalırsın. 1 HP'deyken herhangi bir hasar alırsan ölürsün.
+FEAT_DREAM_INT_DESC,Zekâsı senden düşük biriyle konuşurken tüm d20 zarlarında ek uzmanlık kazan.
+FEAT_LIE_CHA_DESC,Canın tamken ve bitkinlik seviyen 0 iken tüm d20 zarlarında avantaj kazan.
+FEAT_NAT_STR_DESC,İnsanlarla konuşurken zarlarda ek uzmanlık.
+FEAT_FRE_DEX_DESC,Tüm alışverişlerde fazladan %10 indirim kazan.
+FEAT_AZG_WIS_DESC,"Her hasar aldığında gizli, üç adımlı bir sayaçta bir adım ilerlersin. Birinci adımda bir 'tez' d20 zarı atılır. İkinci adımda, aldığın hasar 'tez' zarından yüksekse bir 'antitez' d4 zarı atılır. Üçüncü adımda aldığın hasar ya 1 azalır ya da, ikinci adımda atıldıysa, 'antitez' zarı kadar azalır. Her nasılsa bu da 'sentez' oluyor. Bir sonraki hasar alışında birinci adıma dönersin."
+FEAT_ARC_INT_DESC,Herhangi bir seviyedeki son Büyü Yuvanı harcadığında 1d100 atarsın. Sonuç doğal Zekâ puanından düşükse o Büyü Yuvası geri gelir.
+FEAT_AGR_CON_DESC,Yiyecek topladığında 1d20 atarsın. 16 veya üstü gelirse fazladan bir yiyecek kazanırsın.
+FEAT_APO_CHA_DESC,Zarlardaki uzmanlık bonusunu 1 artırır. Herhangi bir seçim gününde bu miktar 10'a çıkar.
+FEAT_MONEY_DEX_DESC,Para topladığında %50 fazla para al.
+FEAT_SPIRIT_WIS_DESC,Geçen her saat 1 Can Puanı yenile.
+FEAT_FEMI_WIS_DESC,Kadınsı karakterlerle konuşurken zarlarda ek uzmanlık.
+FEAT_MASC_STR_DESC,Erkeksi karakterlerle konuşurken zarlarda ek uzmanlık.
+FEAT_PRINT_INT_DESC,"Kuşanılan metinlerin yetenek puanı değiştiricilerini etkiler. Olumlu değiştiriciler +1, olumsuz değiştiriciler -1 alır."
+FEAT_UNITY_WIS_DESC,Canın tamken hasar aldığında o hasarın zarları dezavantajla atılır.
+FEAT_ENDURE_CON_DESC,Bitkin geçirdiğin her 3 saat için 1 bitkinlik seviyesi kaybedersin.
+FEAT_DEFEND_STR_DESC,"Kuşanılan miğferlerin yetenek puanı değiştiricilerini etkiler. Olumlu değiştiriciler +1, olumsuz değiştiriciler -1 alır."
+FEAT_TRUE_DEX_DESC,"Güç, Çeviklik puanından yüksekse inisiyatif zarını Güçle at."
+FEAT_MIGHT_CON_DESC,Düşmanlar inisiyatif zarını her zaman dezavantajla atar.
+FEAT_FORCE_STR_DESC,"Kuşanılan silahların yetenek puanı değiştiricilerini etkiler. Olumlu değiştiriciler +1, olumsuz değiştiriciler -1 alır."
+FEAT_HAND_DEX_DESC,Tüm aşırma zarlarında avantaj.
+FEAT_OBJECT_CHA_DESC,Çeviklik değiştiricin de dükkânlardaki pazarlık indirimine eklenir ve Karizmayla birlikte toplanır.
+FEAT_VOICE_STR_DESC,"Her d20 attığında gizli bir d20 daha atılır. O zar seninkiyle aynı gelirse kritik başarı elde edersin. İkisi de doğal 20 gelirse tüm Can Puanını geri kazanırsın, harcadığın her Büyü Yuvası geri gelir, tüm bitkinlik seviyelerini kaybedersin ve 1d4 saniyeliğine gerçekten mutlu olursun."
+FEAT_STRING_INT_DESC,Sahip olduğun her Büyü Yuvası seviyesi için bir ek maksimum Büyü Yuvası kazanırsın.
+FEAT_PATRON_CHA_DESC,0'a düşmene yol açacak hasar alırsan gizemli bir güç seni korur. Bu olursa hasar almazsın ve bir 1. seviye Büyü Yuvası kaybedersin. Hiç 1. seviye Büyü Yuvan yoksa bu gerçekleşmez.
+FEAT_LICH_INT_DESC,En sevdiğin solgun adamdan ilham alarak artık iyileşmeden can kazanmazsın. Ayrıca her tür hasara karşı dokunulmaz olursun. Herhangi türde bir hasar aldığında her zaman bir bitkinlik seviyesi kazanırsın. Tek bir kaynaktan 6 HP'den fazla iyileştiğinde bir bitkinlik seviyesi kaybedersin.
+FEAT_NEURO_WIS_DESC,"JOR KIRIKLARIN hiç kalmadığında, diyalog seçeneklerinin kilidini bunun yerine Can Puanı harcayarak açabilirsin. Bedel 1 HP ile başlar ve her kullandığında iki katına çıkar. Bedel Uzun Dinlenmede sıfırlanır."
+FEAT_BLOOD_CON_DESC,"Hiç Büyü Yuvası kalmadığında büyüleri bunun yerine Can Puanıyla yapabilirsin. Bedel, Büyü Yuvası seviyesi kadar HP ile başlar ve bu etkiyi kaç kez etkinleştirdiğinle çarpılır. Bedel Uzun Dinlenmede sıfırlanır."
+FEAT_CLERIC_STR_DESC,"İyileştirme büyülerin ek bir uzmanlık kadar artar. Daha yüksekse, iyileştirmelerin Bilgelik değiştiricin yerine Güç değiştiricinle de artırılabilir."
+FEAT_ROGUE_DEX_DESC,Her Aşırma zarının DC değeri fazladan bir Uzmanlık kadar düşer.
+FEAT_WIZARD_INT_DESC,Hazırlayabileceğin büyü sayısı ek bir uzmanlık kadar artar. Hedeflerin attığı Kurtulma Zarları da dezavantajla atılır.
+FEAT_BARB_CON_DESC,Can Puanı %25 veya altındayken tüm zarlara ek uzmanlık ekle.
+FEAT_BARD_CHA_DESC,Gözlem zarların ek uzmanlıkla atılır. Ayrıca flört zarlarındaki DC'ler uzmanlık bonusun kadar düşer.
+FEAT_DRUID_WIS_DESC,"Doğal yaşam alanlarındayken zarlarda ek uzmanlık. Buna açık alanlar, bitki basmış alanlar ve mağaralar dahildir."
+FEAT_LEYLINE_CHA_DESC,"BİBLOLARIN yetenek puanı değiştiricilerini etkiler. Olumlu değiştiriciler +1, olumsuz değiştiriciler -1 alır."
+FEAT_MILL_CON_DESC,"İksirlerin etkileri iki katına çıkar. Yetenek Puanı artışlarında bu, yalnızca bir türden içtiğin ilk iksiri etkiler."
+FEAT_TINGLE_WIS_DESC,İyileştirme büyüleri normalin iki katı zarla atılır.
+FEAT_SCRIBBLE_INT_DESC,Hazırlayabileceğin büyü sayısı hesaplanırken Ruhban seviyen iki katı sayılır.
+FEAT_DEM_DEX_DESC,Birine seçimde kime oy vereceğini her sorduğunda 1d4 Can Puanı geri kazanırsın.

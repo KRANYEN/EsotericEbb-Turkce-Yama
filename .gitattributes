@@ -1,0 +1,4 @@
+# Oyunun okuduğu CSV dosyaları bayt bayt korunur (CRLF satır sonu, BOM yok)
+*.csv -text
+*.jpg binary
+*.png binary

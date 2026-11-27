@@ -1,0 +1,410 @@
+ID,Speaker,TR
+BG_AKZEL_5,,Arkeolog
+BG_ALFOZ_3,,Ustabaşı
+BG_ARN_1,,Çocuk İşçi
+BG_AVIK_1,,Proletarya
+BG_BOND_15,,Yarı-Lich
+BG_BORGO_13,,Paladin
+BG_BRAXO_2,,Kâtip
+BG_BRR_4,,Korucu
+BG_CHAMAR_2,,Ruhban
+BG_DARROW_3,,Sikke Lordu
+BG_DRUMMER_1,,Girişimci
+BG_CRATE_1,,Girişimci...? Ne?
+BG_ETTIR_10,,Melek
+BG_EVER_18,,Trifler
+BG_FREY_5,,Soylu
+BG_GORM_12,,Paladin
+BG_GOUR_9,,Ayaz Trolü
+BG_ISK_16,,Büyücü
+BG_IVCX_15,,Çürümüş Solar
+BG_JEHANNE_1,,Fabrika İşçisi
+BG_KRAAID_11,,Barbar
+BG_KULL_7,,Koruyucu
+BG_LISA_6,,Cadıcık
+BG_MASKED_5,,Suikastçı
+BG_MERI_6,,Yazar
+BG_MISKA_17,,Kabile Reisi
+BG_MODISSA_2,,Yazar
+BG_MOONGORE_3,,Savaşçı
+BG_NEARLY_1,,Ozan
+BG_NESSAN_6,,Druid
+BG_OLZIS_14,,Ginosfenks
+BG_OST_9,,Düzenbaz
+BG_OYU_2,,"Girişimci
+"
+BG_PINJA_2,,Sihirbaz
+BG_RAZZ_8,,Korucu
+BG_RIX_3,,"Girişimci
+"
+BG_ROLLO_1,,İşsiz
+BG_SHEN_1,,Bilgin
+BG_SIMII_2,,Fabrika İşçisi
+BG_SMARTER_1,,Düzenbaz
+BG_SNELL_3,,Düzenbaz
+BG_SNURRE_4,,Bilgin
+BG_STEN_1,,"İşsiz
+"
+BG_THAL_3,,Girişimci
+BG_TOLI_1,,"İşsiz
+"
+BG_UNMASKED_5,,Efsuncu
+BG_URTH_20,,Ruhban
+BG_NISSE_1,,"İşsiz
+"
+BG_VIIRA_4,,Savaşçı
+BG_VISKEN_17,,Girişimci
+BG_XERBA_1,,Hizmet Sektörü Çalışanı
+IP_AKZEL_5_DEX,DEX,"İşte bu, feodal düzenin dördüncü sütunu. Mağara kurcalayan, derinlere dalan, kazan, dolaşan, has kanlı bir <i>MACERACI</i>."
+IP_AKZEL_10,DEX,Akzel zamanında bir sürü boktan şey görmüş olsa da parlayan gözlerini hâlâ bir sonraki ödüle dikmiş - patika hayatının gerçek ödülüne - bir <i>hazine yığınına</i>.
+IP_AKZEL_15,DEX,"Bir gün bulacak, bir gün. Ama bugün değil. Belki onu yeniden görürsün? Kimi kandırıyorsun, elbette göreceksin."
+IP_AKZEL_20,DEX,"Alt Şehir'deki uzmanlığı boşuna değil. Onu yakın tut. Bir gün serbest zindan taramacılığı işine girmek istersen çok işine yarar. Cidden, bunda bir sürü para var!"
+IP_ALFOZ_5_CON,CON,"İdeallerinin ardında içgüdüsüyle duruyor, başka pek bir şeyle değil."
+IP_ALFOZ_10,CON,Biraz üstüne gidersen saygısını kazanırsın. Onun yolu bu.
+IP_ALFOZ_15,CON,Alfoz ayrıcalıklı olduğunu biliyor. Bundan nefret ediyor. İdeali kanıyla çatışıyor.
+IP_ALFOZ_20,CON,Özünde şan için savaşıyor. Yüreğini empati ateşlemiyor. Hayranlık ve EFSANE kazanmak istiyor.
+IP_ARN_5_DEX,DEX,Çocuk kıçını yırtıyor. Ekmeğini kazanıyor! Hafta sonu isteğe bağlı okula da gidiyor olmalı.
+IP_ARN_10,DEX,Bu tavırla hayatta çok yol alır. Ama kıçının altındaki o ateşi şiddetli bir şey yakmış olmalı.
+IP_ARN_15,DEX,Tedirgin biri. Hayatta kalmayı bilen. Kendi başının çaresine bakmaya alışmış çocuk türünden.
+IP_ARN_20,DEX,"Korkusunu anlıyorsun. Çocuk babası gibi bitmek istemiyor - zamanın, mekânın ve şehrin unuttuğu biri olarak."
+IP_ARN_25,DEX,Yas tutuyor. Ama kardeşi için kendini toparlıyor. İkisinin de bununla başa çıkma yolları var. Arn büyüyünce harika bir kapitalist olacak.
+IP_AVIK_5_CON,CON,Bir herif. Cüce. Ortalama boy. Toplu. Ayağı yere basan. Duygularına sadık. Makul ölçüde zeki. Rahat. <i>Havalı</i>. Hayvanlara iyi. Başka pek bir şey yok.
+IP_AVIK_12,CON,"Kader Tellerinden doğmuş - Sönüş Çağı'nın kalıntısı tiranlar adımına gülümsüyor. Çok, çok, çok tuhaf bir sebeple. Bu cücenin eline kaderi taşa kazınmış bir nesne verilse, kendiliğinden <shake>YIRTIKLAR</shake> yaratabilir. Kaos. Çılgınlık. Zarı yeniden atmak için yeni bir şans."
+IP_AVIK_20,CON,O <i>işçi sınıfının</i> ta kendisi. İyi bir Azgalcı piyade. Sadık bir işçi. Maaşı verimlilik düzeyine yetişsin diye zam hak eden türden bir adam.
+IP_BOND_2,CON,Bir yarı-lich.
+IP_BOND_8_INT,INT,"Deli bir yarı-lich. Zihni onlarca yıl önce paramparça olmuş. Yine de davranışı (ve aşağıda nispeten istikrarlı bir durumda var olabilmesi), ya deliliğinin henüz tam yerleşmediğini ya da birinin onu güttüğünü gösteriyor. Belki de yukarıdaki solgun adam?"
+IP_BOND_12,INT,"Onu nasıl memnun edeceğini anlıyorsun. EGOSU neredeyse bedeninin minikliği kadar büyük ve üstünlük hissine aç. Aslında, aşağılanmaya katlanabilirsen epey iyi bir öğretmen."
+IP_BOND_18,INT,"Bu kafatası, Sönüş Çağı'nın en büyük ejderhalarından bile daha çok Ezoterik Olay, tarihî savaş ve küresel güç değişimi görmüş. İyi tarafında kal, ileride burada harika bir bilgi kaynağın olur."
+IP_BORGO_2_STR,STR,Bu gerçek bir savaşçı.
+IP_BORGO_9,STR,"Görevde değil. Ama o görev her neyse, ebedî."
+IP_BORGO_16,STR,Bu kara şövalye seni bir dal gibi kırabilir. Yine de kırmayacak. Bir emirle bağlı - ama bu neden seni etkilemiyor?
+IP_BORGO_21,STR,"Bir adam değil. Cisimli bile değil. Bu, sessiz ama çığlık atan, bu âlemin karanlığının köleliğe zorladığı bir hortlak. Böyle koşullarda kendini kontrol etmenin tarif edilemez bir erkekliği var."
+IP_BRAXO_6_STR,STR,Şaşırtıcı biçimde memnun. Çalışkan.
+IP_BRAXO_10,STR,"Mevcut rejimin sürmesinde çıkarı var. Şeytanlar eskiden şehre yalnızca çalışma vizesiyle alınırdı, yani onlarca yıl hizmet etmiş olabilir."
+IP_BRAXO_15,STR,"Nedense bu şeytanın, bu şehirdeki insan olmayanlara karşı seve seve toplu bir soykırım düzenleyeceğini biliyorsun."
+IP_BRAXO_18,STR,Bu sıradan bir imp değil. Boyu ve konumu eski bir rütbeye işaret ediyor. Büyük bir Şeytan mı? Nasıl bir oyun oynuyor?
+IP_BRAXO_24,STR,Braxo. Şehrin üst kademeleri için çalışıyor ve senin duyabileceğinden fazlasını biliyor. Minik biçim bir kolaylık. Onu dostun olarak tut. İşine yarayacak.
+IP_BRR_2_WIS,WIS,<i>Brrr.</i>
+IP_BRR_4,WIS,Yaydığı titreşimler onun dili. Büyüyle daha iyi iletişim kurabilirsin.
+IP_BRR_12,WIS,"Bu, yerin daha derin yarıklarının bir gözcüsü. Buzlu öfkenin dehşetlerine göz kulak olmakla görevli bir yaratık."
+IP_BRR_14,WIS,<i>Brrr</i>.
+IP_BRR_17,WIS,Belki halkının gelecekteki bir elçisi. Ona saygıyla davran.
+IP_CHAMAR_9_STR,STR,Kutsal Dağ'ın bir takipçisi. Divinii Torum'un.
+IP_CHAMAR_12,STR,Senden nefret ediyor. Tamamen kan kökenin yüzünden. Ya da belki başka bir şey var...
+IP_CHAMAR_19,STR,"Ah. Elbette. Nefret ettiği sen değilsin. Kendinden nefret ediyor. Kendisinin insan yanından. Onu şanlı, altın göksel efendilerinin altına yerleştiren kısımdan. O insanlığı koparabilseydi bir anda yapardı, hem de yalnızca Koro'yu duymanın zayıf bir ihtimali için."
+IP_CHAMAR_23,STR,"Sadık bir hizmetkârın peçesinin ötesinde bir de entrika katmanı var. Evet, bu kadın güç karşısında diz çökmekten çok, hiyerarşiden elinden geldiğince çok şey kapmayı amaçlıyor. Ne ilginç bir kadın."
+IP_DARROW_5_CHA,CHA,İşte karşında. Norvik'in Sikke Lordu ve Tolstad Kaymakamı.
+IP_DARROW_10,CHA,"O gülümseme elbette bir maske. Yirmi yıllık meslek hayatı boyunca titizlikle çalışılmış bir ifade taklidi. Alanında uzman, alanı da siyaset."
+IP_DARROW_15,CHA,"Sana ancak ona bir tazı gibi sadakatle hizmet edersen saygı duyar, ya da... yetkin ve acımasız olduğunu kanıtlarsan. Budalalara ayıracak vakti yok. Ama onun kalibresinde bir adam, yeteneği yüzüne havlarken fark etmezse gücünü koruyamaz."
+IP_DARROW_20,CHA,"Makamını genç yaşta babasından devraldı. Nicholas bunu bütün hayatı boyunca yapıyor ve iyi yapıyor. En iyilerden. Tek sorun, bir kaymakam rolünde iyiysen, bununla bağlantılı bir sürü kötü niyetli, yasa dışı işte de iyisindir."
+IP_DRUMMER_2_DEX,DEX,"Sadece bir sandık, değil mi? Peki şu ritmik güm güm sesi ne?"
+IP_DRUMMER_6,DEX,Dalga geçiyorsun. Kuş aslında - çay dükkânı sahibi - o... hadi ama. Cidden mi?
+IP_DRUMMER_12,DEX,"Bu, uygulandığını gördüğün en saçma, en ahmakça ve düpedüz aptalca plan olmalı. Haftalarca yemeksiz susuz hayatta kalabilen şu kuş halkından biri olsa bile."
+IP_DRUMMER_15,DEX,"Tamam, dinle. Bu kuş sandığın içinde ve onu açtığında seni bir sorgu bekliyor. O yüzden hazır ol. Lafla sıyrılmaya çalışacak ama bunu dert etme. Sadece sana asıl gerçeği söylemesini sağlamaya odaklan. Sert ya da yumuşak, fark etmez."
+IP_ETTIR_5_STR,STR,Soğuk. Sert. Şanlı.
+IP_ETTIR_10,STR,Emirlere uyuyor. Sonsuz doyum sağlayan türden emirlere.
+IP_ETTIR_15,STR,"Varlığında bir hüzün var. Kırık kanatlar, daha aşağı varlıkların arasında sıkışmış. Ne arıyor?"
+IP_ETTIR_20,STR,Bir melek düştüğünde var olmayı bırakır. Dönüşür. Bu yaratık kurtuluş ya da özgürlük aramıyor. Amaç arıyor.
+IP_ETTIR_25,STR,"Ettir'in burada olmasına gerek yok. Bir şey onu dünyaya bağlıyor. Norvik'e. Ve bu ezoterik değil. Sözcüğün hiçbir anlamında.
+
+
+Zor bir varoluş olmalı. Onun gibi dünyalar arasında yaşamak. Belki bir gün onun sözlerini anlayacak."
+IP_EVER_5_CHA,CHA,Tanrılar aşkına... bu bir TRİFLER!
+IP_EVER_10,CHA,"Gerçekten kibar ama. Ve seni sahiden öldürmeye çalışmıyor. Gerçekten bir cinsiyeti olduğunu da sanmıyorsun ama bir 'erkek' gibi hissettiriyor, değil mi? Ona cinsiyetini sorma. Ya da sor belki?"
+IP_EVER_15,CHA,"Buradaki güdüsünü sezmeye başlıyorsun. Karşındaki aberasyon kin tutmuyor ve çevresinde koşuşturan bu karıncalara kibar davranıyor - hepsi daha büyük, <i>ezoterik</i> bir vizyon uğruna."
+IP_EVER_20,CHA,"<i>Yunolotia Manathern</i>. Kader sarsılmaz.
+
+Ever-Glad cephenin sonunu arıyor. Ever-Glad başka bir Çağ'ın başlangıcını arıyor. Hepsi KIYAMET YIRTIKLARI'ndan kaçınmak için."
+IP_FREY_5_STR,STR,"İnce ipek bir cüppe giymiş, tıpkı bir soylu kadın gibi."
+IP_FREY_10,STR,"Saçı kısa ve kaba. İsyankâr türden, ama yine de Urth Halkı soylusu."
+IP_FREY_15,STR,Burada ne arıyor? Onun türünden pek azı Suyolu işçilerinin ve goblinlerin arasında bulunmak ister.
+IP_FREY_20,STR,Dur bir dakika. Onu tanıyorsun. Bu... *Freydis Darrow*! Sikke Lordu'nun kızı!
+IP_GORM_9_STR,STR,"Ne yazık, zavallı Gorm. Seçimleri onu bu lanetli yola sürükledi. Acı verecek kadar tanıdık."
+IP_GORM_14,STR,"İşte hepimizin en iyisi olması gereken biri. İyi soydan bir insan. Bizzat Urth'un yetiştirdiği biri. Eğitimli, zengin, görünüşte sağlıklı...
+
+O yolda kalamadıysa, kim kalabilir?"
+IP_GORM_18,STR,"Ona hiç benzemiyorsun. Soylu bir aileden gelmedin. Gizli yeteneklerine rağmen sana hiçbir özel muamele yapılmadı. Ortak tek yanınız, her şeyi bir kenara atma - kendinizi ZAMANIN kıyma makinesine atma - isteğiniz.
+
+Ama sen kıyılmayacaksın. Sert yapın onu durma noktasına getirecek. Çiftlik çocuğu Ragnarôk'tan sonra da yaşayacak. Kahramanın kemikleri kaldırımda kırılacak."
+IP_GORM_20,STR,Gorm'un da kötü bir omzu var. Bunu kullan. (Bu da tanıdık.)
+IP_GOUR_5_STR,STR,Büyük ve güçlü bir <i>Ayaz Trolü</i>. Uyurken bile ürkütücü.
+IP_GOUR_10,STR,"Buna yaklaşmanın birkaç yolu var. Bir trolü öldürmek kolay değil ve elde edebileceğin her avantaja ihtiyacın var.
+
+1. Hemen saldır; böylece öne geçersin.
+2. Bir tür tuzak kur.
+3. Önce iletişim kurmayı dene (zayıf).
+4. Uzaklaş (o da zayıf)."
+IP_GOUR_15,STR,"Uyuyan canavara vurabilecek kadar yaklaşmak zor olurdu. Ancak bu, sana belirleyici bir darbe vurma imkânı verirdi."
+IP_GOUR_20,STR,"Kendini kurtarma vakti. O kader gününden bu yana yirmi yılı aşkın zaman geçti. Şimdi... kendini kanıtla. Dünyaya göster...
+
+Damarlarında TROLKIRAN kanı var."
+IP_ISK_2_INT,INT,"Bu, başka bir zamandan gelen kadim bir salyangoz."
+IP_ISK_8,INT,"İlginç biri. İnanılmaz bir bilgi birikimi, ama Jor'un Canavarları kültürüne hapsolmuş - tam birer barbar. Büyüleyici. Her hâlükârda bu yaratığı incelemelisin."
+IP_ISK_15,INT,"Burada işleyen ezoterik ustalık, karşılaştığın her şeyin ötesinde. Bu salyangozla iletişimi sürdür. Gelecekte çok işine yarayacak."
+IP_ISK_20,INT,"Hedefi zamanla tamamlanacak. Ancak bundan önce Çağ'ın birçok tabusunu yıkacağından eminsin. Bu, daha sofistike Arkanistlerden pek de farklı olmayan, sırf son sözü söyleyebilmek için gerçekliği kıracak ve Jor'un kurallarını yeniden yazacak türden bir adam."
+IP_IVCX_5_WIS,WIS,Işık seni kör ediyor. Göksel varlıklar arasında bile bu yaratık güçlü.
+IP_IVCX_10,WIS,"Buraya ait değil gibi. Altın Orda'nın bir elçisi neden burada olsun? Böylesine büyük ve parlak bir güç taşıyan bu yaratık neden burada olsun ki?
+
+Hiç mantıklı değil."
+IP_IVCX_15,WIS,"Antesepalyan. Bu dünya yaratılmadan önce de kadim olan bir yaratık. Karşında duran bir elçi değil - bu, dış bir Gücün yakın hizmetkârı. Işık duyularına <i>KORKMAYIN</i> demekten başka bir şey işaret etmiyor gibi görünse bile bedeninin geri çekilmesinin sebebi bu."
+IP_IVCX_20,WIS,"Zirvesindeyken bizim Yürüyen Tanrılarımıza Orda'nın herhangi bir meleğinden daha çok benzerdi. Neden burada, senin şehrinde, <i>senin</i> maddi düzeyine indirgenmiş?
+
+Ne tuhaf bir dünyada yaşıyorsun ki onunla medeni bir sohbet etme şansın var."
+IP_JEHANNE_5_CHA,CHA,"Bir buçukluk. Norvik'te yaşayan pek çoğundan biri, özellikle Altın Hat'tan sonra."
+IP_JEHANNE_10,CHA,"Çalışkan biri, yetenekleri az ama yüreği büyük. Sermayeye karşı mücadelesinde ona destek ol."
+IP_JEHANNE_15,CHA,"Bir çizme. Öfkesinin hedefi bu. Aktivist anlamında değil, durmadan değişen yorucu günlük emek anlamında. İşimiz asla bitmiyor."
+IP_JEHANNE_20,CHA,Bütün bu karmaşaya bulaşmamayı tercih ederdi. Ne yazık ki ücretini başka türlü nasıl koruyacak? Yemek pahalılaşırken Malzeme Kırılımı noktası saat be saat yaklaşan bir dünyada nasıl hayatta kalacak?
+IP_KRAAID_5_CON,CON,"Hae'Xi bataklıklarından deli, et yiyen bir Jor'un Canavarı. Seni neden hâlâ yemediğini bilmiyorsun."
+IP_KRAAID_10,CON,"Usta bir aşçı. Tutkusu yemek pişirmek. Kızartma, yahni, turşu, haşlama. Kraaid hepsini biliyor - ve damak zevki geniş. Sen de dahil."
+IP_KRAAID_15,CON,"Kendini tutması görgüden ya da nezaketten değil. Bu, Sarmal Ağacı'nın KIRMIZI SİSİ'nin - CADILARIN - bulaştırdığı, musallat olduğu avcı kuşaklarından türemiş bir canavar. CADILAR ONU YARATTI. O KÖTÜLÜKTEN DOĞDU."
+IP_KRAAID_20,CON,Doğasına rağmen her şeyden önce içgüdüsünü izliyor. Şu an içgüdüsü diyor ki: BÜYÜCÜYÜ TAKİP ET. DAHA BÜYÜK AVLARA GEÇİT VERECEK. O gümbürtüler... etinin YENMESİNİ engelliyor.
+IP_KULL_5_CON,CON,Bu bir elf.
+IP_KULL_10,CON,Illym'den bir elf. Gözleri senin yaptıklarını bilmekten kararmış.
+IP_KULL_15,CON,"Bu Illym hizmetkârı, bu casus, bu Yakınlaşma Heyeti Koruyucusu - efendilerinin yalnızca bir uzantısı. Ama sandığın kadar verimli ya da başarılı bir entrikacı değil. Hayır, zirvedeki güçlerinin yanına bile yaklaşamazlar. Illym öldü. Bu, onun çürüyen cesedinin bir avatarı."
+IP_KULL_20,CON,Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek. Yalan söyleyecek.
+IP_LISA_5_WIS,WIS,"Ezoterik üremenin kötü yollarıyla doğmuş, bu- bu bir cadı."
+IP_LISA_10,WIS,Aslında bir cadıcık. Gerçek bir cadı kadar korkunç ve pis değil ama bu her zaman daha iyi olduğu anlamına gelmez. Hatta doğaları tamamen kötü olmadığı için daha çok güç konumuna bile gelebilirler.
+IP_LISA_15,WIS,"Bu, çılgın bir hayat yaşamış. Gözlerinde görebiliyorsun - hizmette geçen yıllar. Daha büyük bir hayat hayali. Ardında bıraktığı cesetler. Bu cadıcığın şu anda umutsuz bir yaşam ve özgürlük sevgisinden başka hiçbir şeyi yok. Bunu ondan esirgeme."
+IP_LISA_20,WIS,Korkuyor. Ölesiye korkuyor - yeni hayatının koşullar yüzünden mahvolmasından korkuyor. İyi saklıyor ama sen biliyorsun. Gerekirse seni yok ederdi. Serbest çalışma kariyerini korumak için.
+IP_MASKED_5_CON,CON,Eyvah.
+IP_MASKED_10,CON,Dehşet.
+IP_MASKED_15,CON,"Söz konusu ölüm kalımken, hançer kalbin için."
+IP_MASKED_20,CON,Sence ne istiyor? Borulardaki şey dinliyor. Budala şey. Hatası seni Yırtıklar'ın içine sürükleyecek. Adımına dikkat et.
+IP_MERI_5_DEX,DEX,Tam bir Hürgezer!
+IP_MERI_10,DEX,"Ünlü biri. Kıyı'daki her metropol meydanında, konakta ve/veya balo salonunda tanınıyor. Değişen dünyayı ve yaygınlaşan yeni teknolojisini kullanıp müthiş bir kalıcılık kazanmış türden bir adam."
+IP_MERI_15,DEX,"Ama aynı zamanda eski paranın adamı. Bunun zararı olmadığı kesin. Yani, sıfırdan gelen mücadeleci hikâyesinin seni inandırmak istediği kadar etkileyici değil ama yine de epey etkileyici. Dürüst olmak gerekirse, Arkanist bağları olan bir mavi kanlının devrimden sağ çıkması bile başlı başına bir hüner - ama serpilmesi? İşte bu gerçek yetenek."
+IP_MERI_20,DEX,"Gülümsemesi geniş. Ağzı yeni çağın aletini yalamaktan hiç durmuyor. Çıkarı orada - Kalabalıklar Çağı'na yaptığı bahis ve yatırım. Ama popülizmin bir zayıflığı var. Başlıcası, halka yakın durmak zorundasın. Meriadoc bunu hiç aklından çıkarmıyor gibi."
+IP_MISKA_5_WIS,WIS,Çok yanlış bir şey var.
+IP_MISKA_10,WIS,Gözleri çarpıcı. RUHUNA çarpıyor. O hisse tutun yoksa yutulursun.
+IP_MISKA_15,WIS,Hayalini bile kuramayacağın bir güç taşıyor. Yine de eylemleri doğasını ele veriyor. Kötü mü? İyi mi? Kendi kabilesi için bencillik mi belirleyici özellik?
+IP_MISKA_20,WIS,"Bu yaratık goblin değil. Gönlünü bu kabileye fazlasıyla kaptırmış olsa da, hepsi bir arada bu hizmetkârlarından çok daha yaşlı ve çok daha tehlikeli."
+IP_MISKA_25,WIS,Esuth'un alevlerini iyi biliyor. <i>Neden burada?</i>
+IP_MISKA_30,WIS,Onu çözdün. Hedeflerini. Planını. Bu kadar basit mi? Onları sadece... seviyor mu?
+IP_MODISSA_5_WIS,WIS,Davası olan bir kız. Savaş ne olursa olsun yeşil uğruna savaşmaya çıkmış.
+IP_MODISSA_10,WIS,Atılgan dış görünüşü sahte değil. Onun içi dışı bir; yüreği hep ortada.
+IP_MODISSA_15,WIS,"Sorumluluk. Omuzlarında hissettiği yük bu. Modissa kendini, EGOSUNU, daha büyük bir anlam taşıyor olarak görmüyor. Bu anlam başkalarından aktarılmış. Akıl hocası. Arkadaşları. Ama en önemlisi, ideolojisi."
+IP_MODISSA_23,WIS,"Azgalcılığa inanmıyor. Gerçekten değil. Çünkü kentsel yayılma ve kültür savaş alanlarındaki hiçbir kuralı saygıya değer görmeyen insanlardan biri. Hiçbir şeyin bir ideolojiye sabitlenebileceğine inanmıyor. Bu inancın kendisi, işte gerçek ideolojisi bu. Henüz bilmese bile."
+IP_MOONGORE_5_STR,STR,"Bir Brut, bir yaratık ve bir savaşçı. Seni kolayca kırabilir."
+IP_MOONGORE_10,STR,"Sadakat kaypak bir şeydir. Onunki Yarıyolcular'dan yana, para ve barınak uğruna. Ama başka bir şey daha var, daha uhrevi bir şey."
+IP_MOONGORE_15,STR,"Ogrelar. Hobgoblinler. Ettinler. Troller. Bugbear'lar, Askanii yabanının hücum kıtası olarak hepsinin arasında öne çıkar. Onların türünün medeni toplumda paralı asker ve muhafız olarak yer bulduğunu duymuştun. Moongore bir klişe."
+IP_MOONGORE_20,STR,"Onda başka ne var? Şiddeti seviyor. Gücü seviyor. Heyecana aç. Bu baştan aşağı zehirli bir kadın. 
+
+...Belki onu daha iyi tanımalısın."
+IP_NEARLY_5_WIS,WIS,Bir goblin daha. Bu kaçmaya bakıyor.
+IP_NEARLY_10,WIS,"Çok çalışıyor. Ama sadece sanatını, tutkusunu geliştiren yollarla."
+IP_NEARLY_15,WIS,Siyasete ya da genel olarak dünyaya aldırmıyor. Yine de sanatını ilerletmek için olan biteni anlamaya çalışıyor.
+IP_NEARLY_20,WIS,"Goblin kendisi için çalıyor. Şan peşinde değil, sadece sanatıyla geçinmek istiyor. Şimdiye dek pek iyi gitmemiş gibi."
+IP_NESSAN_5_WIS,WIS,Umursamaz. Nemlendirilmiş. Mutlu. Kendi hâlinde.
+IP_NESSAN_10,WIS,İşine odaklanmış. Ama kavga aramıyor. Tehdit oluşturmazsan sana yardım eder.
+IP_NESSAN_15,WIS,"Bilgisi derinlere, şehrin çok altına uzanıyor. Ondan ve yalnızlığından öğren."
+IP_NESSAN_20,WIS,Bu elf bir kaçış arıyor. Yoksa neden onca yer varken *burada*? Matriarkı. Evet. Bu kadının başı belada. Tıpkı senin gibi.
+IP_OLZIS_5_WIS,WIS,"Binlerce yıl, gerçeklikteki bir deliği korumakla geçmiş. Unutma: onun algısı senin kavrayış gücünün ötesinde. Onun için bir gün geçici bir an. Sen onu unutulmaz kılmazsan."
+IP_OLZIS_10,WIS,Bilmece dağıtan bir ginosfenks. Şu koşuşturan ölümlülerde azıcık da olsa ilginç bir şey - herhangi bir şey - arayan bir kadın. Yoksa neden onları inine böyle kabul etsin?
+IP_OLZIS_15,WIS,"Sömürülmüyor. Meyhaneciyle ne anlaşma yaptıysa, bu Jor'un Canavarı onu her an bozabilir. Hiçbirinin onun üzerinde gücü yok. Yine de gidemiyor."
+IP_OLZIS_20,WIS,"Kırgınlık. Aklı başında, ölümlülere özgü kavrayıştan azıcık nasibini almış herkes, binyıllarca tek bir yerde sıkışıp kaldıktan sonra kırgınlık hissederdi. Olzis, bu çok-çok güçlü yaratık, efendilerine karşı bir nebze kırgınlık duyuyor. Belki de bu yüzden bu geçici anla oyalanıyor."
+IP_OST_5_DEX,DEX,Bu epey düşmanca. Ayakta kal!
+IP_OST_10,DEX,İfadesiz gözleri her an nöbet tutuyor gibi. Belli ki mümkün olan en kısa sürede ölmen için nereye vuracağını belirliyor. Ne insaflı.
+IP_OST_15,DEX,"Koboldlar genelde yalnızca kalabalık hâlde tehlikelidir. Bu, tek başına bile son derece ölümcül görünüyor. Dikkat et."
+IP_OST_20,DEX,Efendisiyle bağında daha derin bir şey var. Bu kobold solgun adamı 'olabilecek en yüksek değer' olarak görüyor. Kelimenin tam anlamıyla kişisel tanrısı.
+IP_OYU_5_DEX,DEX,"Usta bir tüccar. İş kadını. Buçukluk girişimci. Hay anasını, onun gibi birinden bir ton şey öğrenebilirsin."
+IP_OYU_10,DEX,Malları Kıyı'nın dört bir yanından temin ediliyor. Hedefi: yolculuğun kendisi. Ve tabii Sermayenin gücünü müjdelemek. Bunu çok iyi yapıyor.
+IP_OYU_15,DEX,Kargamesh dünyanın öbür ucunda. Askan'ın tam tersi - bir ayna. Onların kurağında bizde yağış var. Onların sıcağında bizde soğuk. Sana bunu seve seve anlatır - yüzeysel düzeyde. Dost edinmeye gelmedi aslında. Ya da en azından henüz değil.
+IP_OYU_20,DEX,"Ah. Mevcut ortamdan pek memnun değil. Divinii Torum ve Ym üzerinden seyahat mi? Şu an mümkün değil. Ticaret mi? Katı ve düzenlemelere bağlı. Hava gemileri mi? Çok az ve seyrek. Ona sorarsan bu on yıl, tekellerin ve yolsuzluğun hüküm sürdüğü bir dünyaya yavaş bir iniş oldu. 
+
+Senin bu şehrinde, kendisinin hiç hayal etmediği kadar uzun kalabilir."
+IP_PINJA_5_WIS,WIS,"Tuhaf, bir şey tam olarak..."
+IP_PINJA_10,WIS,"...yerinde değil, kalenin köşesindeki bu elfte. Onun..."
+IP_PINJA_15,WIS,...varlığı yeterince canlı görünmüyor ki sen onu...
+IP_PINJA_20,WIS,...gerçek bile kabul edesin. Elf büyüsü mü? Kadınsı gizem mi? Yoksa başka bir şey mi?
+IP_PINJA_25,WIS,Ah. Elbette. O aslında burada değil. Bu düşünceyle tüylerin diken diken oluyor.
+IP_RAZZ_5_CHA,CHA,Seni öldürmek istiyor.
+IP_RAZZ_10,CHA,"Bu iri, denetimsiz, kendinden emin ve son derece sorunlu bir goblin üstünlükçüsü. Seninle bunu tartışmayacak, seni yaşamaya layık bile görmüyor."
+IP_RAZZ_15,CHA,"Odaklı bir katil. Öldürdüklerinin sayısı yüzlerle ölçülür olmalı. İnsanlığın yok oluşundan başka bir şey istemeyen türden - özellikle Urth Halkı'nın, ve bu istilacı türün Askanii kıyılarındaki çöküşünden."
+IP_RAZZ_20,CHA,O çılgın gözlerine ne kadar bakarsan o kadar anlıyorsun - nefreti geleceğe dair idealist bir vizyondan gelmiyor. Askanii'nin geleceğini bir goblin cenneti olarak görmüyor. Tek istediği - tamamen sosyopatiyle beslenen kişisel bir intikam yüzünden - insanları var oluştan silmek. <i>Glup</i>.
+IP_RIX_5_DEX,DEX,"Para, para, para! Şeytanlığın pragmatizmi, insansı parmakların çevikliğiyle karışınca olan bu. Para basan, krona duyarlı, en yüksek sınıftan bir sermaye yaratıcısı!"
+IP_RIX_10,DEX,"Girişimcilik sarsıntı yaratmakla ilgilidir. Sıradan çamurun ötesini görüp gerçekliğin kestirme yollarını çözmekle ilgilidir. Aslında büyü gibi. Tek fark, büyük ölçekte işe yarıyor."
+IP_RIX_15,DEX,"Bu kadın şehrin kesesinde birkaç delik bulmuş. Yıllar içinde fabrikalar işletmiş, yeni girişimler kurmuş, şehir şirketleriyle, lonca anlaşmalarıyla uğraşmış, şimdi de bir meyhane sahibi. Son derece başarılı bir kadın, Hürgezer geleceğinde serpilecek türden."
+IP_RIX_20,DEX,"Geçmişi bir yana, bu tiefling anlamı kronlarda buluyor. Sermayede. Bu yeni dünyada bulduğu güç ve saygı, çocukken sahip olmadığı her şey. Burada patron o, tam kontrol onda - tâ ki olmayana kadar."
+IP_ROLLO_5_STR,STR,"Yeni nesil! Urth Halkı'ndaki bütün genç erkekleri temsil eden, ergenliğinin son demlerindeki bir genç."
+IP_ROLLO_10,STR,"İstatistiksel olarak endişe verici olabilir. Bugünün bütün genç erkekleri bu kadar kaybolmuş (ve işsiz) hissediyorsa, her şey boka sarıyor olmalı. En azından siyasi olarak aktif!"
+IP_ROLLO_15,STR,"Bu da endişe verici bir ayrıntı olabilir. Kaybedecek az, kazanacak çok şeyi olan genç erkekler, tarihsel olarak dünyayı değiştiren çatışmaların yaygın itici gücü olmuştur. Eski kuşak Milliyetçiler onları temsil etmiyorsa - Hürgezercilik onları desteklemiyorsa - Azgalcılık çok fazla... ilerici ise - bu gürültüler bizi hangi <i>Yırtıklar'a</i> sürükleyecek?"
+IP_ROLLO_20,STR,"Her şeyde olduğu gibi, kitleleri yönlendiren <i>EKONOMİ</i>. Hakkında çok okuduğun SERMAYE akışı. Bu çocuklar isterlerse dünyaya öfke kusabilirler, ama toplumda hepsine iyi para ödeyen ve tatmin sağlayan bir rol verilseydi bütün o öfke dinerdi.
+
+Sadece yeni bir ideolojiye ihtiyaçları var. Ekonomik çıkarlarını destekleyen ve başka hiçbir şeyi değil."
+IP_SHEN_8_INT,INT,"Divinii Torum'dan bir göçmen. Baykuş halkından biri. KİTAPLA ilgili her konuda uzman. Uzmanlığını şehrine getirdi ve buna şükran duymalısın. Bu yeni Çağ'ın neden bu kadar, çok, çok harika olduğunun mükemmel örneği."
+IP_SHEN_14,INT,"Davranışlarından hoşnut değilsen şunu hatırla: bu bir birey. Bütün halkının temsilcisi değil. İnsanlar arasında kaba, gürültücü ve egosu şişkin olanlar olduğu gibi baykuş halkı arasında da aynı hamurdan olanlar var. Bütün halklar farklıdır. Bütün halklar aynıdır.
+
+Bu kişi biraz ayrıksı. Bu, Kıyı'daki diğer kanatlı kardeşlerin hepsine dair görüşünü karartmasın."
+IP_SIMII_5_CHA,CHA,Adanmış bir Azgal. Davayı desteklemek için sahip olduğu her şeyi veriyor.
+IP_SIMII_10,CHA,İkinci oğul türünden biri. Daha büyük adamların gölgesinde yaşıyor.
+IP_SIMII_15,CHA,"Azgal yolunu seçimle değil, telkin ve gelenekle izliyor. Birine layık olmak istiyor. Babası mı? Bir patrik mi?"
+IP_SIMII_20,CHA,"Alfoz'un sağ kolu Simii kendi başına buyruk olmak istiyor ama olamıyor. Söz konusu olan yalnızca kendi canı değil; ona ve ebedî bağlılığına bel bağlayanlar da var.
+
+Onu sevmemek acı verecek kadar zor.
+"
+IP_SMARTER_5_INT,INT,Pek değil.
+IP_SMARTER_10,INT,"Kafayı yemiş, kleptoman bir goblin. Yardıma ihtiyacı var. Profesyonel yardıma."
+IP_SMARTER_15,INT,Ona dikkat et. Bu tipik bir goblin örneği değil. Bu bir aşırılık. Bir kalıp yargı. Bir fabl.
+IP_SMARTER_20,INT,"İş öyle bir noktada ki bu budala goblini bir ruhun, hileci bir tanrının ilahi kıvılcımının ele geçirip geçirmediğini ciddi ciddi düşünüyorsun. Ama avatarını kandırıp hayal edebileceğin en işe yaramaz hırsıza dönüştürecek türden bir tanrının.
+
+Daha tuhaf şeyler oldu."
+IP_SNELL_5_DEX,DEX,Bu goblin işleri halleder. Olasılıklar ne olursa olsun.
+IP_SNELL_10,DEX,Son derece yetkin ama onaylanma açlığı var. Şu giyinişine bak!
+IP_SNELL_15,DEX,"Kendisi ya da herhangi bir ideal için çalışmıyor. Bu goblin hayatını 'leydisine' adamış, dindar bir fanatikten farksız."
+IP_SNELL_20,DEX,"Yalnız kurt. Fazla önemsiyor, kimseyi yaklaştırmıyor. Eski bir travma mı? Reddedildi mi? Aile sorunu mu? Kim bilir."
+IP_SNELL_25,DEX,"Ha. Pekâlâ, yani - trajik bir geçmiş değil ama şimdi anlıyorsun. O, <i>iç çekenlerden</i>. Daha büyük bir iyilik uğruna umutsuzca kendini işine adayan türden. Bir idealist. Bir <i>romantik</i>. Goblin sözcüğünün en goblince anlamıyla."
+IP_SNELL_30,DEX,"Kendini feda eden. Hayal kuran. Gözlerinde bazen yakaladığın bir parıltı var. Bir kadere bağlı bir Tel; Yırtıklar'ı az bir kader. Belki ona güvenebilirsin. Belki o bir... bilirsin işte.
+
+<i>Bir dost.</i>"
+IP_SNURRE_5_INT,INT,Fordnip Birliği'nden bir bilgin. Daracık bir dükkânda çalışan bir adam.
+IP_SNURRE_10,INT,"Bu, tam olarak nereye gittiğini bilen ve oraya ağır ağır, bile bile ilerleyen türden bir adam. Uzmanlığını biliyor. Hamleleri hesaplı. Yolculuğu uzun."
+IP_SNURRE_15,INT,"Ezoterik, bilgin sanatlarla yakından bağlantılı. Eski zamanlarda ikisi arasında ayrım yapılmazdı. Ama bugün, bu modern dünyada, onun tarafı neredeyse kazanıyor."
+IP_SNURRE_20,INT,"Onun sanatını okuyarak epey zaman geçirdin. İlginç. Araştırma sonuçta sağlam temelli Büyü Yapma'nın ilk adımı. Ama bilgi dağıtıcısı kimliğinin ardında, bu buçukluk kendi sorularının cevaplarını da arıyor - yani, gücün doğası ne? Siyaset? Altın Hat?"
+IP_STEN_5_CON,CON,Cüce dilinde 'kaya' anlamına gelen sözcükten adını alan bir çocuk.
+IP_STEN_10,CON,Arkadaşlarını seviyor. Onlar onun tek arkadaşları.
+IP_STEN_15,CON,"Hayat, aşk ve bu şehir hakkında fikre benzer şeyleri var. Ama bunlar şekillenmemiş ve onları düzgün ifade edecek kadar konuşkan da değil."
+IP_STEN_20,CON,Burada olmaktan mutlu. Gerçekten. Bu çocuk muhtemelen hayatında tanıdığın en mutlu adam.
+IP_THAL_5_WIS,WIS,Ezici mi?
+IP_THAL_10,WIS,"İyi bir ev sahibi. Kiracılarına bakıyor. Düzgün miktarda hizmet, bakım, güvenlik kontrolü yapıldığından emin oluyor. Yalnızca Tolstad'da bile en kötü ev sahibi olmaktan çok uzak."
+IP_THAL_15,WIS,"Yine de barınma anahtarı onda, ihtiyaçlar hiyerarşisinin sütunlarından biri. Sistemin oyununu oynamakta özünde ezici bir şey var. Onun içinde kâr etmek, anlamsız bir dereceye kadar.
+
+Hak edilmemiş zenginlik."
+IP_THAL_20,WIS,Yine de o sistemin içinde sadece bir kişi. Özel bir vatandaşın yatırımlarını kâr için kullanma yeteneğini sınırlamalı mıyız? Serbest piyasa insanların nerede ve nasıl yaşayacağını mı belirlemeli? Bu denizadamı Sermaye'nin keyfi üzerine kurulu bir dünyada kozunu oynadığı için kötü biri mi? Bilmiyorsun. Ama herkesin bir fikri var.
+IP_TOLI_5_CHA,CHA,Sessiz tip.
+IP_TOLI_10,CHA,Konuşmadan önce düşünüyor. Bu davranışı yüzünden kendini çok havalı da buluyor.
+IP_TOLI_15,CHA,"Beden dilinde, konuşmasında, <i>tonunda</i> bir üstünlük havası var. Her şeyin üstünde olduğunu sanıyor. Arkadaşlarının bile. Umarım bu yüzden kıçına tekmeyi yemeden böyle düşünmeyi bırakır."
+IP_TOLI_20,CHA,"Hm. Hayır, bırakmayacak. En zor zamanlarda bu çocuk kardeşlerine yaslanan ilk kişi olacak. Gerektiğinde o EGOSUNU yutmayı öğrenmiş. Bu iyi. Bir adam yoldaşlarının emeğiyle yoğrulur. Ne fazla ne eksik."
+IP_URTH_5_STR,STR,Bir ayakkabıcı.
+IP_URTH_10,STR,Sesinde bir hüzün var. Çocuklarının yoldan çıkışını yıllarca izlemekten doğan türden.
+IP_URTH_15,STR,Sana gösterdiğine inanmıyorsun. Yine de nazik gülümsemesinin görüntüsünü bir kenara atmayı düşünmek bile istemiyorsun.
+IP_URTH_20,STR,Öleceğin güne dek ona hizmet edeceksin.
+IP_NISSE_5_DEX,DEX,Bu boktan bir çocuk. Ama bir bakıma eğlenceli de.
+IP_NISSE_10,DEX,"Büyürken yaşıtın olsaydı, o siktiğimin zorbalarından biri olurdu. Bu onun için o kadar da büyük bir eksi değil - hemen hemen her uyumlu çocuk sana zorbalık yaptı."
+IP_NISSE_15,DEX,Ama o kafatasının içinde gelişen bir vicdanı var. İyi insanlarla çevrilirse sorun olmaz. Kötülükle çevrilirse hayatı da kötülük üzerine kurulur.
+IP_NISSE_20,DEX,"Yeteneği var. Seninki gibi değil, tanrılar korusun, ama yine de yetenek. Onu ruhbanlığa doğru itmelisin. Ya da en azından bir tür büyücülük yoluna. Bu olmazsa kesinlikle birine zarar verecek. Olursa yine de insanlara zarar verebilir, ama sadece yasa adına."
+IP_VIIRA_5_STR,STR,Bir gezgin. Burada yerleşik değil.
+IP_VIIRA_10,STR,İnancı zayıf. Onu kullanmıyor. Dini güç.
+IP_VIIRA_15,STR,"Kötü mü? Hayır. Belki bir kurumun keyfi bir kolu, ama basit bir kukla değil."
+IP_VIIRA_20,STR,Söyleyebileceğin hiçbir şey onu yolundan döndüremez. Sonuna dek seninle oynayacak.
+IP_VISKEN_5_INT,INT,Solgun adam bir bodrumda cesetlerle uğraşıyor. Tipik bir serbest çalışan şehir müteahhidi.
+IP_VISKEN_10,INT,Bu adam hakkında duyduğunu hatırlıyorsun. Eskiden bir diş hekimi ve cerrahmış.
+IP_VISKEN_15,INT,"Büyülü âlem üzerine incelemesi çok geniş. Senin yeteneklerinin çok ötesinde. Etrafını sardığı bazı metinler beşinci hatta altıncı seviye büyüler yapabildiğini düşündürüyor. Daha yüksek olamaz, değil mi?"
+IP_VISKEN_20,INT,Bu kadim bir adam. Unutulmuş. Zamanda yolunu şaşırmış. İyi tarafında kalırsan ondan çok şey öğrenebilirsin.
+IP_XERBA_5_CON,CON,"Bir Azgalcı dalgasından doğmuş, bir Azgal hanesinde büyümüş, çökmüş bir Azgal devletinden gelmiş bir kız.
+
+O bir Azgalcı."
+IP_XERBA_10,CON,"Tehlikeli derecede utangaç. İyi arkadaşlara ve daha iyi akıl hocalarına ihtiyacı var. Bu da sen değilsin, bu arada."
+IP_XERBA_15,CON,"Önünde parlak bir gelecek var, hangi yola itilirse itilsin. Ne yazık ki iradesi ortalarda yok. Aramıyor da zaten."
+IP_XERBA_20,CON,"Hareketlerinin ihtiyacı olan bu. Bütün hareketlerin. Her adımda çevresindekilerden aceleci kararlarını yeniden düşünmelerini isteyecek utangaç ve korkmuş bir tanık. 
+
+Son derece sinir bozucu. Ama yine de... toplum için çok, çok iyi."
+SI_HitPoints_Title,,Can Puanı
+SI_HitPoints_Desc,,"İraden ile sağlığının bir temsili.
+
+0'da bilincini yitirirsin. Bitkinlikle ayağa kalkana ya da ölene dek Ölüm Kurtarma Zarı atılır.
+
+Her Bitkinlik seviyesi azami HP'ni %10 düşürür.
+
+HP, 8 + Dayanıklılık değiştiricisiyle başlar. Her ek seviye 5 + Dayanıklılık değiştiricisi ekler."
+SI_HitDice_Title,,Can Zarı
+SI_HitDice_Desc,,"1 saatlik Kısa Dinlenme yapmak için bir tane harca. 1d8 HP yenilemeni, rastgele bir Büyü Yuvası geri kazanmanı ve başarısız olduğun tüm yetenek zarlarının kilidini açmanı sağlar.
+
+Harcanan Can Zarı Uzun Dinlenmede geri gelir.
+
+Maksimum Can Zarı sayın seviyene eşittir."
+SI_ProfBonus_Title,,Uzmanlık
+SI_ProfBonus_Desc,,"Bir yetenek puanında uzmansan bu miktar o yetenek puanı değiştiricine eklenir.
+
+5. seviyede +3 olur."
+SI_XP_Title,,Tecrübe
+SI_XP_Desc,,"Mevcut tecrübe puanın. Karakterlerle konuşarak, Görev Dallarını tamamlayarak, yankesicilik yaparak, büyü yaparak ve şehri keşfederek daha fazlasını kazan."
+SI_EmptyFeat_Title,,Boş Hüner Yuvası
+SI_EmptyFeat_Desc,,Görev Dallarını tamamlayarak hünerlerin kilidini aç.
+SI_Strength_Title,,Güç
+SI_Strength_Desc,,"Anlam, din ve erkeklik arayışı."
+SI_Dexterity_Title,,Çeviklik
+SI_Dexterity_Desc,,"Sonuçlardan kaçmak, kişisel çıkar ve özgürlük."
+SI_Constitution_Title,,Dayanıklılık
+SI_Constitution_Desc,,"İçgüdülerin, bedeninin hakikati ve inadın."
+SI_Intelligence_Title,,Zekâ
+SI_Intelligence_Desc,,"İktidar, ego ve ezber arayışı."
+SI_Wisdom_Title,,Bilgelik
+SI_Wisdom_Desc,,"Ezoterik kavrayışın, empatin ve kadınsılığın."
+SI_Charisma_Title,,Karizma
+SI_Charisma_Desc,,"Toplumsal manipülasyon, baskın kişilik ve çaresiz bir sevilme ihtiyacı."
+Nickname_0,,Akzel Mâdsson
+Nickname_1,,Alfoz B.E.
+Nickname_2,,"Arn, Büfe Çocuğu"
+Nickname_3,,"Avikness, Rıhtım İşçisi"
+Nickname_4,,Haelon Bondavol
+Nickname_5,,Ördek
+Nickname_6,,"Braxo, ""Kalemkanat"""
+Nickname_7,,Brrr
+Nickname_8,,"Leydi Chamar, Dağ Kuzusu"
+Nickname_9,,Kaymakam Nicholas Darrow
+Nickname_10,,Dôden
+Nickname_11,,Kayıp Domnall
+Nickname_12,,"Davulcu, Çay Dükkânı Sahibi"
+Nickname_13,,"Ettir, Şehre Yeminli Melek"
+Nickname_14,,"Ever-Glad, Borulardaki O"
+Nickname_15,,Freydis
+Nickname_16,,Roper
+Nickname_17,,İskelet
+Nickname_18,,Zombi
+Nickname_19,,"Lord Gorm, Norvik Kahramanı"
+Nickname_20,,Büyük Lider Gourgalash
+Nickname_21,,Iomestra
+Nickname_22,,"Isk-Urum, İp Çeken"
+Nickname_23,,Büyükelçi Ivcx Liuvben
+Nickname_24,,"Jehanne, Klansız"
+Nickname_25,,"Kraaid, Askan'ın Öfkesi"
+Nickname_26,,Koruyucu Kullervo'Lämäläinen
+Nickname_27,,Canlı Kütüphane
+Nickname_28,,"Lisa, Genççe Cadı"
+Nickname_29,,Maskeli Suikastçı
+Nickname_30,,Taklitçi Meek
+Nickname_31,,Prens Meriadoc Moonwatch
+Nickname_32,,Leydi Sageleaf
+Nickname_33,,Azgal Gençliği'nden Modissa
+Nickname_34,,"Moongore, HWBT Muhafızı"
+Nickname_35,,Bayan Nearly
+Nickname_36,,"Nes'Wikkalla, Yeşil'den 'Nessan'"
+Nickname_37,,"Olzis, Kasa Muhafızı"
+Nickname_38,,"Ôst, Güvenlik Şefi"
+Nickname_39,,"Oyugüi, Kargameshli Satıcı"
+Nickname_40,,Karizma
+Nickname_41,,Dayanıklılık
+Nickname_42,,Çeviklik
+Nickname_43,,Zekâ
+Nickname_44,,Jor
+Nickname_45,,
+Nickname_46,,Güç
+Nickname_47,,Bilgelik
+Nickname_48,,Pínja'Athena
+Nickname_49,,İksir Satıcısı
+Nickname_50,,"Razz, Kiralık Yay"
+Nickname_51,,"Rixbiter, Yerel Meyhaneci"
+Nickname_52,,Rollo Malach
+Nickname_53,,"Romulus, Pas Canavarı (Evcil)"
+Nickname_54,,Martı
+Nickname_55,,"Shěn Yêlan, Ciltçi"
+Nickname_56,,Simii ve Çocuklar
+Nickname_57,,Sör Triban
+Nickname_58,,Daha Akıllı Thangu
+Nickname_59,,Snell
+Nickname_60,,Bilgin Snurre Appledent
+Nickname_61,,Stenbusken
+Nickname_62,,"Thalassos, Zalim Ev Sahibi"
+Nickname_63,,"Tinnitul, Kiralık Duman Mephiti"
+Nickname_64,,Toli Tolpare
+Nickname_65,,Ûrth-Nisse
+Nickname_66,,"Urth, Kaderin Çekici"
+Nickname_67,,
+Nickname_68,,Ajan Viira
+Nickname_69,,"Visken, Yerel Cenaze Görevlisi"
+Nickname_70,,Xerba B.E.
+Nickname_71,,"Leif Yxkraft, Patrik"
+Nickname_72,,Labirent İskeletleri
+Nickname_73,,İçinden Ritmik Bir Gümbürtü Sesi Gelen Sandık
+AltNickname_0,,Leydi Freydis Darrow
+AltNickname_1,,Ayakkabıcı

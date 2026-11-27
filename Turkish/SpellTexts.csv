@@ -1,0 +1,300 @@
+ID,TR
+SpellName_0,
+SpellName_1,Dans Eden Işık
+SpellName_2,Caelum'un Büyücü Eli
+SpellName_3,Druid Zanaatı
+SpellName_4,Mucizecilik
+SpellName_5,Kutsama
+SpellName_6,Kişiyi Büyüleme
+SpellName_7,Dilleri Anlama
+SpellName_8,Yara İyileştirme
+SpellName_9,Yönelim Algılama
+SpellName_10,Sır Algılama
+SpellName_11,İyielma
+SpellName_12,Yağ
+SpellName_13,Yara Açma
+SpellName_14,İnanç Kalkanı
+SpellName_15,Hayvanlarla Konuşma
+SpellName_16,Ölümsüzleri Kovma
+SpellName_17,Fal
+SpellName_18,Kabuk Deri
+SpellName_19,Düşünce Sezme
+SpellName_20,Yetenek Güçlendirme
+SpellName_21,Kilit Açma
+SpellName_22,İyileştirme Duası
+SpellName_23,"Kötülükten, İyilikten ve Sair Şeylerden Korunma"
+SpellName_24,İlahi Lanet
+SpellName_25,Hakikat Bölgesi
+SpellName_26,Haçlı Pelerini
+SpellName_27,Canlılık Aurası
+SpellName_28,Canlandırma
+SpellName_29,Ölülerle Konuşma
+SpellName_30,Bitkilerle Konuşma
+SpellName_31,
+SpellName_32,Ezoterik Öfke
+SpellName_33,Acımasız Hamle
+SpellDescription_0,
+SpellDescription_1,"Menzil içinde bir meşale boyutunda bir ışık yaratıyorsun; süre boyunca havada asılı duran bir meşale, fener ya da parlayan bir küre olarak görünüyor. Hangi biçimi seçersen seç, ışık 10 fit yarıçapta loş ışık saçıyor."
+SpellDescription_2,"Menzil içinde seçtiğin bir noktada hayalet gibi, süzülen bir el beliriyor. Eli kontrol etmek için eylemini kullanabilirsin. Elle bir nesneyi kurcalayabilir, kilitsiz bir kapıyı ya da kabı açabilir veya açık bir kaptan bir eşya alabilirsin. Elle denenen her Aşırma zarı Zekâ değiştiricinle atılabilir.
+
+El saldıramaz, büyülü eşyaları etkinleştiremez ve 10 librenin fazlasını taşıyamaz."
+SpellDescription_3,"Doğanın ruhlarına fısıldayarak seni takip eden, minik, zararsız bir duyusal etki yaratıyorsun. Bu etki, normalde varlığından saklanacak ilksel varlıklarla etkileşime girmeni sağlıyor."
+SpellDescription_4,"Menzil içinde seni takip eden, küçük, zararsız bir harika, doğaüstü gücün bir işareti yaratıyorsun. Bu etki, kutsal varlıklar ve mekânlarla iletişim kurmanı sağlıyor ve sana olası lütuflar kazandırıyor."
+SpellDescription_5,Kendini ilahi rehberlikle kutsuyorsun. Süre boyunca tüm Yetenek Sınamalarına 1d4 ekliyorsun.
+SpellDescription_6,"Menzil içinde görebildiğin bir insansıyı büyülemeye çalışıyorsun. Bir Bilgelik Kurtulma Zarı atmalı ve sen ya da yoldaşların onunla savaşıyorsa bunu Avantajla atar. Kurtulma Zarında başarısız olursa, büyü bitene kadar ya da sen veya yoldaşların ona zarar verecek herhangi bir şey yapana dek büyünün etkisinde kalır. Büyülenen yaratık seni dost bir tanıdık olarak görür. Büyü bittiğinde yaratık onu senin büyülediğini bilir."
+SpellDescription_7,"Süre boyunca duyduğun her konuşma dilinin sözlük anlamını anlıyorsun. Gördüğün her yazılı dili de anlıyorsun, ancak sözcüklerin yazıldığı yüzeye dokunuyor olmalısın.
+
+Bu büyü, bir metindeki ya da yazılı dilin parçası olmayan bir simgedeki - arkan bir mühür gibi - gizli mesajların şifresini çözmez."
+SpellDescription_8,"Dokunduğun bir yaratık, 1d8 + Bilgelik yetenek değiştiricin kadar can puanı geri kazanır. Bu büyü ölümsüzler ya da yapay yaratıklar üzerinde etkisizdir."
+SpellDescription_9,"Bir anlığına aberasyon, göksel varlık, elemental, peri, iblis ya da ölümsüz türündeki her yaratık sana açıkça işaretlenir. Ayrıca her Gözle sınaması, yaratığın Yönelimini Jor'un Telleri'ne uygun olarak ortaya çıkarır.
+
+Büyü, mevcut bölgedeki tüm yaratıkları etkiler."
+SpellDescription_10,"Menzil içinde farkında olmadığın bir tuzak, gizli zula ya da gizli kapı varsa, seni konumuna yönlendiren yarı saydam bir iz yaratırsın."
+SpellDescription_11,"Elinde beş elma beliriyor ve süre boyunca büyüyle doluyor. Bir yaratık eylemini kullanarak bir elma yiyebilir. Bir elma yemek 1 can puanı geri kazandırır ve elma, sıradan bir yaratığı bir gün boyunca besleyecek kadar besin sağlar."
+SpellDescription_12,"Kaygan Yağ, menzil içindeki bir noktada merkezlenen 10 fitlik kare bir zemini kaplıyor ve süre boyunca onu düşük sürtünmeli zorlu araziye çeviriyor."
+SpellDescription_13,Erişebildiğin bir yaratığa yakın dövüş büyü saldırısı yap. İsabet ederse hedef 3d10 nekrotik hasar alır.
+SpellDescription_14,Işıldayan bir alan belirip seni çevreliyor ve hasardan koruyor. Süre boyunca uğradığın her can puanı kaybı 1 azalır.
+SpellDescription_15,"Büyünün süresince hayvanları anlama ve onlarla sözlü iletişim kurma yeteneği kazanıyorsun. Birçok hayvanın bilgisi ve farkındalığı zekâlarıyla sınırlıdır, ama en azından hayvanlar sana yakın yerler ve canavarlar hakkında, algılayabildikleri ya da son bir gün içinde algılamış oldukları her şey dâhil, bilgi verebilir."
+SpellDescription_16,"Bir eylem olarak, ölümsüzleri kınayan bir dua okursun. Etkilenecek kadar zayıfsa, 30 fit içinde seni görebilen ya da duyabilen her ölümsüz 1 dakika boyunca ya da herhangi bir hasar alana dek kovulur.
+
+Büyü notlarındaki bir karalama: <i>Bu büyünün gücü son zamanlarda azaldı. Dualar, Sönüş'ten beri ölümsüzleri etkilemiyor gibi.</i>"
+SpellDescription_17,"Bir Kehanet ritüeli yaparak, izlemeyi planladığın belirli bir eylem yolunun sonuçları hakkında başka bir âleme ait bir varlıktan alamet alırsın. TALİH alırsan bir sonraki Zar Sınaman neredeyse her zaman başarılı olur. BELA alırsan bir sonraki Zar Sınaman neredeyse her zaman başarısız olur.
+
+Bir sonraki Uzun Dinlenme'ni tamamlamadan önce büyüyü iki veya daha fazla kez yaparsan, BELA yanıtı alma ihtimali giderek artar. TALİH ya da BELA etkileri de bir Uzun Dinlenme'yle sona erer."
+SpellDescription_18,"Süre boyunca cildin pürüzlü, ağaç kabuğuna benzeyen bir görünüm alıyor ve tüm hasara karşı Direnç kazanıyorsun (tüm hasar yarıya iner)."
+SpellDescription_19,"Büyünün süresi boyunca, 30 fit içindeki bazı yaratıkların düşüncelerini okuyabilirsin. Bir yaratığın Zekâsı 3 ya da daha düşükse ya da hiçbir dil konuşmuyorsa etkilenmez.
+
+Başlangıçta o yaratığın yüzeydeki düşüncelerini öğrenirsin. Daha derine inmeyi seçersen ve yaratık bir Bilgelik sınamasında başarısız olursa, mantığına, duygusal durumuna ve düşüncelerini meşgul eden şeye dair fikir edinirsin. Başarırsa büyü sona erer. Hedef zihnini yokladığını bilir ve senin Zekâ sınamanla karşıt bir Zekâ sınamasıyla büyüyü bozmaya çalışabilir.
+"
+SpellDescription_20,Hayvani ruh enerjisinden yararlanarak zihinsel ve fiziksel yeteneklerini güçlendiriyorsun. Büyü bitene kadar tüm Yetenek Puanlarında Uzmanlık kazanıyorsun. Zaten Uzmanlığın olan Yetenek Puanlarında ise ustalık (iki katı Uzmanlık bonusu) kazanıyorsun.
+SpellDescription_21,"Menzil içinde görebildiğin bir nesne seç. Nesne bir kapı, bir kutu, bir sandık, bir çift kelepçe, bir asma kilit ya da erişimi engelleyen sıradan veya büyülü bir düzeneği olan başka bir nesne olabilir.
+
+Sıradan bir kilitle kapalı tutulan ya da sıkışmış veya sürgülenmiş bir hedefin kilidi açılır, sıkışıklığı giderilir ya da sürgüsü kalkar. Nesnenin birden çok kilidi varsa, yalnızca biri açılır.
+
+Büyüyü yaptığında hedef nesneden, 300 fit uzaktan bile duyulabilen gürültülü bir vuruş sesi yayılır."
+SpellDescription_22,"Seçtiğin, menzil içinde görebildiğin en fazla altı yaratık, 2d8 + Büyü Yapma yetenek değiştiricin kadar can puanı geri kazanır. Bu büyü ölümsüzler ya da yapay yaratıklar üzerinde etkisizdir."
+SpellDescription_23,"Çevrende bir aura yaratıyorsun; Göksel varlıklar, Elementaller, Periler, İblisler ya da Ölümsüzler olan yaratıklara karşı koruma sağlıyor. Koruma birkaç yarar sağlar. Bu türlerdeki yaratıkların sana karşı saldırı zarlarında Dezavantajı var. Ayrıca onlar tarafından ele geçirilemez ya da onlardan Büyülenmiş ya da Korkmuş durumlarını kazanamazsın. 
+
+Büyü bitene kadar bu yaratıklara karşı Avantaj da kazanıyorsun."
+SpellDescription_24,"Menzil içinde görebildiğin bir yaratığa lanet koyuyorsun. Büyü bitene kadar bu yaratığa karşı atılan her zar senin Uzmanlık bonusun kadar artar.
+
+Hedef büyü bitmeden önce 0 Can Puanına düşerse, sonraki bir turda yeni bir yaratığa lanet etmek için Bonus Eylem alabilirsin. Madem o kadar iyisin, bu otomatik yapılacak."
+SpellDescription_25,"Menzil içinde seçtiğin bir noktayı merkez alan, 15 fit yarıçaplı bir küre içinde aldatmaya karşı koruyan büyülü bir bölge yaratırsın. Büyü bitene kadar, bir tur içinde büyünün alanına ilk kez giren ya da turuna orada başlayan bir yaratık bir Karizma Kurtulma Zarı atmalıdır. Kurtulma Zarı başarısızsa yaratık, yarıçap içindeyken kasten yalan söyleyemez. Her yaratığın Kurtulma Zarı'nda başarılı mı başarısız mı olduğunu bilirsin.
+
+Etkilenen bir yaratık büyünün farkındadır ve bu yüzden normalde yalanla yanıtlayacağı sorulara cevap vermekten kaçınabilir. Böyle bir yaratık, gerçeğin sınırları içinde kaldığı sürece cevaplarında kaçamak davranabilir."
+SpellDescription_26,"Senden 30 fit yarıçaplı bir aura içinde kutsal güç yayılıyor, sende ve diğer tüm dost yaratıklarda cesaret uyandırıyor. Büyü bitene kadar aura seninle birlikte hareket ediyor ve sende merkezleniyor. Bir Karşılaşma sırasında sen ve tüm müttefikler tüm Yetenek Sınamalarına 1d12 ekliyorsunuz."
+SpellDescription_27,Senden 30 fit yarıçaplı bir aura içinde şifa enerjisi yayılıyor. Büyü bitene kadar aura seninle birlikte hareket ediyor ve sende merkezleniyor. Bir Karşılaşma sırasında her turda sen ve aurada bulunan tüm müttefikler 2d6 can puanı geri kazanıyorsunuz. Karşılaşma dışında 20d6 can puanı kazanıyorsun.
+SpellDescription_28,"Son bir dakika içinde ölmüş bir yaratığa dokunuyorsun. Yaratık 1 can puanıyla hayata dönüyor. Bu büyü yaşlılıktan ölmüş bir yaratığı diriltemez, eksik vücut parçalarını da geri getiremez.
+
+(Büyünün üstündeki bir not şöyle diyor: 'ACİL DURUM İÇİN.')"
+SpellDescription_29,"Menzil içinde seçtiğin bir cesede yaşam ve zekâ görünümü veriyorsun; böylece ceset sorduğun soruları yanıtlayabiliyor. Cesedin hâlâ ağzı olmalı ve ölümsüz olmamalı. Ceset son 10 gün içinde bu büyünün hedefiyse büyü başarısız olur.
+
+Büyü bitene kadar cesede en fazla beş soru sorabilirsin. Ceset yalnızca yaşarken bildiklerini, bildiği diller dâhil, bilir. Cevaplar genellikle kısa, esrarengiz ya da tekrarlıdır ve ceset, ona düşmansan ya da seni düşman olarak tanıyorsa doğru bir cevap vermeye zorlanmaz. Bu büyü yaratığın ruhunu bedenine geri döndürmez, yalnızca onu canlandıran ruhu getirir. Dolayısıyla ceset yeni bilgi öğrenemez, öldüğünden beri olan hiçbir şeyi kavrayamaz ve gelecekteki olaylar hakkında tahminde bulunamaz."
+SpellDescription_30,"Senden 30 fit içindeki bitkilere sınırlı bir bilinç ve hareket yeteneği aşılıyorsun; onlara seninle iletişim kurma ve basit emirlerini izleme yeteneği veriyorsun. Bitkilere büyünün alanında son bir gün içinde olan olayları sorabilir, geçen yaratıklar, hava durumu ve diğer koşullar hakkında bilgi edinebilirsin.
+
+Alanda bir bitki yaratığı varsa, ortak bir dili paylaşıyormuşsunuz gibi onunla iletişim kurabilirsin, ama onu etkileyecek büyülü bir yetenek kazanmazsın.
+"
+SpellDescription_31,Yumruğun doğanın gücüyle dolar. Erişebildiğin bir yaratığa yakın dövüş büyü saldırısı yap. İsabet edersen hedef 4d8 + Büyü Yapma yetenek değiştiricin kadar ezici hasar alır ve bu hasar büyülü sayılır.
+SpellDescription_32,"Ruhunun derinliklerinde İlksel, ezoterik bir öfke uyandırırsın; bu öfke sana olağanüstü güç ve dayanıklılık verir. Bu öfkenin etkisi altındayken tüm hasara karşı Direncin olur ve tüm Güç sınamalarında Avantajla zar atarsın."
+SpellDescription_33,"Menzil içinde görebildiğin bir yaratığın karşısında hoplayıp zıplar ve onunla alay edersin. Yaratık bir Karizma Kurtulma Zarı'nda başarılı olmalıdır; yoksa 4d6 psişik hasar alır ve bir sonraki turunun sonuna dek yapacağı ilk saldırı zarında Dezavantaj yaşar. Başarılı olursa hasarın yarısını alır ve Dezavantaj yaşamaz. Yere serilmişken, kısıtlanmışken, tutulmuşken ya da hızın 0 iken bu büyüyü yapamazsın."
+SpellInfo_0,
+SpellInfo_1,"Evokasyon temel büyüsü
+Yapma Süresi: 1 eylem
+Kategori: Arkan
+Menzil: 120 fit
+Bileşenler: V, S, M (biraz fosfor, ildwood ya da bir ışıltı küresi kırığı)
+Süre: Konsantrasyon, en fazla 1 dakika"
+SpellInfo_2,"Konjürasyon temel büyüsü
+Yapma Süresi: 1 eylem
+Kategori: Arkan
+Menzil: 30 fit
+Bileşenler: V, S
+Süre: 1 dakika"
+SpellInfo_3,"Transmütasyon temel büyüsü
+Yapma Süresi: 1 eylem
+Kategori: İlksel
+Menzil: 30 fit
+Bileşenler: V, S
+Süre: Anlık"
+SpellInfo_4,"Transmütasyon temel büyüsü
+Yapma Süresi: 1 eylem
+Kategori: İlahi
+Menzil: 30 fit
+Bileşenler: V
+Süre: En fazla 1 dakika"
+SpellInfo_5,"1. seviye büyüleme
+Yapma Süresi: 1 eylem
+Kategori: İlahi
+Menzil: 30 fit
+Bileşenler: V, S, M (birkaç damla nehir suyu)
+Süre: Konsantrasyon, en fazla 1 saat"
+SpellInfo_6,"1. seviye büyüleme
+Yapma Süresi: 1 eylem
+Kategori: Arkan
+Menzil: 30 fit
+Bileşenler: V, S
+Süre: Duruma bağlı, en fazla 10 dakika"
+SpellInfo_7,"1. seviye kehanet
+Yapma Süresi: 1 eylem
+Kategori: Arkan
+Menzil: Kendi
+Bileşenler: V, S, M (bir tutam is ve tuz)
+Süre: Duruma bağlı, en fazla 10 dakika"
+SpellInfo_8,"1. seviye evokasyon
+Yapma Süresi: 1 bonus eylem
+Kategori: İlahi
+Menzil: Dokunuş
+Bileşenler: V, S
+Süre: Anlık"
+SpellInfo_9,"1. seviye kehanet
+Yapma Süresi: 1 eylem
+Kategori: İlahi
+Menzil: Kendi
+Bileşenler: V, S
+Süre: Anlık"
+SpellInfo_10,"1. seviye kehanet
+Yapma Süresi: 1 eylem
+Kategori: Arkan
+Menzil: 50 fit
+Bileşenler: V, S
+Süre: Duruma bağlı, anlık"
+SpellInfo_11,"1. seviye transmütasyon
+Yapma Süresi: 1 eylem
+Kategori: İlksel
+Menzil: Dokunuş
+Bileşenler: V, S, M (geleneksel bir 'Âppelskrutt')
+Süre: Anlık"
+SpellInfo_12,"1. seviye konjürasyon
+Yapma Süresi: 1 eylem
+Kategori: Arkan
+Menzil: 60 fit
+Bileşenler: V, S, M (biraz domuz derisi ya da tereyağı)
+Süre: Duruma bağlı, en fazla 1 dakika"
+SpellInfo_13,"1. seviye nekromansi
+Yapma Süresi: 1 eylem
+Kategori: İlahi
+Menzil: Dokunuş
+Bileşenler: V, S
+Süre: Duruma bağlı, anlık"
+SpellInfo_14,"1. seviye abjürasyon
+Yapma Süresi: 1 bonus eylem
+Kategori: İlahi
+Menzil: 60 fit
+Bileşenler: V, S, M (üzerine biraz kutsal metin yazılmış küçük bir parşömen)
+Süre: Konsantrasyon, en fazla 1 saat"
+SpellInfo_15,"1. seviye kehanet
+Yapma Süresi: 1 eylem
+Kategori: İlksel
+Menzil: Kendi
+Bileşenler: V, S
+Süre: Duruma bağlı, en fazla 10 dakika"
+SpellInfo_16,"1. seviye nekromansi
+Yapma Süresi: 1 eylem
+Kategori: İlahi
+Menzil: 30 fit
+Bileşenler: V
+Süre: Duruma bağlı, anlık"
+SpellInfo_17,"2. seviye kehanet
+Yapma Süresi: 1 dakika
+Kategori: Arkan
+Menzil: Kendi
+Bileşenler: V, S, M (özel olarak işaretlenmiş, değeri en az 25 gp olan çubuklar, kemikler ya da benzeri jetonlar)
+Süre: Anlık"
+SpellInfo_18,"2. seviye transmütasyon
+Yapma Süresi: 1 eylem
+Kategori: İlksel
+Menzil: Dokunuş
+Bileşenler: V, S, M (bir avuç meşe kabuğu)
+Süre: Konsantrasyon, en fazla 4 saat"
+SpellInfo_19,"2. seviye kehanet
+Yapma Süresi: 1 eylem
+Kategori: Arkan
+Menzil: Kendi
+Bileşenler: V, S, M (bir bakır sikke)
+Süre: Duruma bağlı, en fazla 10 dakika"
+SpellInfo_20,"2. seviye transmütasyon
+Yapma Süresi: 1 eylem
+Kategori: İlksel
+Menzil: Dokunuş
+Bileşenler: V, S, M (bir yaratıktan kürk ya da tüy)
+Süre: Konsantrasyon, en fazla 4 saat"
+SpellInfo_21,"2. seviye transmütasyon
+Yapma Süresi: 1 eylem
+Kategori: Arkan
+Menzil: 60 fit
+Bileşenler: V
+Süre: Duruma bağlı"
+SpellInfo_22,"2. seviye evokasyon
+Yapma Süresi: 10 dakika
+Kategori: İlahi
+Menzil: 30 fit
+Bileşenler: V
+Süre: Anlık"
+SpellInfo_23,"2. seviye Abjürasyon
+Yapma Süresi: 1 eylem
+Kategori: İlahi
+Menzil: Dokunuş
+Bileşenler: V, S, M (bir litre nehir suyu; bir dikişte içilmeli)
+Süre: Konsantrasyon, en fazla 10 dakika."
+SpellInfo_24,"2. seviye büyüleme
+Yapma Süresi: 1 bonus eylem
+Kategori: Arkan
+Menzil:  90 fit
+Bileşenler: V, S, M (bir semenderin kireçlenmiş gözü)
+Süre: En fazla 1 dakika."
+SpellInfo_25,"2. seviye büyüleme
+Yapma Süresi: 1 eylem
+Kategori: İlahi
+Menzil: 60 fit
+Bileşenler: V, S
+Süre: Duruma bağlı, 10 dakika"
+SpellInfo_26,"3. seviye evokasyon
+Yapma Süresi: 1 eylem
+Kategori: İlahi
+Menzil: Kendi (30 fitlik yarıçap)
+Bileşenler: V
+Süre: Konsantrasyon, en fazla 10 dakika"
+SpellInfo_27,"3. seviye evokasyon
+Yapma Süresi: 1 eylem
+Kategori: İlksel
+Menzil: Kendi (30 fitlik yarıçap)
+Bileşenler: V
+Süre: Konsantrasyon, en fazla 10 dakika"
+SpellInfo_28,"3. seviye abjürasyon
+Yapma Süresi: 1 eylem
+Kategori: İlahi
+Menzil: Dokunuş
+Bileşenler: V, S
+Süre: Anlık"
+SpellInfo_29,"3. seviye nekromansi
+Yapma Süresi: 1 eylem
+Kategori: İlahi
+Menzil: 10 fit
+Bileşenler: V, S, M (yanan tütsü)
+Süre: Duruma bağlı, en fazla 10 dakika"
+SpellInfo_30,"3. seviye transmütasyon
+Yapma Süresi: 1 eylem
+Kategori: İlksel
+Menzil: Kendi (30 fitlik yarıçap)
+Bileşenler: V, S
+Süre: Duruma bağlı, en fazla 10 dakika"
+SpellInfo_31,"2. seviye transmütasyon
+Yapma Süresi: 1 eylem
+Kategori: İlksel
+Menzil: Dokunuş
+Bileşenler: V, S, M (elinin etrafına dolanmış bir dal ökseotu)"
+SpellInfo_32,"2. seviye evokasyon
+Yapma Süresi: 1 eylem
+Kategori: İlksel
+Menzil: 60 fit
+Bileşenler: V, S"
+SpellInfo_33,"2. seviye büyüleme
+Yapma Süresi: 1 eylem
+Kategori: Arkan
+Menzil: 15 fit
+Bileşenler: V, S (alaycı bir dans)"
+SpellInfo_Loading_SpeakWithDead_Level,3. Seviye nekromansi
+SpellInfo_Loading_SpeakWithDead_CastingReq,"Yapma Süresi: 1 eylem
+Menzil: 10 fit
+Bileşenler: V, S, M (yanan tütsü)
+Süre: 10 dakika"

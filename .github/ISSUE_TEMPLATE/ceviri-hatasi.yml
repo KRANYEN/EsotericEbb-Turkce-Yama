@@ -1,0 +1,54 @@
+name: Çeviri hatası
+description: Yanlış, eksik ya da doğal olmayan bir çeviri bildirin
+title: "[Çeviri] "
+labels: ["çeviri"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bildiriminiz için teşekkürler. Ekran görüntüsü eklemek düzeltmeyi çok hızlandırır.
+  - type: dropdown
+    id: tur
+    attributes:
+      label: Hata türü
+      options:
+        - Anlam hatası
+        - Yazım / dil bilgisi
+        - Terim tutarsızlığı
+        - Taşan ya da kesilen metin
+        - İngilizce kalan metin
+        - Diğer
+    validations:
+      required: true
+  - type: input
+    id: yer
+    attributes:
+      label: Oyundaki yer / sahne
+      placeholder: "Ör. Tolstad, çay dükkânı önü"
+    validations:
+      required: true
+  - type: input
+    id: karakter
+    attributes:
+      label: Konuşan karakter (varsa)
+      placeholder: "Ör. Snell"
+  - type: textarea
+    id: mevcut
+    attributes:
+      label: Şu anki Türkçe metin
+    validations:
+      required: true
+  - type: textarea
+    id: oneri
+    attributes:
+      label: Önerilen düzeltme (isteğe bağlı)
+  - type: textarea
+    id: ekran
+    attributes:
+      label: Ekran görüntüsü
+      description: Görseli buraya sürükleyip bırakabilirsiniz.
+  - type: input
+    id: surum
+    attributes:
+      label: Yama sürümü
+      placeholder: "v1.0"

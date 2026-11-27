@@ -1,0 +1,338 @@
+ID,TR
+Quest_1_1,Havaya Uçan Çay Dükkânı
+Quest_1_2,"Tolstad'a geliş amacın, havaya uçan bir çay dükkânını araştırmak. Dükkânın yerini bul ve içeri gir."
+Quest_1_3,Sikke Lordu Darrow çay dükkânının girişini kapattırmış. Yasal yoldan girmek istiyorsan onun icazetini alman gerek.
+Quest_1_4,Çay Dükkânı'na girmeyi başardın. Soruşturma vakti!
+Quest_1_5,"İpucu: Yıkıntıların arasında büyülü, metal bir broş buldun. Yarı yarıya erimişti. Sıradan hiçbir ateş büyülü bir eşyaya zarar veremez; bunun gibi önemsiz bir tanesine bile."
+Quest_1_6,"İpucu: Harap olmuş çay presinde kalmış Kargamesh çayı buldun. Makinenin durumu, patlama anında birinin çay demlediğini açıkça gösteriyor."
+Quest_1_7,"İpucu: Arka ofise açılan demir kapı, menteşeleri eridikten sonra patlamayla yerinden fırlamış. Demek ki patlama kesinlikle orta odada başlamış ve son derece sıcakmış."
+Quest_1_8,İpucu: Yok edilemeyen kâğıdıyla nam salmış büyülü bir dergi olan The Undercommon'ın bir sayısını buldun.
+Quest_1_9,Molozların altında bir ceset buldun. Bir elfin cesedi. Bunu Leydi Sageleaf'e bildirmelisin.
+Quest_1_10,Leydi Sageleaf'i aptalın teki olduğuna ikna ettin; böylece şehrin resmî açıklamasıyla çelişmek zorunda kalmadın. Seçim günü Sikke Lordu'yla konuşmalısın. Buna sevinecektir.
+Quest_1_11,Leydi Sageleaf'e ihtiyacı olanı verdin - şehrin resmî açıklamasını çürütecek kanıtı. Taraf seçtin. HWBT artık kesinlikle senden yana olacaktır.
+Quest_1_12,Şimdi işin can alıcı kısmı: sorumluyu bulmak. Bu Ateş Topu Kolyesini Norvik'e kim getirdi? Kim kullandı? Peki neden? Bunu çözmek için seçime kadar vaktin var.
+,
+,
+,
+,
+Quest_2_1,Tolstad Ejderhası
+Quest_2_2,"Tolstad'daki bir goblin kabile reisi olan Leydi Sageleaf'in isteği üzerine buradasın. Hemen git, onu gör. Goblin Bahçesi'nde; Tolstad'ın güney ucunda."
+Quest_2_3,"Leydi Miska Sageleaf'le konuştun ve onun piyonlarından biriyle, Snell adlı bir goblinle ortak bir operasyona giriştin. Umalım da ayağına fazla dolaşmaz."
+,
+Quest_3_1,Sikke Lordu'nun Buluşması
+Quest_3_2,"Çay Dükkânı'na girme iznin yok. Tolstad Kaymakamı Sikke Lordu Darrow'dan yetki almalısın. Konağının Tolstad'ın ortasında, tepenin yukarısında olduğunu biliyorsun."
+Quest_3_3,Kaymakam seninle görüşmek istiyor. Ama gündüzleri meşgul. Kapıları hava kararınca açılacak.
+Quest_3_4,Çay Dükkânı'na erişim karşılığında Sikke Lordu Nicholas Darrow'a yemin ettin. Efendine iyi hizmet ediyorsun.
+Quest_3_5,Sikke Lordu Nicholas Darrow'a yemin etmeyi reddettin. O da karşılığında Çay Dükkânı'na girmene izin vermedi. İçeri girmenin başka bir yolunu bulmalısın.
+Quest_3_6,Bir şekilde dil döküp Sikke Lordu'nu atlatmayı başardın. Artık Çay Dükkânı'na girebilirsin ve önce uğursuz bir anlaşmaya razı olmak zorunda da kalmadın. Güzel!
+Quest_3_7,Sikke Lordu'yla görüşmeni kaçırdın. Onun yerine melek Ettir'den bir mesaj aldın.
+,
+Quest_4_1,Kabaran Tüyler
+Quest_4_2,Çay Dükkânı'nın sahibinden haber yok. Bu kuş adamı bul ve ne bildiğini öğren.
+Quest_4_3,"Çay Dükkânı'nın sahibi, patlamadan hemen önce dükkânı terk etmiş. En son aşağıya doğru giderken görülmüş."
+Quest_4_4,Çay Dükkânı'nın sahibinin sarhoşken gizli kaçış planıyla övündüğü duyulmuş: kendini bir sandığa koyup Reeds'e göndermek. Suyolu Manzarası'ndaki depoya bakmalısın.
+Quest_4_5,"Drummer, Reeds'e ihraç edilmek üzere bir sandığa saklanmıştı. Onu bulup Çay Dükkânı ve yasa dışı kaçakçılık işi hakkında sorguladın. Tam patlama saatinde bir bilgi simsarıyla bir Hürgezer arasında bir görüşme planlandığını söyledi."
+Quest_4_6,"Drummer'ı kâğıtlarını almadan serbest bıraktın. Belki gider, belki kalır. Kim bilir?"
+Quest_4_7,"Drummer'ın kâğıtlarını aldın; şehirden öyle kolayca ayrılamayacak. Belki yine de sıvışır, belki etrafta kalır. Kim bilir?"
+Quest_5_1,Kilit Tanık
+Quest_5_2,Patlama sırasında Sütun Yolu'nda 'Frank oğlu Frank' adında biri görülmüş ama sonra sakin sakin aşağı inmiş. Sarı giyimli bu garip adamı bul ve sorgula. Kıyı çevresindeki zengin maceracılar sık sık sahte ad olarak Frank oğlu Frank'i kullanır.
+Quest_5_3,'Ördek' Alt Şehir'de sarı giyimli bir adam gördü. Adam Kripta girişinin önünden geçip Güney Mağaraları'na doğru gitti.
+Quest_5_4,"Gazete büfesindeki çocuk Arn, sarı giyimli bir adamın olay yerinden ayrılırken görüldüğünü söylüyor. Aşağıya doğru gidiyormuş. Ayrıca Hürgezer işleriyle ilgileniyormuş..."
+Quest_5_5,"Moongore, sarı giyimli bir adamın Alt Şehir'den geçtiğini gördü. Adam Güney Mağaraları'ndan geçmiş."
+Quest_5_6,"Kraaid, 'daha aşağıdaki' bir 'gizli kapıyı' arayan sarı giyimli bir insanla karşılaştı."
+Quest_5_7,"Viira, ünlü bir devrimcinin seçim boyunca Norvik'i ziyaret ettiğini anlattı; büyük olasılıkla bu sarı giyimli adam. Nerede olduğunu bilmiyor."
+Quest_5_8,Meriadoc Moonwatch'ı Jor Sütunu'nun en alçak noktasında buldun ve onu korkunç trolden kurtardın.
+Quest_5_9,"Patlamadan hemen sonra Meriadoc, görünmez bir 'dumanlı adamın' Sütun Geçidi'ni koşarak geçip Jor Sütunu'na 'girdiğini' gördü. Büyülü görüşü sayesinde peçeyi aşıp gördü ve bunun yarı açık bir Jor Geçidi olması gerektiğine yemin ediyor."
+Quest_6_1,Jor Geçidi
+Quest_6_2,"Patlamadan hemen sonra görünmez, 'tüten' bir adamın Jor Sütunu'na girdiği görülmüş. Şimdi onu takip etmenin bir yolunu bulmalısın. Sana yardım edebilecek kadim, güçlü bir varlığın yardımını ara."
+Quest_6_3,Visken'e göre bir Astral Yansıtma büyü parşömeni bulman gerekiyor. Bulursan Sütuna girebilmen için onu senin üzerinde kullanacak.
+Quest_6_4,"Bir Astral Yansıtma Parşömeni buldun ve Visken'e verdin. Onu çağırırsan, vakti geldiğinde Sütuna girmene yardım edecek."
+Quest_6_5,"Olzis, bir zümrüt taş bulmanı önerdi. Bulursan onu bir <i>Jor Anahtarı'na</i> dönüştürecek."
+Quest_6_6,"Sfenkse bir mücevher verdin; o da içine yoğun, kadim bir büyü akıttı. Artık Sütuna ister yalnız ister başkalarıyla girmeni sağlayacak bir Jor Anahtarın var."
+Quest_6_7,"Ever-Glad, iş teklifini kabul edersen seni Sütuna götürmeyi önerdi."
+Quest_6_8,Tekinsiz aberasyonun iş teklifini kabul ettin; karşılığında sana Sütuna ister yalnız ister başkalarıyla girmeni sağlayacak bir parola verdi.
+Quest_6_9,Sütuna yalnız girdin.
+Quest_6_10,Snell'le Sütuna girdin ama onu karanlıkta kaybetmiş gibisin.
+Quest_6_11,Snell ve Ettir'le Sütuna girdin ama onları karanlıkta kaybetmiş gibisin.
+Quest_7_1,Elf Bağlantısı
+Quest_7_2,Çay Dükkânı'nın enkazının altında bir elf cesedi buldun. Güvenli saklanması için Ölüevine taşındı.
+Quest_7_3,Ölü elfe Ölülerle Konuşma büyüsünü kullandın. İlginç bilgiler edindin. Şimdi diğer ipuçlarının peşine düşme zamanı. Belki de etrafa sormalısın...
+Quest_7_4,"Visken otopsi sonucunu verdi. Elf yangında, anında ölmüş."
+Quest_7_5,"Alfoz, Pinja'yla yaptığı anlaşmayı anlattı. Masum olduğunu iddia ediyor."
+Quest_7_6,"Viira, elf simsarla yaptıkları anlaşmayı anlattı. İşi halletmesi için Lisa adlı bir yüklenici gönderilmiş."
+Quest_7_7,Gece bir Illym Koruyucusu belirdi. Ölü elfin bir hain olduğunu anlattı ve onun yol açtığı rahatsızlık için 'özür diledi'. Cesede bir bakmalısın.
+Quest_7_8,"Visken'e göre elfin cesedini akrabaları almış. Onu kim fark ettiyse, Norvik'te kimsenin daha fazla araştırma yapmasını istememiş."
+Quest_8_1,Serbest Çalışan Bir Cadı
+Quest_8_2,Patlama günü Çay Dükkânı'nda bir toplantı planlanmıştı: bir <i>cadıyla</i> görüşme. Onu bul ve ne bildiğini öğren.
+Quest_8_3,"'Lisa' diye bilinen cadı, Suyolu'ndaki Hürgezerler için serbest çalışıyor. Viira onun yerini bilmediğini söylüyor."
+Quest_8_4,Rixbiter'ı sihirli kuyusunun parolasını vermeye ikna ettin; cadı güya orada takılıyor. Kuyu Alt Şehir'e iniyor...
+Quest_8_5,Lisa'yı Alt Şehir'de buldun. Masum olduğunu iddia ediyor.
+Quest_8_6,"Lisa, Drummer'ın işleri hakkında pek bir şey bilmiyordu. Çay Dükkânı'nı onun kendi eliyle havaya uçurduğuna inanmıyor. Kimin yaptığını da bilmiyor."
+Quest_8_7,"Cadı, Pinja'Athena'nın eski bir dostuydu ve patlama günü onunla buluşması gerekiyordu. Patlamanın, kendisi varmadan önce gerçekleştiğini söylüyor."
+Quest_8_8,"Cadı, tesadüfen patlamadan kıl payı kurtulunca başı belaya girmesin diye Alt Şehir'e saklanmış. Her halükârda onu tutuklayamazsın, o yüzden başka yerlere bakma vakti."
+Quest_9_1,Sağlam ve Emniyetli
+Quest_9_2,"Drummer'ın ofisinde, Çay Dükkânı'nın arkasında gizli bir kasası var."
+Quest_9_3,Drummer'ın kasasını açtın. Harika iş çıkardın.
+,
+,
+Quest_10_1,Kehanet Telleri
+Quest_10_2,"Lisa, kehanet büyüsündeki doğal yeteneğini kanıtlamanı istiyor. Ona bir 'maw turtası' getirirsen sana işini kolaylaştıracak bir numara öğretecek..."
+Quest_10_3,Nadir 'maw turtasını' temin etmeyi başardın. Bu Lisa'yı mutlu etmeli.
+Quest_10_4,Kehanet konusundaki doğal yeteneklerini kanıtladın. Cadı biraz etkilendi ve bu işten güzel bir büyü çıkardın.
+Quest_11_1,Görevi Bitir
+Quest_11_2,"Konuşman gereken herkesle konuş. İşin bitince Snell'le oy sandığına git. 
+
+Bunca Yırtıklar'dan sonra, bitirmek için harika bir Tel değil mi bu?"
+Quest_11_3,Önümüzdeki günler Norvik tarihinin en ilginç günleri olacak. Maalesef senin için sadece bir an olacak. Seçimlerine bağlı olarak bu ÇAĞ'ın başında farklı konumlarda bulunabilirsin. Ama nedense içten içe uğursuz bir hesaplaşmanın yaklaştığını hissediyorsun. EGON bu yeni dünyada hayatta kalmana izin verecek mi?
+,
+,
+,
+,
+,
+,
+,
+,
+,
+Quest_14_1,Seçim Haftası
+Quest_14_2,Norvik tarihinin ilk seçimi sadece birkaç gün sonra yapılacak. Kime oy vereceksin?
+Quest_14_3,Son birkaç günde Norvik Partisi'ne olan tercihini {NATIONALIST} gösterdin. Gerçek bir Urth Muhafızları gazisi!
+Quest_14_4,"Her modern adam gibi, Hürgezer söylemlerinden en az {FREESTRIDER} söz ettin."
+Quest_14_5,Ölüevi'nde uyandığından beri Azgalcılık hakkında yaklaşık {AZGALIST} olumlu görüş bildirdin. İnsanı eski günlere götürüyor.
+Quest_14_6,"Belli ki Norvik'in gelecekteki tanrı-büyücü-kralı olman gerektiği konusunda çok net konuşuyorsun. Bunu {ARCANIST} söyledin, gerçek sohbetlerde, gerçek insanlara."
+Quest_14_7,Siyaset sana göre değil. Konu açıldığında {APOLITICAL} böyle söyledin. Apolitik olmak ne güzel!
+Quest_14_8,"<i>Tarımcı</i>.
+
+Kanında var. Çoğunlukla toprak. Sohbetler sırasında bir kısmını {AGRARIAN} kez dışarı attın."
+Quest_14_9,"Şimdi biliyorsun. Hazırsın.
+
+SEÇİM GÜNÜ'ne hazırsın."
+Quest_45_1,Demokrasileşme
+Quest_45_2,"Şehir değişiyor. Sen de öyle. Siyasi görüşlerinde hep değişken oldun ama şimdi, gerçekten seçim yapma vakti.
+
+İnsanlara kime oy vereceklerini sorma yeteneğinin kilidini açtın. İçindeki derin bir dürtü sesleniyor: sormalısın. Sormak ZORUNDASIN. Tekrar tekrar. En az yirmi kez. Peki, on.
+
+Şu ana dek insanlara {DEM} sordun."
+Quest_45_3,"İnsanlara kime oy vereceklerini sorarak demokrasi FİKRİNİ başarıyla yaydın. Son derece yardımsever davranışın sayesinde herkesin hali artık daha iyi.
+
+Sen gerçek bir kahramansın."
+Quest_15_1,Daire Meydanı Çatışması
+Quest_15_2,"Bir ork ile bir grup cüce arasında işler kilitlenmiş. Cüceler bir miting yapmak istiyor, ork onları durdurmak için gönderilmiş."
+Quest_15_3,Alfoz miting yapmaya yasal haklarının olduğunu söylüyor.
+Quest_15_4,Viira cücelerin yasal belgelerinin süresinin dolduğunu iddia ediyor.
+Quest_15_5,"Alfoz sonunda sana yumruk attı, ardından cüceler ustaca geri çekildi. Viira'yla konuşmalısın."
+Quest_15_6,Alfoz'u (daire) meydanından ayrılmaya ikna ettin. Viira'yla konuşmalısın.
+Quest_15_7,Azgal cücelerinin Daire Meydanı'ndan ayrılmasını sağladın. Ama ne pahasına?
+Quest_16_1,Genç ve Aptal
+Quest_16_2,Tolstad'daki ilk gününde bu akşam Suyolu'nda bir bela çıkacağını duyuyorsun. Bir göz atmalısın.
+Quest_16_3,Bir kız Üst Tolstad'da bir Azgal dergisi dağıtıyordu. Oraya pek uymuyor gibiydi ve bu akşam Suyolu'na gitmekten söz etti.
+Quest_16_4,Bu akşam Suyolu'nda bir 'Norvik Direnç' buluşmasına dair bir not buldun. Eyvah.
+Quest_16_5,Modissa ve Azgalcı Gençlik'in yanında yer aldın. Gazetelerini dağıtma hakları var.
+Quest_16_6,Rollo ve Norvik Direnç'in yanında yer aldın. Şehirlerinin çıkarı için çalışıyorlar.
+Quest_16_7,Genç Azgallar ile Norvik Direnç arasındaki çatışmayı çözmeyi başardın. Bir ölçüde.
+Quest_17_1,Bakır Matbaa Hummâsı
+Quest_17_2,Tolstad'da bir Azgalcı gazete basılıyor. Bu bakır matbaanın yerini ve gizli editörün adını bulmalısın.
+Quest_17_3,Gazete Sütun Geçidi'ndeki bir dairede basılıyor. Son derece yasa dışı. Onlara yardım edebilir ya da Hürgezerlere ihbar edebilirsin.
+Quest_17_4,Modissa'nın seçim sayısını eksiksiz basabilmesi için daha fazla mürekkep lazım. Senden 'Suyolu' bölgesindeki 'Lonca Deposu' içinde 'Quillwell Kartuşları' bulmanı istedi.
+Quest_17_5,Lonca Deposu'na girip bir 'Quillwell' mürekkep kartuşu aldın. Modissa'ya götürme zamanı.
+Quest_17_6,"Modissa'yı yazısını yumuşatmaya ikna ettin. Seçim sayısı seçime odaklanan, sağlam ve sıradan bir Azgalcı sayı olacak."
+Quest_17_7,Modissa yazısını yumuşatacağını söylüyor. Nasıl ve ne kadar yapacağı henüz belli değil.
+Quest_17_8,Alfoz'u Modissa'nın yazısını onaylamaya ikna ettin. Seçim sayısı şehirde iyisiyle kötüsüyle ses getirecek.
+Quest_17_9,Modissa'ya verdiğin mürekkep Ezgi'nin daha fazla nüshasını basmalarına yardım edecek. Artık seçim sayısını eksiksiz basabilirler.
+Quest_17_10,Matbaanın yerini Viira'ya bildirdin. Seçim sayısı çıkmadan kapatacaklar. Tabii Azgalcılar arkasında senin olduğunu bilmeyecek...
+Quest_18_1,Norvik Direnç
+Quest_18_2,Silindirhane'de toplanan 'saf' Milliyetçilerden oluşan gizli bir cemiyetin adını duydun. Çok güçlü olmalılar.
+Quest_18_3,Rollo ve arkadaşları Silindirhane'de buluşuyor. Direniş'in içindeki gizli irtibatları adına Hürgezerlerden bir belge çalmanı istiyorlar.
+Quest_18_4,Askanii-Reeds Ticaret Şirketi'nin şehirle her limanın münhasır arazi haklarına dair bir sözleşme imzaladığı anlaşılıyor. Suyolu'nun tamamı dahil. Karşılığında Hürgezerler Kaymakam'ın birkaç özel işini finanse etmiş. Bu ortaya çıksa ortalık birbirine girerdi.
+Quest_18_5,Belgeleri Rollo'ya verdin. Bunun şehri nasıl etkileyeceği belirsiz.
+Quest_18_6,Belgeleri Ajan Viira'ya geri verdin ve onu şehirdeki Hürgezerlere karşı kurulan komplodan haberdar ettin.
+Quest_18_7,Çocukları Silindirhane'den gönderdin. Artık toplantılarını burada yapmayacaklar.
+Quest_18_8,Turuncu Defteri Modissa'ya verdin. Onunla ne yapacağını kesin biliyordur.
+,
+Quest_19_1,Sermaye Egemenliği
+Quest_19_2,Askanii-Reeds Ticaret Şirketi'nin dostu olduğun için Viira sana bir iş önerdi: yerel girişimcilere AEFA'ları (Askanii Ekonomik Hürgezer Mutabakatı) dağıtmak.
+Quest_19_3,Bir AEFA'yı Visken'e verdin.
+Quest_19_4,Bir AEFA'yı İksir Satıcısı'na verdin.
+Quest_19_5,Bir AEFA'yı Rixbiter'a verdin.
+Quest_19_6,Bir AEFA'yı Ciltçi'ye verdin.
+Quest_19_7,Bir AEFA'yı Thalassos'a verdin.
+Quest_19_8,Bir AEFA'yı Oyu'ya verdin.
+Quest_19_9,"Altın Orda'nın dehşet verici suretiyle, Büyükelçi Ivcx'le hoş bir sohbet ettin."
+Quest_19_10,Viira o gergin konuşmadaki performansından memnun kaldı ve sana Askanii-Reeds Ticaret Şirketi'nde bir gelecek öneriyor.
+Quest_19_11,Viira davranışına çok öfkelendi ve ileride bunun intikamını alacağına söz verdi. Hürgezerler artık dostun değil.
+Quest_19_12,Ivcx'e karşı durdun ve Hürgezerlerin Norvik üzerindeki hakkını pekiştirdin. Viira performansından son derece memnun ve sana Devrim'de büyük bir gelecek vaat ediyor.
+,
+Quest_21_1,Sütmerak
+Quest_21_2,"Kron kapma. Kuruş kovalama. Kasa kaçırma. Anlatmanın pek çok yolu var.
+
+<b>Zengin ol. Ya da çabalarken öl.</b> Bunu yapmanın tek yolu belli ki bu süt dağıtımı işini kapmak. Sabah Suyolu çevresine bakmayı dene..."
+Quest_21_3,"Ost sana rastgele insanlara satman için beş şişe süt verdi. Seçimden sonra bu harika plandan alacağı 10,000 kronla dönmeni bekliyor.
+
+Belli ki zengin olmanın tek yolu bu."
+Quest_21_4,Sütü satmayı reddettin. Belli ki bir dolandırıcılıktı.
+Quest_21_5,Beş şişe bozuk sütü 10.000 krona satmayı başaramadın. Ost şaşırmadı.
+Quest_21_6,"Seçim günü Ost'a 10,000 kron verdin. Şaşırdı."
+Quest_22_1,Valkiri
+Quest_22_2,"Kaymakam Darrow için çalışan melek Ettir, bu soruşturma sırasında oda arkadaşın. Onu kaçamak ama ilginç buluyorsun. En zor teknikle daha fazlasını öğren: onunla konuşmak."
+Quest_22_3,Ettir'in sana açılmasını sağladın. Belli ki tuhaf bir yaratık; ona gerçekten yer açmayan bir şehirde yalnız yaşıyor. Şehrin çok altına indiğinde soruşturmanda sana yardım etmeyi teklif etti...
+Quest_22_4,Meleği Alt Şehir'de buldun. Yine de inişinde daha da ilerlemeden sana katılmayacak.
+Quest_22_5,Şehrin altındaki bu en alt seviyeyi keşfederken Ettir grubuna katılıyor.
+Quest_23_1,Kayıp Paladin
+Quest_23_2,"Norvik'li Lord Gorm kayboldu. Efsanevi paladinin şehrin çok altında yok olduğu söyleniyor... 
+
+<b>Kayıp Paladin'i bul. Seni kahraman yapar.</b>"
+Quest_23_3,Alt Şehir'de resmî bir Paladin Mührü buldun. Lord Gorm'a ait olmalı denecek kadar yüksek rütbeli görünüyor. Bir ceset bulamasan da büyük olasılıkla zindanın kurbanı oldu.
+Quest_23_4,Lord Gorm'u Öte'de buldun. Ama bunu Darrow'a bildirmeli misin? Doğru seçimin ne olduğunu ancak zaman gösterecek.
+Quest_24_1,Altın Hat
+Quest_24_2,"Klan Toprakları'nda jeopolitik bir çatışma sürüyor. Askanii kökenli buçuklukların yurdu, <i>Altın Hat</i> denen sınırla ikiye bölünmüş. Batıyı Göksel varlıklar elinde tutuyor. Belki daha fazlasını öğrenmelisin?"
+Quest_24_3,Jehanne'nin ailesi Altın Hat'ta savaşıyor. Açlık çekiyorlar.
+Quest_24_4,"Snurre, Tavşanayak Klanı'ndan ve Carrot'ın uzak kuzeni."
+Quest_24_5,"Oyu, Kargamesh kökenlilerin çoğu gibi Klan Toprakları'ndaki akrabalarını desteklemek istiyor."
+Quest_24_6,"Ivcx, Altın Hat hakkında bildiklerini paylaştı: ateşkesin nasıl korunacağını ve Orda'nın bölgeyi daha diplomatik yollarla nasıl ele geçirmeyi planladığını. Ama sonuçta buçukluklara özerklik tanınmayacak."
+Quest_25_1,Çekiç & Gayret
+Quest_25_2,"Rollo, Hürgezerlerden toplanan bilginin Azgallarla paylaşılması gerektiğine inanıyor. Senden Modissa'yı bir toplantıya davet etmeni istiyor."
+Quest_25_3,Modissa daveti kabul etti ve ekibiyle Silindirhane'ye gelecek. Karmaşaya hazır ol.
+Quest_25_4,"Modissa ile Rollo Hürgezer sözleşmesi hakkında konuştu. Ezgi'nin seçim günü sayısında bir ifşa yazısı basacak, sonra diğer gazetelere belgelerin kopyaları verilecek."
+Quest_25_5,"Modissa ve Rollo, Hürgezer sözleşmesi üzerine konuştu. İkisi birlikte belgelerin kopyalarını şehirdeki bütün büyük gazetelere gönderecek."
+Quest_30_1,Ezoterik Cezir
+Quest_30_2,"Jor Diyarı'nın bir ritmi var ve onun sesini duydun. Bu sesi, Jor'un sana en yakın Sütunu'nda bul. Çok derinlere uzanıyor; her katını incele."
+Quest_30_3,"Sütun Sokağı'nda, Jor Sütunu'nun yanında meditasyon yaptın."
+Quest_30_4,"Sütun Geçidi'ndeki fısıltılarla konuştun. En hafif deyişle, hiç de iç açıcı değiller."
+Quest_30_5,"Alt Şehir'de, Sütunun içindeki seslerle bir bağ kurdun. Seni sarsan bir şey gördün."
+Quest_30_6,Jor Sütunu'nun dibini inceledin; Altkıyı Yolu'nun yemyeşil tümseklerinde kayboluyor.
+Quest_30_7,"Uykuda gibi görünse de bu Jor Sütunu içeride son derece hareketli. Ölülerin ruhları içinden akıyor. Onları duyuyorsun.
+
+Şimdilik öğreneceklerin bu kadar."
+Quest_31_1,Nehir Alsın Seni
+Quest_31_2,Seni bazı balıkçılar Ölüevine getirdi. Ama nehre düşüşünden nasıl sağ çıktın?
+Quest_31_3,"Seni nehirden kurtaran, denizadamı Thalassos'tu. Ama o, seni Ölüevine bıraktığında ölü olduğunu söylüyor."
+Quest_31_4,Nehre düştüğün yeri tam olarak buldun: Bisiklet parkı! Biri seni itmiş olmalı.
+Quest_31_5,Seni geri getiren Visken'di; Leydi Sageleaf adına. Ama neden?
+Quest_31_6,Leydi Sageleaf ölümünü duydu ve seni geri getirmesi için Visken'i tuttu. Yalnızca başka bir ruhban beklemek istemediği için. Vay be.
+Quest_31_7,"Genç kız Freydis'ti. Seni o öldürdü. Ve ölümden dönmene çok sinirlendi.
+
+Bütün bu çile, açıkçası, son derece utanç verici."
+Quest_32_1,Ölüevi Hüznü
+Quest_32_2,Visken adındaki solgun adam çok şüpheli. Ölüevinde neler döndüğünü bul.
+Quest_32_3,Kobold güvenlik görevlisi fazladan para kazanmak için Süt Turu yapıyor. Ama neden?
+Quest_32_4,Şu kara şövalyenin Visken'le bir bağı var gibi. Çok ürkütücü.
+Quest_32_5,"Paralı asker Razz, belli ki Visken için çalışıyor. Her nasılsa."
+Quest_32_6,"Korkunç krokolisk Kraaid, bir şekilde Visken için çalışıyor gibi. Solgun adam, böyle dostları olduğuna göre garip biri olmalı..."
+Quest_32_7,Visken'in güçlü bir ölümsüz sihirbaz olduğunu öğrendin. Bir <i>LICH</i>. Ama bu konuda ne yapabilirsin?
+Quest_32_8,"Visken'in 'Yardımcıları'ndan birkaçını Tolstad'ın dört bir yanında buldun. Solgun adamın kendisi de bir tür kötü dâhi olmalı. Daha fazla araştırman gerek ve sana bir ipucu verildi: gece yarısından sonra Ölüevini ziyaret et. <i>Yalnız</i>. İş sertleşebilir, o yüzden hazırlıklı git."
+Quest_32_9,Visken'i ve piyonlarını Ölüevinde küçük bir parti verirken buldun; sana karanlık bir pazarlık teklif etti.
+Quest_33_1,Tarikat Suikastı
+Quest_33_2,Bir suikastçı canına kastetmeye geldi. Hayatta kaldın ama saldırgan kaçtı. Ezoterik bir maskeden başka ipucun yok; her an geri dönebileceklerine hazırlıklı olmalısın.
+Quest_33_3,"Gece tek başına yürürken maskeli bir suikastçı sana saldırdı. Her kimse, tarikat işi gibi duruyor. Yalnız kalmanı bekledikleri belli olduğuna göre, bu kesinlikle özellikle seni öldürmek isteyen biri."
+Quest_33_4,"Suikastçıyla Alt Şehir'de karşılaştın. Maskeli saldırgan, çok aşağılara inen belli bir gizli yolu koruyor gibiydi..."
+Quest_33_5,"Suikastçının izini şehrin çok altındaki Eski Hapishane'ye kadar sürdün. Saldırgan, Sikke Lordu Darrow'un kızı Freydis çıktı. Bu yüzden onu bırakmaktan başka çaren kalmadı. Şimdi de hamisiyle görüşme zamanı..."
+Quest_33_6,"Daha da derinlere inerken, inindeki bir Trifler'le karşılaştın. Onunla sohbet ettin; saldırıların arkasındaki o gibi görünüyor ama artık olan olmuş.
+
+Ne yapacaksın? Onu tutuklayacak mısın?"
+Quest_34_1,Sınıf Çatışması
+Quest_34_2,"Her konuda bir fikrin var. Şimdi bir yol seçme vakti.
+
+<i>Ruhban. Düzenbaz. Büyücü.</i> Ya da başka bir şey?"
+Quest_34_3,"Kendini {CLERIC} Norvik'in <b>O Ruhbanı</b> ilan ettin. Senin gibi gerçek bir insan ruhbanına yakışan, görkemli bir unvan."
+Quest_34_4,Şimdiye kadar {ROGUE} açıkça belirttin: sen bir Hıyar Düzenbazsın! Ve Tolstad'ın en havalı sinsisi olmana kimse engel olamaz.
+Quest_34_5,Şu ana dek {WIZARD} büyücü olduğunu söyledin. Öylesin de zaten. Üstündeki kılığa rağmen asıl yeteneğin Arkan'da yatıyor. Besbelli.
+Quest_34_6,İlksel uyumunu gösterdikten sonra artık kendine Druid adayı diyebilirsin. Bu yolun sana ne kadar ilginç geleceğini zaman gösterecek... insanlara bundan {DRUID_Choice} söz ederek.
+Quest_34_7,"Kendini bir Ozan ilan ettin. Dans eden bir ozan, güya. Geçmişin düşünülürse bunu gerçekten meşru bir yan uğraşa çevirebilirsin. Şimdiye dek insanlara {BARD_Choice} söyledin."
+Quest_34_8,Slogdog'u yiyip sağ kaldın; böylece ilksel savaşçının yolunu öğrendin. Öfkeyle ve işlenmemiş etle dolu bir yol. Dolayısıyla zaten neredeyse bir Askanii Barbarısın. Tebrikler. Bunu {BARB_Choice} kez etrafa duyurdun.
+Quest_34_9,Kendini buldun. Tebrikler.
+Quest_35_1,Anka Cildi
+Quest_35_2,"Nehirdeki maceranın ardından eski Büyü Kitabın mahvoldu! Onu yeniden ciltleyebilecek bir hizmet sağlayıcı bul.
+
+<b>Mahvolmuş Büyü Kitabını tamir ettir, kahretsin!</b>"
+Quest_35_3,"Suyolu Manzarası'nda bir ciltçi buldun. Dua Kitabını onarmayı kabul etti ama iş için 250 Kron ödemen gerek. Ayrıca iş ertesi sabaha kadar sürecek. Daha doğrusu öğleden sonraya, çünkü kendisi bir baykuş. Baykuşlar gece hayvanı gibi görünüyor. Ya da belki ciltçilere has bir şey. Yargılayıcı olma."
+Quest_35_4,"Dua Kitabını geri almayı başardın; yeniden ciltlenmiş, pırıl pırıl ve yepyeni gibi. Bu, büyüleri ezberlemene çok yardımcı olacak!"
+Quest_36_1,İlksel Akrabalar
+Quest_36_2,"Nessan'ı, sana ilksel büyüyü öğretmesi için ikna et. İstersen tabii."
+Quest_36_3,İlksel Tellere uyum sağlayarak Nessan'a kendini kanıtladın. Artık çok çaylak bir Druidsin; en azından onun gözünde.
+Quest_36_4,Altkıyı Yolu'nda bir mantar adamı kurtardın. Bu seni kesinlikle doğayla aynı hizaya getirmiştir.
+Quest_36_5,Nessan seni düzenli bir Druidizm buluşmasına davet etti. 27 yaşında bir adamın daha çok arkadaş edinmesi için tam da böylesi gerekiyor.
+Quest_38_1,Kripta Bekçisi
+Quest_38_2,"Kriptaların derinlerinde Bondavol adında güçlü bir büyücü saklanıyor.
+
+<b>Onu bulmalısın.</b>"
+Quest_38_3,Yarı-Lich Bondavol'la hoş bir sohbet ettin. Yalnızca birazcık delirmişti.
+Quest_39_1,Toul'Amon'un Kayıp Madenleri
+Quest_39_2,"Akzel adında bir cüce, güneybatıdaki tünelin bir yerlerinde efsanevi bir kayıp maden arıyor. Ama HWBT ona geçit vermiyor.
+
+Güneşin ya da yokluğunun bir simgesini, yani 'mabedi' bul; sonra ödülünü almak için ona haber ver."
+Quest_39_3,Kedi temalı kadim bir mabet buldun; sana bir şiir verdi.
+Quest_39_4,"Akzel yanlış yerde aradığını fark etti. Ama şiir, bundan sonra nerede arayacağına dair ona bir ipucu vermiş gibi; seni birkaç ay sonra düzgün bir keşif gezisi için kendisine katılmaya davet ediyor."
+Quest_40_1,Kadınsever Gündem
+Quest_40_2,Kadınlar. <i>Her yerdeler</i>. Bir erkek olarak değerin yalnızca onlardan gördüğün hayranlığa bağlı. Hedefin? Bir randevu kapmak. Gerçek bir randevu. Bol şans.
+Quest_40_3,Yakışıklı ork Hürgezer Ajan Viira'yla bir randevu sözü almayı başardın! Ancak seçimden sonra. Yani şimdilik bunun için endişelenmene gerek yok.
+Quest_40_4,"Nasıl olduysa göksel savaşçı Ettir'i, birkaç hafta sonrası için seninle randevuya çıkmaya ikna ettin. Ya da en azından öyle olduğunu sanıyorsun. Belki. Harika iş çıkardın!"
+Quest_40_5,"HWBT'nin bahçıvanı/muhafızı Moongore, sarı giyimli bir adamın cazibesine kapıldı. Değerini kanıtlamak için onun onurunun öcünü almalısın..."
+Quest_40_6,Moongore'un onurunun öcünü aldın ve bir erkek olarak saygısını kazandın. Seçimden sonra bir 'idman maçına' (aslında randevu muydu?) razı oldu. Ne şanslı adamsın!
+,
+,
+,
+Quest_41_1,Çiçeklenmenin Özü
+Quest_41_2,"Ozan Nearly, ihtişamlı bir baş çiçeğinin sahibi. O senin olmalı.
+
+<b>Çiçek Tacı'nı ele geçir.</b>"
+Quest_41_3,"Nearly, kirası için süre uzatımı almasına yardım etmeni istedi; hem de Leydi Sageleaf'ten. Eyvah."
+Quest_41_4,Çiçek tacını aldın. Artık onu takıp doğayla barış içinde hissedebilirsin.
+Quest_41_5,Nearly için kira uzatımını aldın. Çok mutlu oldu. Artık çiçek tacını harika ve temiz bir vicdanla taşıyabilirsin.
+Quest_42_1,Üç Yüz Parça
+Quest_42_2,"Ölüevinde bir cesetle karşılaştın. Taze görünüyor ve Canlandırma'ya hazır. Gerçi onu geri getirmek epey paraya mal olacak, neredeyse bir aylık kira!"
+Quest_42_3,"Yaşlı adamı geri getirmeyi başardın. Çoğunlukla sana sinirli görünüyordu, sonra teşekkür bile etmeden çekip gitti."
+Quest_42_4,Meğer adam Rollo ve Arn'ın babasıymış. Dirilişinin ardından onlarla iletişime geçti ama onlar kendi yollarına ayrıldı.
+,
+Quest_43_1,Kolay Bir Bilmece
+Quest_43_2,Sarhoş Sfenks'teki sarhoş sfenks sana bir bilmece daha sundu: çözersen kasasına girebileceksin. Bu meydan okumaya hazır mısın?
+Quest_43_3,"Sfenks, bilmeceyi çözmenin tek yolunun bir tür eylem yapmak olduğunu ima ediyor. Basit bir <i>diyaloğun</i> kapsamını aşan bir şey..."
+Quest_43_4,"Sfenksin ardındaki kasa kapısının kilidini açtın. Biraz kolaydı, değil mi? Ama şimdi... içinde ne var?"
+Quest_43_5,"Kasanın içinden Çok Şeyler Destesi'ni aldın. İlginç, değil mi? Belki bir iki kart çekmelisin. Ya da çekme."
+,
+Quest_44_1,Kayıp 6. Baskı
+Quest_44_2,"Bilgin Snurre Appledent, Alt Şehir'deki zindanlarda bir yerlerde bulunduğu söylenen, Cividix'in <i>Zihin Kitabı</i> eserinin nadir bir nüshasını getirmeni istedi."
+Quest_44_3,"Canlı Kütüphane'yle karşılaştın ve bu nadir kitabı raflarından aldın. Güçlü bir büyü cildi, ama Snurre onu sende bırakacak. Yalnızca önsözü kopyalamak istiyor."
+Quest_44_4,"Snurre önsözü kopyalamaya çalışırken, ezoterik biçimde çağrılan Cividix'in ruhu neredeyse bedenleşti. Ama sen hallettin. Biraz ele geçirildin, yine de hallettin; böylece hem önsözü kopyalamasına hem de Cividix'in sırlarına dair derin bir kavrayış kazanmasına izin verdin."
+Quest_44_5,"Snurre önsözü kopyalamaya çalışırken, ezoterik biçimde çağrılan Cividix'in ruhu neredeyse bedenleşti ve bu arada Snurre'yi ele geçirdi. Sonunda ruh çıkarıldı; Snurre hem önsözü kopyalamayı hem de Cividix'in sırlarına dair derin bir kavrayış kazanmayı başardı."
+,
+Quest_46_1,Görev İlanları
+Quest_46_2,"Sınıf Görevleri! Hepsi, zihninde filizlenen o mitik arketipi daha derinden kavramak için."
+Quest_46_3,"RUHBAN! Kaymakam Darrow senden bir ruhbanlık görevi yapmanı istedi. Suyolu Manzarası'na git, sonra merdivenlerden aşağı in - Ettir seni bekliyor olacak."
+Quest_46_4,DÜZENBAZ! İnsanların bütün gün dairelerinde bir sürü değerli eşyayı ortada bıraktığını birdenbire fark ediyorsun. Sütun Geçidi'ne git ve yağmalamaya başla!
+Quest_46_5,"BÜYÜCÜ! Ortaya çıkarılacak bir gizem var, ezoterik bir gizem. Üç kitap kaynağını araştır: biri Muhafız Kulesi'nde, biri Visken'in İni'nde, biri de Snurre'nin Bürosu'nda."
+Quest_46_6,DRUID! Hışırdayan yaprakların ve inleyen fotosentezin yollarında bilgi edin. Tolstad çevresindeki üç bitkiyle konuş ve her birine sor: DÜNYA AĞACI NEDİR?
+Quest_46_7,BARBAR! Av peşindesin. Hissediyorsun. Her yerde- fiziksel kalıntılar. İzi sür. Sonunda DİLİMİN ÖFKESİ hakkında derin bir gerçeği öğreneceksin.
+Quest_46_8,OZAN! İstiyorsan dans edebilirsin - yalnız herkesin gördüğünden emin ol. Hayranlıkla seyrederlerken. Meyhanede! Ama önce Nearly'nin ezoterik bir çalgı çaldığından emin ol...
+Quest_46_9,"Ruhban görevini OLAĞANÜSTÜ yerine getirdin. Bir şüphe vardıysa bile artık dağıldı. Mecazi anlamda. 
+
+O RUHBAN SENSİN."
+Quest_46_10,"Başardın! Serveti, bu şehri şereflendiren en büyük DÜZENBAZIN eline yeniden dağıttın. Aferin!
+ Hepsinden iyisi? Ayrıca HIRSIZLAR LONCASI'na davetin var! Seçim günü bağlantı kişinle buluşman yeter. Sabırsızlıkla bekle!"
+Quest_46_11,Hırsızlar Loncası'nın bir tuzak olduğu ortaya çıktı. Hoppala! Neyse ki bu işten sağ salim çıktın. Belki bir gün katılabileceğin gerçek bir Hırsızlar Loncası olur...
+Quest_46_12,"Arkan gücün hakikatine hiç olmadığın kadar yaklaştın. Zamanla, Ezoterik Kıyı'nın tek hâkim BÜYÜCÜSÜ sen olacaksın. Önce daha çok çalışmalısın. Seçim biter bitmez, yani."
+Quest_46_13,"Kabuğa çakılan çiviler. Bir DRUID'in yolunun hiç de kolay bir patika olmadığını şimdi görüyorsun. Bir gün, gerçekten böyle bir hayat sürmek isteyip istemediğine karar vereceksin - kendini, bütün benliğinle, İlksel'le Yakarış kurmaya adamak."
+Quest_46_14,"Öfke içeride. Toprağın içinden geçen bin dokunaç. Askanii'nin BARBARI sensin. Kha-Ymor seninle konuşuyor.
+
+Bu senin çağrın.
+"
+Quest_46_15,"Bak sen. Eh, ufak bir ozan büyüsü istemek sonuçta bu kadar da fazla değilmiş. Gösteri tek başına bir tür ezoterik ilahi ya da büyü okuması gibi. Belki ileride daha da çok dans edersen, gerçekten efsanevi bir OZAN'a dönüşürsün - fena olmazdı, değil mi?"
+,
+Quest_47_1,Randevu Zindanı
+Quest_47_2,Şehrin altındaki kalıntılarda tuhaf bir artefakt aldın. Garip bir koşulun ardında kilitli görünüyor: romantik eğilimleri olan iki kişi Küre'ye birlikte dokunmalı - SERVET ancak BAĞ ile ortaya çıkar.
+Quest_47_3,"Küreyi Isk'e gösterdin ve o inceledi. Vardığı sonuç: içinde bir zindan var. Bir tür sınav olarak yaratılmış, sürekli değişen dağınık bir zindan. Meydan okuyup başarırsan büyük bir ödül kazanabilirsin. Ama onu kiminle açarsın?"
+Quest_47_4,"Küreye meydan okudun - ve ikiniz Randevu Zindanı'na çekildiniz. Geriye tek soru kaldı: Cehennem aşkına, bu nasıl kazanılır?"
+Quest_47_5,"Ajan Viira'yla birlikte tuhaf Mini Zindan'ı atlattın. Ne yazık ki bu sefer içindeki hazinenin kilidini gerçekten açamadın, bu yüzden kazancı bölüşemedin. En azından bu sefer."
+Quest_47_6,Moongore'la birlikte tuhaf Mini Zindan'ı atlattın. Birbiriniz hakkında bir sürü şey öğrenmeniz pek önemli görünmedi - yani şeyin gerçekten açılması için ne seviyede 'bağ' gerektiği kim bilir.
+Quest_47_7,Olzis'le birlikte tuhaf Mini Zindan'ı atlattın. Ancak onun tahmin ettiği gibi içindeki hazinenin kilidini açamadın - bir dahaki sefere herhalde daha makul bir ortakla denemelisin. Yine de eğlenceliydi!
+Quest_47_8,Melek yoldaşın Ettir'le birlikte tuhaf Mini Zindan'ı atlattın. Tamamen açmayı pek başaramadın - ama belki de gerçek aşk ancak zamanla filizlenir ya da öyle bir saçmalık.
+Quest_47_9,"Küre'nin üzerinde artık bir zamanlayıcı görüyorsun: 584 gün sonra meydan okumayı yeni bir ortakla ya da aynı kişiyle yeniden deneyebilirsin.
+
+Belki o zamana kadar birine yeterince yaklaşmış olursun ve bu Küre gerçekten çatlayıp açılır."
+,
+Quest_48_1,Cılız Taklit
+Quest_48_2,"Anlaşılan Meek zevklerine göre biçim değiştirebilir - ama bir şartı var: değerli taşlar! Meek'e çeşitli türde değerli taşlar yedir, ondan çeşitli etkiler al."
+Quest_48_3,"Meek'e bir yakut yedirdin, böylece çok daha sağlam oldu. Onu giyerken kendini daha kaslı da hissediyorsun."
+Quest_48_4,"Meek'e bir topaz yedirdin, böylece çok daha hızlı oldu. Artık hiçbir tuzak seni alt edemez! Muhtemelen."
+Quest_48_5,"Meek'e bir jaspis yedirdin, böylece çok daha dayanıklı oldu. Neredeyse boynunda bir plaka zırh gibi."
+Quest_48_6,"Meek'e bir safir yedirdin, böylece çok daha odaklı oldu - neredeyse gerçekten akılcı bir sohbet edebilecek kadar."
+Quest_48_7,"Meek'e bir zümrüt yedirdin, böylece zindanın dışındaki dünyayı anlamaya çok daha muktedir oldu."
+Quest_48_8,"Meek'e bir ametist yedirdin, böylece çok, çok daha 'fiyakalı' oldu. Evet. 'Fiyakalı'. Taklitçi 'fiyakalı'. 'Fiyakalı' taklitçinin tadını çıkar."

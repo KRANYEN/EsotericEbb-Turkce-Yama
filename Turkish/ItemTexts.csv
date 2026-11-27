@@ -1,0 +1,561 @@
+ID,TR
+ItemDesc_1,Urth Kronları. Norvik'in Riksbank'ında basılan resmî para birimi. Bu gümüş sikkeler en çok Torna Nehri boyunca değerlidir; çünkü Norvikli 'Nehir Menzili' ticarette ve genel alışverişte onlara destek verir.
+ItemDesc_2,"Ezoterik enerjiyle zonklayan bir elma. Bunlardan biri yetişkin bir adamı bütün gün doyurmaya yeter. Ama muhtemelen bir düzine yiyebilirsin.
+
++1 HP"
+ItemDesc_3,Neredeyse yüzün.
+ItemDesc_4,"Bir martı tüyü. Başına koyunca sana bir üstünlük havası, erkeksi güç ve büyük D ile <b>Doğruluk</b> veriyor."
+ItemDesc_5,Tütsü. Kolayca yanan baharatlar ve otlar. 1. seviye Büyü Yuvalarını geri kazanmak için kullanılabilir.
+ItemDesc_6,"Parlak bir kaya. Avucuna güzelce oturuyor. Bunlara Norvik'in her yerinde rastlanıyor ve bazıları hepsinin Jor Kırıkları, yani Jor Sütunu'ndan kopmuş parçalar olduğunu öne sürüyor. Eğitimsiz ellerde kendi başlarına hiçbir değerleri yok. Ama bunları kaderin kendisini değiştirmek için kullanabilirsin...
+
+Zar Sınamalarının kilidini açmak için diyaloglarda harca."
+ItemDesc_7,"Bir kemik değirmeninden toz. Çok ince ve hafifçe ışıltılı. Tekboynuz boynuzundan ya da balina kemiğinden, ya da öyle bir şeyden yapılmış. 2. seviye Büyü Yuvalarını geri kazanmak için kullanılabilir."
+ItemDesc_8,"Taze sağılmış bir şişe süt. Etikette Tepeler'de üretildiği yazıyor; yani en seçkin sütlerden.
+
++5 HP"
+ItemDesc_9,"Bir Askanii klasiği. Tıpkı bira gibi tadı olan ama hiçbir kötü yanı olmayan köpüklü bir içecek içeriyor! Yani alkolsüz olduğu için bunu içmen aslında sorun değil. 
+
+Bir hafta boyunca küçük bir Karizma artışı sağlar."
+ItemDesc_10,Yapışkan bir yamaya katılmış küçük miktarlarda Pixie Özü. 3. seviye Büyü Yuvalarını geri kazanmak için kullanılabilir.
+ItemDesc_11,"Tolstad'da yetişmiş bir elma. Renkler yüzeyinde dalgalanıyor. Onu yemek ruhunu kurtaracak.
+
++1 HP"
+ItemDesc_12,"Bu cam kavanoz, 3 inç çapında; içinde hafif aloe kokan koyu bir karışımdan bir avuç doz var. Kavanoz ve içindekiler 1/2 libre geliyor. Bir eylem olarak, merhemin bir dozu yutulabilir ya da cilde sürülebilir.
+
++10 HP"
+ItemDesc_13,"Geleneksel bir Norvik fırın ekmeği. Kıyı boyunca ünlü - değilse bile olmalı.
+
++5 HP"
+ItemDesc_14,"Reeds'te popüler. Işıltılı bir karışım, tepkilerini kıvama getirmeye hazır. 
+
+Bir hafta boyunca küçük bir Çeviklik artışı sağlar."
+ItemDesc_15,"Standart bir İyileştirme İksiri. Etikette şöyle yazıyor: <i>HEXBREW INKORPORATION, 6 SSÇ</i>.
+
++2d4+2 HP"
+ItemDesc_16,"Üstün bir iyileştirme iksiri. Elinde titreşiyor ama bunun dışında az çok sıradan bir iyileştirme iksirine benziyor.  Etikette şöyle yazıyor: <i>EN GÜÇLÜ VARLIKLAR İÇİN</i>.
+
++10d4+20 HP"
+ItemDesc_17,"Gizemli etlerin en gizemlisi. Bunu midene indirebilmen hem erkekliğinin hem de sindirim sisteminin gayretli sağlığının yeterli kanıtı.
+
++7 HP"
+ItemDesc_18,"Fermente mantar; çoğunlukla cadı meclislerince üretilir. Onlarca yıllık olmalı - topaklar hafifçe kımıldıyor gibi. 
+
+Bir hafta boyunca küçük bir Bilgelik artışı sağlar."
+ItemDesc_19,"Küçük bir mantar sporu topu. Bunlar Altkıyı boyunca yetiştirilebiliyor. Bağırsaklarına birebir. Zihin değiştirici değiller. Muhtemelen.
+
++3 HP"
+ItemDesc_20,"Bilginin daha kolay yerleşmesini sağladığı bilinen yaygın bir iksir. Sıklıkla öğrenciler kullanır. 
+
+Bir hafta boyunca küçük bir Zekâ artışı sağlar."
+ItemDesc_21,"Devler diyarı Vourgeni'den bir şişe kutsanmış nehir suyu. Urth Muhafızları arasında popüler. Genellikle 'KAN DEĞİL' etiketi taşır. 
+
+Bir hafta boyunca küçük bir Güç artışı sağlar."
+ItemDesc_22,"Tanrısal bir lütufla kutsanmış ferahlatıcı bir içecek - yoksa neden bu kadar güzel yakar ki? 
+
+Bir hafta boyunca küçük bir Dayanıklılık artışı sağlar."
+ItemDesc_23,"Sönüş Çağı askerine ait, otlarla kaplanmış miğfer. Her savaşçının tepeden tırnağa büyülü eşya taktığı bir dönemdi."
+ItemDesc_24,Arkan Çağ'dan bir paladinin miğferi. Kıyı Savaşı'nda lejyonlar için seri üretilmiş. Son derece havalı görünüyor.
+ItemDesc_25,"Alt Şehir'deki bir ölümsüzden alındı. Bu miğferi Norvik'in ilk günlerinde, Yeniden Fetih'te Urth'a hizmet eden, büyü savuran güçlü ruhbanlar takardı. İç tarafında hâlâ parlayan, ezoterik rünler bile var:
+
+<i>Berg-grûnden skakar av er makt, dû trollkarl af Urth. Mâ marken fôr evigt vara dîn.</i>"
+ItemDesc_26,Bir Hürgezer paralı askerinin miğferi. Darbeleri saptıran yuvarlak biçimi ve yüz ile boynu daha çok koruyan uzantısı sayesinde etkili bir tasarım. Çok pahalı. Seni din adamı bir soylu gibi gösteriyor. Ama ağır. Bunu giymek yorucu olacak.
+ItemDesc_27,"İnsan dehasını sergileyen klasik bir alet. Suyu iyi taşıyor. Aslında her sıvıyı.
+
+Gerçekten de insanlığın kendisi kadar uyumlu. İnanılmaz."
+ItemDesc_28,"Çeşitli mızrak dövüşü biçimleri için özel yapılmış, bu durumlar dışında kullanımı sınırlı bir miğfer. Yine de gösterişli görünüyor."
+ItemDesc_29,Bir tencere. Tütsü kokuyor.
+ItemDesc_30,"Savunma ve hareketliliği dengeli birleştiren bir miğfer. Kıyı Savaşı'nda menzilli birliklerin sıkça kullandığı bu miğfer, bugün de Kıyı boyunca her okçu bölüğünün vazgeçilmezi. Bunun başlıca nedeni, savaştan sonra depolarda kalan, ezoterik biçimde paslanmaz yüz binlerce Sallet.
+
+Dur, Salett mi deniyor, Sallet mi? Yoksa <i>Salet</i> mi? Şu Diminorlular dillerini hiçbir zaman düzene sokamadı."
+ItemDesc_31,"Mor bir değerli taş. Çok güzel, muhtemelen de çok pahalı. Bütün bu seçim işi bitince onu ya karaborsada satabilir ya da ödül için Kule'ye teslim edebilirsin. İkisi de sana tam bir servet kazandırmaz ama belki servetin küçük bir kırıntısını?"
+ItemDesc_32,"Uğursuz bir muska. Siyah bir taşı kavrayan bir yumruk şeklinde. Ya da inci mi? Hayır. Saf karanlık. Dokunma.
+
+Tutmak sana ürpertici bir his veriyor. Elbette."
+ItemDesc_33,"Bu, besbelli bir Sonsuz Çanta. Bunları ortalıkta görmüşsündür - bugünlerde son derece değerliler.
+
+<i>Dikkatli ol. İçinde ne olduğunu bilmiyorsun.</i>"
+ItemDesc_34,Bu bir bazilisk başı. Tipik bir Askanii yırtıcısı; boyutları büyük köpeklerden küçük evlere kadar değişir. Gözlerine bakmak seni taşlaştırıyor. Yani bakma.
+ItemDesc_35,Demir ve deriden bir çift kolluk; üzerinde Illym işçiliğinin sembolleri var. Son derece büyülü; takana El Çabukluğu ve Triflerlik ile ilgili işlerde güçlü bir gelişme sağlıyor.
+ItemDesc_36,"Çok Şeyler Destesi. Bu efsanevi büyülü eşya hakkında çok hikâye duymuşsundur.
+
+Kartlar ince bir çinko kutunun içinde. Tutmak sana ezici bir korku hissi veriyor."
+ItemDesc_37,"Yarı saydam, biraz sert bir Jelatinimsi Küp. Eskiden oyuncak/evcil hayvan olarak satılırlardı. Bugün yasa dışılar. Muhtemelen teknik olarak hâlâ insan etini eritebildikleri için; hem de çok ama çok yavaş.
+
+Bu, elinde kalmaktan çok mutlu."
+ItemDesc_38,"Yeşil bir değerli taş. Çok güzel, muhtemelen de çok pahalı. Bütün bu seçim işi bitince onu ya karaborsada satabilir ya da ödül için Kule'ye teslim edebilirsin. İkisi de sana tam bir servet kazandırmaz ama belki servetin küçük bir kırıntısını?
+
+(Bunun içinde ezoterik bir potansiyel olduğunu da hissediyorsun...)"
+ItemDesc_39,Bir cin bir zamanlar bu lambayı yuva edinmiş - dokunduğunda hissettiğin büyü kalıntısı karıncalanmadan belli. Bir de kokusundan.
+ItemDesc_40,"İyi durumda, eğelenmiş bir diş. Avucunda tutarken yoğun bir karıncalanma hissediyorsun."
+ItemDesc_41,"Zonklayan, seğiren, elektrikleyici küçük bir alet. <i>Kilidi</i> özlüyor. Sokarsan, işi senin yerine yapacak."
+ItemDesc_42,"Önceden kokulu ama boş olan şişede artık Eski Hapishane'de bulduğun ifrit yaşıyor. Güçlü elemental ruh şişeyi ısıtıyor. Tutması rahat.
+
+Şişe on yıl sonra açılabilecek. O zamana dek onu tuzaklarla korunan güzel bir hazine odasına saklamak için muhtemelen derin bir dürtü duyuyorsun."
+ItemDesc_43,Saf altından biçimlendirilmiş bir muska. İlahi Çağ'ın paha biçilmez bir hazinesi. Hassiktir. Gözü bir zamanlar kırmızıya boyanmış olmalı.
+ItemDesc_44,"Çentikli bir taş kâse. İçinde birkaç kat kadim tütsü var. Üzerinde taşırsan pasif bir tütsü yakımı sağlıyor.
+
+Elbette seni biraz tuhaf da kokutuyor. Dumanı ciğerlerine gerçekten çok kötü. Ama en azından bağımlılık yapmıyor."
+ItemDesc_45,Kırmızı bir değerli taş. Çok güzel ve muhtemelen çok pahalı. Bütün bu seçim işi bitince onu karaborsada satabilir ya da Kule'ye teslim edip ödül alabilirsin. İkisi de sana servet kazandırmaz ama belki servetin küçük bir kısmını?
+ItemDesc_46,"Yalnızca tanrıçalarına bağlı olanların taşıdığı bir Illym simgesi. Çevresinde hafif bir büyülü aura var.
+
+Yine de yarı erimiş. Büyülü eşyalar bu kadar kolay kırılmaz. İlginç."
+ItemDesc_47,"Yumruk biçiminde parlatılmış garip bir taş. Bir dokunaçla boğuşuyor.
+
+Bunu kim yaptı? Ve hangi alçakça amaçla?"
+ItemDesc_48,"Demir bir plaka üzerinde Norvik'in simgesi. Bu, bir Norvik paladininin resmî nişanı.
+
+Hâlâ hayatta olan yalnızca bir Norvik paladini var. <i>Lord Gorm</i>. Bunu Alt Şehir'in ortasında yerde bulduğuna göre... iyi Lord yaratıcısına kavuşmuş olmalı."
+ItemDesc_49,"Bu eşyayı takarken bilincini kaybettiğinde anında 1 HP'ye getirilirsin. Bu etki, Uzun veya Kısa Dinlenme başına bir kez etkinleştirilebilir."
+ItemDesc_50,Garip simgelerle kaplı demir bir bilezik. Dokununca omurgandan aşağı bir ürperti iniyor. Nasıl olduysa seni koruyor.
+ItemDesc_51,"Süslü pullarla kaplı altın bir yüzük. Tepesinde son derece ezoterik bir zümrüt duruyor. Takınca vücudun zamanla ısınıyor.
+
+Sana bir <i>Ejderha</i> kadar Dayanıklılık veriyor."
+ItemDesc_52,"Kadim gümüşten işlenmiş küçük bir yüzük, ezoterik bir güçle karıncalanıyor. Yüzüğün uzunca tepesinin içinde, bu yüzüğün depoladığı her büyünün üzerine yazılacağı gizli bir parşömen olduğunu hissedebiliyorsun - biliyorsun.
+
+Yüzüğün 5 yükü var. Takılıyken, kullanabileceğin hiç Büyü Yuvası kalmadıysa büyü yapmak için yük harcayabilirsin. Gereken yük miktarı büyünün seviyesiyle orantılı. Yüzük her dinlenmede 1d4 yük geri kazanıyor. Yüzükte o an kaç yük olduğunu hiç bilemezsin. Çok kafa karıştırıcı."
+ItemDesc_53,"Efsanevi güçte bir yüzük, şimdi içi boş bir kabuk. Yine de karıncalanma hâlâ duruyor.
+
+Bu noktada esasen seksi bir aksesuar."
+ItemDesc_54,"'Gönderi'nin maliyeti ve büyü yuvası gereksinimi, kısa mesafeli mesajlaşma yapabilen pek çok taklit sürümün doğmasına yol açtı. Kıyı Savaşı sırasında Arkanist güçleri çoğunlukla 'Çakıl' denen bu şeyle donatılırdı; bu taş, bir kilometre içindeki tanıdık herhangi bir hedefe Gönderi büyüsü yapabiliyordu."
+ItemDesc_55,"Yarı saydam, biraz sert bir Jelatinimsi Küp. Eskiden oyuncak/evcil hayvan olarak satılırlardı. Bugün yasa dışılar. Muhtemelen teknik olarak hâlâ insan etini eritebildikleri için; hem de çok ama çok yavaş.
+
+Bu, epey kalıplanabilir görünüyor. Yumuşak. Biraz buruşuk."
+ItemDesc_56,"Bu macerada gerçekten, gerçekten, gerçekten işine yaramayacak bir büyünün büyü parşömeni. Yine de havalı görünüyor."
+ItemDesc_57,"Küçük bir yüzük ezoterik bir güçle karıncalanıyor. Kadim, tamamen pirinçten yapılmış ve üst kabuğunun içinde - bunu hissediyorsun, <i>biliyorsun</i> - minik bir parşömen var. Ancak o parşömen çoktan bir ilahi büyü için harcanmış. Bunu nereden biliyorsun? Yine- <i>hissediyorsun</i>.
+
+İlk kullanım amacı çoktan unutulmuş. Ama yanında tutmak... iyi geliyor. Onu Urth Tapınağı'nda bıraktıysa, belki önceki sahibi iyi bir adamdı."
+ItemDesc_58,"Yarı saydam, biraz sert bir Jelatinimsi Küp. Eskiden oyuncak/evcil hayvan olarak satılırlardı. Bugün yasa dışılar. Muhtemelen teknik olarak hâlâ insan etini eritebildikleri için; hem de çok ama çok yavaş.
+
+İyice sık."
+ItemDesc_59,"Bir Askanii trolünün dişi. Avucunda titriyor, iliğinin parçalarını yenilemeye çalışıyor. Ezoterik özellikleri üzerinde bir etki yaratıyor."
+ItemDesc_60,"İyi durumda, eğelenmiş bir diş. Avucunda tutarken bir karıncalanma hissediyorsun."
+ItemDesc_61,"Norvik Sürgünleri arasında nesilden nesile aktarılan nadir bir büyülü eşya. İkonografisine bakılırsa kemerin kökeninin eski ülkenin dövüş çukurlarına dayandığı açık. Cüce gladyatör dövüşleri, Azgal'ın yükselişinden önce çok popülerdi.
+
+Bu kemeri taktığın her saat, miğferinin altındaki saçının biraz daha gürleştiğini hissediyorsun."
+ItemDesc_62,"Bu büyülü ve ezoterik biçimde hafif botlar giyince ikinci bir deri gibi hissettiriyor. İç kenarda dikilmiş, anlamadığın harfler var.
+
+<i>IMPERIUMI EI TUNNE MYÖTÄTUNTOA MUUKAISIA KOHTAAN. ÄLÄ LUOTA HEIHIN.</i>"
+ItemDesc_63,"Bugünkü Norvik'in öncüllerinden birinden kalma bir kalkan. Önünde kedi gibi bir göz var ve onu kullanırken kulaklarında bir fısıltı çınlıyor. Şöyle bir şey diyor: <i>Oh, sí..., he de resguardarte, camarada... aun cuando eres bien pelón...</i>
+
+Yok sayalım."
+ItemDesc_64,"Gümüş kaplamalı bu saat günün doğru saatini asla göstermiyor. Kim nasıl ayarlamaya çalışırsa çalışsın, her zaman en az on saat kayık. Dokununca içinde atan hafif büyüyü hissedebiliyorsun. Kuşanan, 200 fit içindeki ezoterik olay ve olguları çok daha iyi algılıyor."
+ItemDesc_65,Büyük olasılıkla yerel bahçelerden toplanmış güzel çiçeklerden bir taç. Sana yerli bir kavrayış ve yaşlılık havası veriyor. Ormanı ve tüm doğal sakinlerini önemsediğini açıkça gösterecek.
+ItemDesc_66,"Deri kaplı bir çift çelik eldiven. Malzeme pürüzlü ve dokununca ellerini seğirtiyor. Uğursuz kafatasları kötümsü bir kökene işaret ediyor.
+
+İç tarafta kazınmış bir mesaj var: <i>Vis. Imperium. Regni Filum</i>."
+ItemDesc_67,"Büyük olasılıkla Arkan Çağ'da üretilmiş efsanevi bir büyülü eşya. Yine de biçimi, modern bir ustadan beklediğinden daha ilksel bir tasarım gösteriyor. Yürürken başının çevresinde süzülüyor."
+ItemDesc_68,Büyük olasılıkla Arkan Çağ'da üretilmiş efsanevi bir büyülü eşya. Eski Diminor işçiliğinin izlerini taşıyor. Yürürken başının çevresinde süzülüyor.
+ItemDesc_69,"Yok edilmiş bir duman mephitinden kalan kükürt kokulu maske. Yanında taşırken güçlü bir ezoterik karıncalanma hissediyorsun - ve bazen onu yakınında tutup gözlerini kapatırsan, bir bazalt denizinde adına lanetler yağdıran, dünyanın en öfkeli minik elementalini görebiliyorsun."
+ItemDesc_70,"Dostun, Meek."
+ItemDesc_71,"Nadir bulunan bir büyülü çubuk. Düğmesine bastığında yerinde sabit kalması, olağanüstü kuvvetler dışında hiçbir şeyle oynatılamaması gerekiyor.
+
+Bu bozuk ama. Düğme kalıcı olarak basılı, bu da çubuğun kalıcı olarak takılı kalmasına yol açıyor - ama yalnızca en son dokunduğu yüzeye. Yanında taşıyabilirsin. Biraz hoş."
+ItemDesc_72,"Kıyı Savaşı'ndan kalma ezoterik bir kalkan. Arkanistler bu bebekleri seri üretti; her lejyoner, yüz kadar başka büyülü eşyayla birlikte bunlardan biriyle donatılırdı.
+
+İşlemeler Arkanist ile askeri arasındaki bağı simgeliyor."
+ItemDesc_73,"Cücelerin madencilik ve mimari işlerde kullandığı yaygın bir büyülü eşya.
+
+Parolayı bilmediğin için kendi kendine dolaşma kipinde takılı kalmış. Ama hey, yolu aydınlatıyor."
+ItemDesc_74,"Uçları yırtık. Ona <i>pelerin</i> demek bile zorlama.
+
+Lütfen giyme."
+ItemDesc_75,"Bir tüy kalem ve kâğıtla büyülü biçimde uyumlanmış görünmez bir hizmetkâr - 10 fit içinde söylenen her şeyi yazıyor. Yazdıkça içerik sayfadan kayboluyor. Hizmetkâra belirli konuları yazmasını, notları belli bir üslupta tutmasını ya da seçilen birinin sözlerine odaklanmasını emredebilirsin. 
+
+Bunlar Saray'ın koridorlarında çok yaygın; orada sözler hayatları mahvedebilir - ya da daha kötüsü: <b>kariyerleri</b>."
+ItemDesc_76,Savaşlarda pişmiş bir brachen parçası. Ezoterik biçimde bu kadar dayanıklı bir tahta parçasında çatlak olması... en hafif deyimle etkileyici. Üzerinde HWBT'nin sembolü var; büyük olasılıkla Leydi Sageleaf bunu en üst düzey muhafızları için bizzat temin etmiş.
+ItemDesc_77,"Meriadoc Moonwatch'ın bizzat yazdığı efsanevi kitap. Yaklaşık on yıl önce çıktığında Kıyı genelinde büyük bir hit oldu; pek çok doğruluğu (ve yanlışı) sekiz dilimin tamamına dair Hürgezer-vari bir bakışı şekillendirmeye yardım etti.
+
+Bu, yazarı tarafından imzalanmış sınırlı bir baskı. Oldukça değerli."
+ItemDesc_78,Cividix'in ünlü kitabının özel baskısı. Dokununca korkunç derecede ezoterik hissettiriyor.
+ItemDesc_79,"Pilli'nin kendi eliyle karalanmış bir not içeren bir Norvik Ezgileri nüshası.
+
+Bu lanet olası bir ulusal hazine. Bir bakıma."
+ItemDesc_80,"Bir Arkan Ruhban'ın aleti - yasak büyünün simgesine dönüştürülmüş. İçi, büyü açısından tabu olan her şeyin ikonografisiyle karalanmış. Şeytani tapınma. Aberasyon sezgisi. Gnom zevkleri. Ne Patrik'in ne de diğer ruhbanların seni bu şeyle görmesine izin vermemelisin. Zaten içinde olduğun beladan da büyüğünü getirir.
+
+Kuşanıldığında ek büyü hazırlamana izin verir."
+ItemDesc_81,"Bir Arkan Ruhban'ın aleti - yeşil bir suretle yeniden yapılmış. Görünüşe göre bir druidin defteri; içi İlksel simgelerle kaplı. Kuleler'deki Patrik'in bu harika sanat eserini görse çılgına döneceğini hissediyorsun.
+
+Kuşanılıyken fazladan büyü hazırlamana izin veriyor."
+ItemDesc_82,"Haftalık Hex, Kıyı Savaşı'ndan sağ çıkmış o çok eski dergilerden biri. Eve, aileye ve kadınların hayatına odaklanıyor; onlara sağlık tavsiyeleri ve her yaşta kendini iyi hissetme ipuçları sunuyor. Dürüst olmak gerekirse, belki kadın bakış açısını biraz daha iyi anlamak dışında, ondan pek bir şey çıkarmıyorsun.
+
+Ona bakmak bile sana kendini biraz erkekliğini yitirmiş gibi hissettiriyor."
+ItemDesc_83,"Erkekler ve erkeksi uğraşlar hakkında bir macera fanzini. Kan pompalayan bir sürü hikâye, en iyi Askanii zindanlarına dair rehberler ve genel olarak harika macera öyküleri içeriyor. Erkek gibi erkek olan herkes buna sahip olmak ister."
+ItemDesc_84,"Şehrin en çok okunan ikinci gazetesi. Tartışmalı ve çoğu zaman küstah gazeteciliğiyle tanınıyor. Genellikle Hürgezer çıkarlarıyla uyumlu ve bazen 'sarı gazete' diye anılıyor.
+
+Bu günlerde çoğunlukla <i>siyasi tepedekiler</i> arasındaki skandalları yazıyor - özellikle Azgalcı Ustabaşıları ve Kaymakamlar hakkında."
+ItemDesc_85,"Şehrin en büyük gazetesi. Her gün yayımlanıyor, iç kesimdeki üç nehir kasabasında yerel baskıları var. Saygın ve genellikle Urth Halkının çıkarlarıyla uyumlu.
+
+Seçim yaklaşırken Posta çoğunlukla çeşitli protestolara odaklandı; görünüşte tarafsız bir tonla partileri de yakından izledi."
+ItemDesc_86,"Bir Arkan Ruhban'ın aleti - Başıboş Büyücüleri yola getirmek için kullanılan bir devlet aracı. Kapağı, nehir tanrıçası Torna'ya adanmış ilahiler içeren bir tür Büyü Kitabı olduğunu gösteriyor. Ne çelişkili bir eser.
+
+İnanılmaz bir ustalıkla harika biçimde yeniden ciltlenmiş. Kuşanıldığında ek büyü hazırlamana izin verir."
+ItemDesc_87,"Bir Arkan Ruhban'ın aleti - devletin Başıboş Büyücüleri yola getirmek için kullandığı bir araç. Kapak, nehre, Torna'ya, Urth'un Göçüşü'ne ve Yeniden Fetih'e adanmış ilahiler içeren bir büyü kitabı olduğunu gösteriyor. Bu senin. Yıllarını onu mükemmelleştirmeye harcadın.
+
+Sayfaların çoğu lekeli. Kaybolan bilgiyi düşünmek bile korkunç hissettiriyor. Yeniden ciltletmen gerek."
+ItemDesc_88,"Kısa öykülerle dolu, zevksiz bir korku dergisi. Pek ürpertici değiller. Ama imgeler seni sertleştirmeye yarıyor. 
+
+Midenin kazan gibi çalkalanması azalıyor."
+ItemDesc_89,"Güzel cüce simgeleriyle kapağı süslü, düşük kaliteli bir bakır matbaa gazetesinin seçim sayısı. İstersen okuyabilirsin."
+ItemDesc_90,Kapağında güzel cüce simgeleri olan düşük kaliteli bir bakır matbaa kâğıdı. Sevgiyle ve özenle basılmış; yazıların her adımında işçi sınıfı gözetilmiş. Son derece radikal ve fazlasıyla Azgalcı.
+ItemDesc_91,"Popüler bir fan-zin. Kötü basılmış; mektuplar, hayran kurgusu ve eleştirilerle dolu. Esasen yerel tiyatro gösterileri, müzisyenler ve inek etkinliklerinin çeşitli hayranlarının yazılarından oluşan bir derleme. Bu sayı, gençliği kasıp kavuran CANLANDIRMALI OYUN hakkında bilgi dolu görünüyor.
+
+Zin, yanlışlıkla büyülü, yıkılmaz kâğıda sayılar yayımlamasıyla kötü şöhretli. Bunları dolaşımdan kaldırmanın zorluğu yüzünden bir hukuk savaşı sürüyor. Ne yaparsan yap bu dergiyi yok edemezsin."
+ItemDesc_92,"Erkeklere kadınları nasıl cezbedip kur yapacaklarını öğretmeyi amaçlayan bir dergi. Kısmen pin-up çizimleri sayesinde çok popüler.
+
+Herhalde ondan çok fazla ilham almamalısın."
+ItemDesc_93,"Cüce işçiliğinin harika bir örneği. Son derece pahalı ve korkutucu derecede sert bir metalden yapılmış bu savaş çekici elinde tüy gibi hafif hissettiriyor.
+
+Aslında bu bir sorun olabilir. Bununla herhangi bir şeye vurmak, çekicin geri tepmesine yol açıyor. Biri neden bu malzemeden çekiç yapsın ki?"
+ItemDesc_94,"Urth Muhafızları'nın standart kılıcı. Tek elle kullanılır, hafif. Kalitesi rezil. Sana kendini koca adam gibi hissettiriyor. Devletin bir ajanı gibi.
+
+Ayrıca ortadan ikiye kırık. Ama taktik bir şekilde yaslanırsan, bu gerçeği düşmanlarından gizleyebilirsin."
+ItemDesc_95,"Yalnızca gerçekten yasal kötü yaratıkların kullanabileceği lanetli bir büyük balta. Üzülerek söylemeliyim, henüz o seviyede değilsin. Ama yanında taşıyabilirsin?"
+ItemDesc_96,"Bir Alev Dili. Bu efsanevi kılıçlar Geçit Savaşı sırasında dövüldü. Çoğu çağlar boyunca kayboldu - birçok kişi de güçlerini taklit etmeye çalıştı. Yine de bu silah, modern çağın en büyük büyü zanaatkârlarının bile erişemediği bir yerde duruyor.
+
+Bu, Norvik'e ait. Ama şimdilik onu kendininmiş gibi kullanabilirsin."
+ItemDesc_97,"Belirgin bir performans kaygısı olan, bilinçli bir vorpal kılıç.
+
+Elinde tutarken hafif bir fısıltı duyuyorsun."
+ItemDesc_98,"İnce işlenmiş bir arbalet. Hafif. Kıyı Savaşı'nın son yıllarında köylülerin kullandığı türden. Eğitimsiz ya da amaçsız olanlar için hızlı ve kolay ölüm aracı.
+
+Ama mekanizma sıkışmış gibi görünüyor. Yani ateşleyemezsin. Yine de gerçekten gözdağı veriyor."
+ItemDesc_99,Urth Muhafızlarının standart teçhizatı. Önceki sahibinin ruhu belli ki ona musallat olmuş; onu kullandığında göz ucuyla sana bakan bir herif görüyorsun. Dövüşte kullanmamak en iyisi olabilir.
+ItemDesc_100,"Kan dökmeyi reddeden, bilinçli bir vorpal kılıç. 
+
+Seni sınadı ve iyi biri olduğuna karar verdi; bunun bir değeri varsa artık."
+ItemDesc_101,"Yüzyıllar önce büyük bir maceracının kullandığı bir yay. 
+
+Ne yazık ki o macera bir baziliskin bakışıyla sona erdi. Yay yüzde 100 ezoterik kaya."
+ItemDesc_102,"Son derece bozuk bir kazma. En yakın ""sırrı"" göstermesi gerekiyor; bir tuzak, sahte duvar ya da başka zindan hazinelerinin saklandığı bir yer. Ama kullanınca hep yukarıyı göstermeye çalışıyor, bu da onu kullanılmaz kılıyor.
+
+Gerçi rünler oldukça ilginç görünüyor..."
+ItemDesc_103,Basit bir çekiç. Erkek adam sıkıştığında işe yarayabilir. Dövüş için iyi değil ama.
+ItemDesc_104,Astral ve maddi düzlemler arasında bir yerde var olan hayalet bir silah. Ancak ne yazık ki maddeye pek bağlı değil. Yani salladığında hiçbir hasar vermiyor. Lanet.
+ItemDesc_105,"Geçit Savaşı'nın yüzyıllarını görmüş bir brachen parçası. Bu yıkılmaz eşya dünyanın ilk günlerini görmüş ve şimdi bu modern, yabancı çağa getirilmiş.
+
+Onu kavramak seni ürpertiyor."
+ItemDesc_106,"Standart Urth Muhafızları kılıcı. Tek elle kullanılır, hafif.
+
+Ancak bu kılıç belli ki ezoterik enerjiyle yüklü. Ona dokunurken hissettiğin his o kadar yoğun ki onu düzgünce kullanman imkânsız, en azından alışmadan olmaz. Kabzasında şöyle yazan garip bir kazıma da var:
+
+<i>Öbür tarafı bulduk, kardeşim. Tanrılar hiç gitmemişti. Yardım göndermelisin.</i> Ne demek olabilir acaba?"
+ItemDesc_107,"Bilinçli bir vorpal kılıç. Seni sınadı ve kötü biri olduğuna karar verdi. Ne demekse. 
+
+Ne yazık ki senin bencil doğana çekmiş, bu yüzden hâlâ sana hiçbir şekilde yardım etmeyi reddediyor. Yine de havalı görünüyor."
+ItemDesc_108,"Bir zamanlar 'Dilek' büyüsünü yapabilen kadim hançerlerden biri. Tüm yükleri tükenmiş ama içindeki ezoterik enerjiler hâlâ gümbürdüyor ve çevresinde minik bir Ezoterik Cep'in kudurmasına yol açıyor. 
+
+Hançeri elinde tutarken, yapmayı amaçladığın eylemin tam tersini yapıyorsun. Hayır demek isterken evet diyorsun. Bıçağı havaya saplamaya kalkınca onu kendi midene saplıyorsun. O yüzden kınında kalsın. Şimdilik."
+ItemDesc_109,"Bir değnek. Cadıların tercih ettiği silah. Ancak bu bozuk görünüyor, çünkü onu tutan kişiyi her zaman kötücül bir sırıtışla gezdiriyor. Yani, <i>çok</i> kötücül."
+ItemDesc_110,"Meşhur <i>trâslev</i>, uğursuz fırtınalarda dev kazanları karıştırmak için yapılmış. Her Askanii çiftliğinde yaygın bir alet, ama modern cadıcıklar arasında da epey popüler. Bu kaşığı taşırken bir İlksel bağlantı hissedebiliyorsun - gerçi bir dövüşte pek işe yaramaz. Ancak ne zaman yemek yapmaya girişirsen, rakiplerin kül olur."
+ItemDesc_111,
+ItemDesc_112,"Garip düğmeler ve tuşlar olan kadim, arkan bir kutu. Her biri çevrilince kulak tırmalayan, iğrenç bir ses çıkarıyor. Bununla güzel, sanatsal ya da işlevsel hiçbir şey yapamazsın."
+ItemDesc_113,"Kara bir fare. Sana uğursuzca dik dik bakıyor ama yakaladığında savaşmayı bile denemiyor. Kendini koruma, mutluluk ya da toplumsal düzelme umudu gibi her şeyden belli ki vazgeçmiş. Ya da sen fazla anlam yüklüyorsundur."
+ItemDesc_114,"Kalın, ahşap bir köşe parçası. Brachen: Kıyı çevresindeki en sağlam kereste, yalnızca Askan'da yetişir."
+ItemDesc_115,"Psişik bir karınca. Başa çıkmak için gerçekten uzmanlığın olmadığı türden bir aberasyon/yaratık - psionik tamamen ayrı bir mesele. Ama yeterince kibar, o zaman bakalım şu adama yardım edebilecek miyiz.
+
+(Gerçi psionik varlığı nedense kaslarının zayıflamasına yol açıyor.)"
+ItemDesc_116,"Kalın ama kırılgan bakırdan yapılmış bir anahtar. Sıkı tutarsan kırılacak gibi hissettiriyor. Tepesinde bir mezar taşı şekli var.
+
+<b>Peki ama neyin kilidini açıyor?</b>"
+ItemDesc_117,"Gösterişli bir şapka. Birinci sınıf, sarı ipek bir kumaştan yapılmış. Bu, üst düzey bir Hürgezer'de görmeyi bekleyeceğin türden bir şapka.
+
+Önceki sahibi Alt Şehir'in dehşetleri içinde kaybolmuş olmalı. Sen ise onu giyemezsin, belli ki. Miğfere hiç benzemiyor. Yine de yanında taşıyabilirsin belki?"
+ItemDesc_118,"Yeşil bir fare. Yaklaşana dek çok saldırgan görünüyor, yaklaşınca tamamen pes ediyor ve onu istediğin gibi taşımana izin veriyor."
+ItemDesc_119,"Pirinç bir anahtar. Hangi kilidi açtığına dair hiçbir fikrin yok. Ama elinde tutmak tek bir basit gerçeği ortaya koyuyor: son derece ezoterik.
+
+Bu anahtarı daima üzerinde taşımalısın. Taşırsan, bir gün - belki yıllar sonra - o kilide rastlayacağına dair bir his, hatta bir görü var içinde. Rastladığında, her şey değişecek.
+
+<i>Ya da</i>, yalnızca eski, paslı bir anahtar."
+ItemDesc_120,"Bir avuç Kırmızı Yabanmersinleri. Nemli alt oyuğun kokusunu taşıyorlar.
+
+Ama gerçekten yemek için fazla değerliler. Üstelik berbat lekeler bırakıyorlar. Güvende tut onları..."
+ItemDesc_121,Dünyanın en tehlikeli turtasından görkemli bir dilim. En azından öyle duydun. Anlaşılan çok egzotik bir Hae'Xi ikramı.
+ItemDesc_122,"Okunması zor bir metin sayfası, başlığı 'Bir Gnom'un Ezoterik Ezber Başlangıç Rehberi'."
+ItemDesc_123,"Boş bir kâğıt parçası. <i>Gerçekten</i> eski bir kâğıt.
+
+Köşede, arkaik bir dilde şöyle yazıyor: <i>Nota a mí mesmo: non olvides de debuxar el mapa ante que sotierres el thesoro.</i>"
+ItemDesc_124,"Sözleşmeler ve belgelerle dolu bir defter - resmî şehir mühürleriyle işaretlenmiş.
+
+Buradaki hiçbir şey senin görmen için değil. Bakmak bile mideni bulandırıyor."
+ItemDesc_125,Bir tür macera günlüğü.
+ItemDesc_126,"Resmî bir 'Kamusal Toplantı İzni'. Bir sürü hukuki saçmalık içeriyor, bu yüzden anlaşılması zor."
+ItemDesc_127,Kırmızı bir fare. Belli ki korkmuş ve parmaklarına saldırıyor - ama sıkıca tuttuğun sürece sakin kalıyor.
+ItemDesc_128,"Resmî bir 'Kamusal Toplantı İzni'. Bir sürü moda laf kalabalığıyla dolu, bu yüzden anlaşılması zor."
+ItemDesc_129,"Kadim bir Astral Yansıtma büyü parşömeni. Sadece tutmak bile sana gerçekliği yırtıp bir delik açabilecekmişsin gibi hissettiriyor.
+
+Elbette kullanamazsın. Bu sırada kendinde de (bir başka) delik açmadan olmaz."
+ItemDesc_130,"Başka bir zamandan kalma kadim bir büyü parşömeni. İçeriğini hiç okuyamıyorsun, hem de hiç. Ama kenarlarında dolaşan salyangoz yazıları, dokunduğunda bütün bedenini karıncalandırıyor. Bu, bir dilek büyüsünün gücü- öyle güçlü ki kâğıdın kendisi bile ezoterik oluyor.
+
+Yakınında tutmak bile sinirlerini karıncalandırıyor."
+ItemDesc_131,"Sarı bir not defteri. Üstünde bir şeyler yazıyor:
+<i>Frank, Frank'in Oğlu. Ana tanık. Bulunmalı.
+Nicholas Darrow, saik? Çay Dükkânı. Radikal faaliyet. 
+Borç. Kuş sahibi başı belada mı? Hürgezerler karışmış mı? Besbelli.
+Patlama: Büyü mü? Barut mu? Ezoterik Zırva mı? Ruhban lazım.</i>"
+ItemDesc_132,"Çok güzel bir anahtar. Ezoterik olarak Sfenks'in İni'ne - yani yerel meyhaneye - ayarlı. Bu, gündüz vakti girmene izin verecek, böylece bilmecesini çözebilirsin! Ya da sadece ziyaret edebilirsin."
+ItemDesc_133,"Demir bir anahtar. Belli ki cüce yapımı. Oldukça eski görünse de aslında son derece sağlam.
+
+Tolstad'daki eski Muhafız Kulesi'ni açıyor."
+ItemDesc_134,Çay Dükkânı makinesinden çay yaprakları. Patlamadan önce demlenen son şey. Berbat kokuyor.
+ItemDesc_135,"'Ragn Hemlin' adına düzenlenmiş eski püskü bir Oy Kartı. Nedense bir cüce dairesinden gelme ve biri listedeki beş partiyi de işaretlemiş.
+
+Sesinin duyulmasını istiyorsan bunu seçim günü sandık merkezine götürmen gerek."
+ItemDesc_136,"Bir mağaranın tapusu. Yasal olarak bağlayıcı mı emin değilsin. Ama dostum, o <i>büyüme potansiyeli</i>... o mutlak <i>seçenek zenginliği</i>...
+
+ZENGİN OLACAKSIN!"
+ItemDesc_137,"Beyaz bir fare. Çekingen davranıyor ama yine de sana yaklaşıyor. Yakalanmayı <i>gerçekten</i> istemiyor gibi, ama karşı da koymuyor. Bunun yerine peşinden geliyor, duruma pek memnun değil ama, eh, ne yapabilirsin."
+ItemDesc_138,"Sarı, neredeyse altın renkli bir fare. Büyük bir ilgiyle yaklaşıyor ve onu taşımana mutlulukla izin veriyor. Yine de onu Kronlarından uzak tutman gerektiğine dair sinsi bir şüphen var."
+ItemDesc_139,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_140,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_141,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_142,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_143,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_144,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_145,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_146,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_147,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_148,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_149,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_150,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_151,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_152,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_153,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_154,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_155,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_156,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_157,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_158,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_159,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_160,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_161,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_162,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_163,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_164,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_165,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_166,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_167,Yazıya geçirilmiş bir büyü içeren sarılı bir tomar.
+ItemDesc_168,"Yarı saydam, biraz sert bir Jelatinimsi Küp. Eskiden oyuncak/evcil hayvan olarak satılırlardı. Bugün yasa dışılar. Muhtemelen teknik olarak hâlâ insan etini eritebildikleri için; hem de çok ama çok yavaş.
+
+Bu, elinde kelimenin tam anlamıyla duramıyor."
+ItemDesc_169,"Yarı saydam, biraz sert bir Jelatinimsi Küp. Eskiden oyuncak/evcil hayvan olarak satılırlardı. Bugün yasa dışılar. Muhtemelen teknik olarak hâlâ insan etini eritebildikleri için; hem de çok ama çok yavaş.
+
+Bunun son kullanma tarihi geçmiş gibi. Böyle bir şeyin mümkün olduğunu bilmiyordun bile."
+ItemDesc_170,"Yarı saydam, biraz sert bir Jelatinimsi Küp. Eskiden oyuncak/evcil hayvan olarak satılırlardı. Bugün yasa dışılar. Muhtemelen teknik olarak hâlâ insan etini eritebildikleri için; hem de çok ama çok yavaş.
+
+Bu, resmen ışıma yayıyor."
+ItemDesc_171,Özel bir ezoterik güç taşıyan küre. Elinde pek dengesiz görünmüyor ama içindeki büyük gücün farkındasın. Tutmak düpedüz romantik hissettiriyor.
+ItemDesc_172,"Gnoll's Gold adlı masa oyununda kullanılan bir parça. Kendin pek az oynadın. Bu, saf altından yapılmış."
+ItemDesc_173,"Bir rıhtım işçisinin sembolü. Denizci gibi bir şey ama gemilere falan binmiyorsun, sadece yükleme/boşaltma yapıyorsun. Yani 'sadece' bu değil tabii, zor bir iş de. Ama anlıyorsun. Bunun bir sembolü gibi. Yani aslında sembolik bir hediye. Ama evet. Havalı şey."
+ItemDesc_174,Yerel Hırsızlar Loncası'na davetiye! Böyle bir şey olduğunu bile bilmiyordun! Belki de olay bu. <i>Seçkinlere özel</i>.
+,
+,
+ItemName_1,Kron
+ItemName_2,İyielma
+ItemName_3,'Miğfer'
+ItemName_4,Doğruluk Sorgucu
+ItemName_5,Tütsü
+ItemName_6,Jor Kırığı
+ItemName_7,Kemik Tozu
+ItemName_8,Süt Şişesi
+ItemName_9,Konsantre Ravent Birası
+ItemName_10,Düş Yaması
+ItemName_11,Bahçe Elması
+ItemName_12,Illym Merhemi
+ItemName_13,Kardemum İkramı
+ItemName_14,Pixie Tozu Buzlusu
+ItemName_15,İyileştirme İksiri
+ItemName_16,Üstün İyileştirme İksiri
+ItemName_17,Slogdog
+ItemName_18,Garip Mantar Suyu
+ItemName_19,Svamp Özü
+ItemName_20,Zihin Genişlemesi
+ItemName_21,Vourgeni Nehri Damlaları
+ItemName_22,Vyz-Kha Zencefil İçeceği
+ItemName_23,Kadim Miğfer
+ItemName_24,Armet
+ItemName_25,Aventail
+ItemName_26,Basinet
+ItemName_27,Kova
+ItemName_28,Kurbağaağzı
+ItemName_29,Tencere
+ItemName_30,Sallet
+ItemName_31,Ametist
+ItemName_32,Yok Oluş Tılsımı
+ItemName_33,Sonsuz Çanta
+ItemName_34,Bazilisk Ganimeti
+ItemName_35,Hırsızlık Kollukları
+ItemName_36,Çok Şeyler Destesi
+ItemName_37,Uysal Stres Küpü
+ItemName_38,Zümrüt
+ItemName_39,Boş İfrit Şişesi
+ItemName_40,Büyülü Akıl Dişi
+ItemName_41,Ezoterik Maymuncuk
+ItemName_42,Dolu İfrit Şişesi
+ItemName_43,Akyele'nin Kutsal Sembolü
+ItemName_44,Tütsü Kasesi
+ItemName_45,Hiyasint
+ItemName_46,Erimiş Illym Broşu
+ItemName_47,Obsidyen Tılsım
+ItemName_48,Paladinin Nişanı
+ItemName_49,Sağlık Periaptı
+ItemName_50,Koruma Yüzüğü
+ItemName_51,Yenilenme Yüzüğü
+ItemName_52,Büyü Depolama Yüzüğü
+ItemName_53,Harcanmış Dilekler Yüzüğü
+ItemName_54,Gönderi Çakılı
+ItemName_55,Çalkalanan Stres Küpü
+ItemName_56,Zehir ve Hastalık Algılama Büyü Parşömeni
+ItemName_57,Tükenmiş Büyü Depolama Yüzüğü
+ItemName_58,Stres Küpü
+ItemName_59,Trol Dişi
+ItemName_60,Akıl Dişi
+ItemName_61,Cüce Soyu Kemeri
+ItemName_62,Elf Soyu Çizmeleri
+ItemName_63,Bronz Kalkan
+ItemName_64,Ezoterik Cep Saati
+ItemName_65,Çiçek Tacı
+ItemName_66,Ogre Gücü Eldivenleri
+ItemName_67,"Ioun Taşı, Dayanıklılık"
+ItemName_68,"Ioun Taşı, Sezgi"
+ItemName_69,Mephit Maskesi
+ItemName_70,Taklitçi Pelerini
+ItemName_71,Oynar Çubuk
+ItemName_72,Pavez Kalkanı
+ItemName_73,
+ItemName_74,Yırtık Pırtık Pelerin
+ItemName_75,Minik Diktatör
+ItemName_76,Ahşap Kalkan
+ItemName_77,Reeds'in Ötesi
+ItemName_78,"Zihin Kitabı, Altıncı Baskı"
+ItemName_79,Norvik'in Derlenmiş Ezgileri
+ItemName_80,Karanlık Grimuar
+ItemName_81,Yeşil Defter
+ItemName_82,Haftalık Hex
+ItemName_83,Modern Erkek Rehberi
+ItemName_84,Norvik Haberleri
+ItemName_85,Norvik Postası
+ItemName_86,Dua Kitabı
+ItemName_87,Mahvolmuş Dua Kitabı
+ItemName_88,ÜRPERTİLER & ÇIĞLIKLAR
+ItemName_89,"Azgal Ezgisi, Seçim Sayısı"
+ItemName_90,Azgal Ezgisi
+ItemName_91,
+ItemName_92,Hatun Nasıl Tavlanır
+ItemName_93,Adamantin Savaş Çekici
+ItemName_94,Kırık Kılıç
+ItemName_95,Bakıcı
+ItemName_96,Alev Dili
+ItemName_97,
+ItemName_98,Hafif Arbalet
+ItemName_99,Dehşet Gürzü
+ItemName_100,Vaaz Veren Kattegatt
+ItemName_101,Taşlaşmış Uzun Yay
+ItemName_102,Sırlar Kazması
+ItemName_103,Sade Çekiç
+ItemName_104,Hayalet Teber
+ItemName_105,Tellerin Asası
+ItemName_106,Tol'un Kılıcı
+ItemName_107,Baltalayan Kattegatt
+ItemName_108,Şanssızlık Bıçağı
+ItemName_109,Empati Değneği
+ItemName_110,Tahta Kaşık
+ItemName_111,
+ItemName_112,Arkan Müzik Kutusu
+ItemName_113,Siyah Fare
+ItemName_114,Yanmış Brachen
+ItemName_115,Kafatası Karıncası
+ItemName_116,Kripta Anahtarı
+ItemName_117,Gösterişli Şapka
+ItemName_118,Yeşil Fare
+ItemName_119,Hiçbir Yerin Anahtarı
+ItemName_120,Kırmızı Yabanmersinleri
+ItemName_121,Maw Turtası
+ItemName_122,Yağlı Talimatlar
+ItemName_123,Eski Kâğıt
+ItemName_124,Turuncu Defter
+ItemName_125,Bir Parça Kâğıt
+ItemName_126,PPG Belgeleri
+ItemName_127,Kırmızı Fare
+ItemName_128,Direniş Notu
+ItemName_129,Astral Yansıtma Parşömeni
+ItemName_130,Dilek Parşömeni
+ItemName_131,Snell'in Not Defteri
+ItemName_132,Meyhane Anahtarı
+ItemName_133,Kule Anahtarı
+ItemName_134,Ukkul Yaprakları
+ItemName_135,Oy Kartı
+ItemName_136,Islak Tapu
+ItemName_137,Beyaz Fare
+ItemName_138,Sarı Fare
+ItemName_139,Fal
+ItemName_140,Canlılık Aurası
+ItemName_141,Kabuk Deri
+ItemName_142,Kutsama
+ItemName_143,Caelum'un Büyücü Eli
+ItemName_144,Kişiyi Büyüleme
+ItemName_145,Dilleri Anlama
+ItemName_146,Haçlı Pelerini
+ItemName_147,Yara İyileştirme
+ItemName_148,Dans Eden Işık
+ItemName_149,Yönelim Algılama
+ItemName_150,Sır Algılama
+ItemName_151,Düşünce Sezme
+ItemName_152,İlahi Lanet
+ItemName_153,Druid Zanaatı
+ItemName_154,Yetenek Güçlendirme
+ItemName_155,Yağ
+ItemName_156,Yara Açma
+ItemName_157,Kilit Açma
+ItemName_158,İyileştirme Duası
+ItemName_159,"Kötülükten, İyilikten ve Sairesinden Korunma"
+ItemName_160,Canlandırma
+ItemName_161,İnanç Kalkanı
+ItemName_162,Hayvanlarla Konuşma
+ItemName_163,Ölülerle Konuşma
+ItemName_164,Bitkilerle Konuşma
+ItemName_165,Mucizecilik
+ItemName_166,Ölümsüzleri Kovma
+ItemName_167,Hakikat Bölgesi
+ItemName_168,Titrek Stres Küpü
+ItemName_169,Çürümüş Stres Küpü
+ItemName_170,Parlak Stres Küpü
+ItemName_171,İkiz Küre
+ItemName_172,Gnoll'un Altın Şövalyesi
+ItemName_173,Rıhtımcının Mührü
+ItemName_174,Hırsızlar Loncası Daveti
+ItemName_175,
+ItemName_176,
+ItemVarModDesc_27,İmanın sana yol göstersin.
+ItemVarModDesc_28,Bunun içinde hareket etmek biraz zor.
+ItemVarModDesc_29,Evdesin.
+ItemVarModDesc_35,Aşırma zarlarının DC'sini Uzmanlık bonusun kadar düşürür
+ItemVarModDesc_39,Elementallere karşı Avantaj
+ItemVarModDesc_41,Her kilit açma işini kolaylaştırır.
+ItemVarModDesc_42,Elementallere karşı Avantaj
+ItemVarModDesc_44,Her üçüncü saatte 1. seviye bir Büyü Yuvasını geri kazandırır
+ItemVarModDesc_46,Elflere karşı Avantaj.
+ItemVarModDesc_47,Aberasyonlara karşı Avantaj
+ItemVarModDesc_48,Urth Halkına karşı Avantaj
+ItemVarModDesc_49,Her dinlenmede bir kez ölümden kaçınır
+ItemVarModDesc_50,Yüksek hasarı azaltır
+ItemVarModDesc_51,Zamanla HP'yi yavaşça yeniler
+ItemVarModDesc_52,Büyü yapmak için kullanılabilir
+ItemVarModDesc_57,Seni gözetliyor.
+ItemVarModDesc_59,Zamanla HP'yi hızla yeniler
+ItemVarModDesc_61,Cücelere karşı Avantaj
+ItemVarModDesc_62,Hareket hızını artırır.
+ItemVarModDesc_64,Ezoterik Olaylarda Avantaj
+ItemVarModDesc_65,Bitki bazlı bireylere karşı Avantaj
+ItemVarModDesc_70,Seni beladan uzak tutuyor.
+ItemVarModDesc_73,Sana 10 fitlik bir ışık verir
+ItemVarModDesc_75,Bürokr- Bürok- Bürokratlara karşı Avantaj
+ItemVarModDesc_80,Hazırlanabilir azami büyü sayına Uzmanlık değerini ekler
+ItemVarModDesc_81,Hazırlanabilir azami büyü sayına Uzmanlık değerini ekler
+ItemVarModDesc_86,Hazırlanabilir azami büyü sayını Uzmanlık miktarın kadar artırır
+ItemVarModDesc_95,Kaotik yaratıklara karşı Avantaj
+ItemVarModDesc_100,Kötü yaratıklara karşı Avantaj
+ItemVarModDesc_103,Çekiç gerekebilecek durumlarda Avantaj
+ItemVarModDesc_107,İyi yaratıklara karşı Avantaj
+ItemVarModDesc_108,Yasal yaratıklara karşı Avantaj
+ItemVarModDesc_110,Yemekle ilgili durumlarda Avantaj. Bu nadirdir.
+ItemVarModDesc_115,Her şeyi dinliyor.

@@ -1,0 +1,125 @@
+ESOTERIC EBB - TÜRKÇE YAMA (topluluk çevirisi) - Sürüm 1.0
+=============================================================
+
+Resmî olmayan, hayran yapımı bir Türkçe yerelleştirmedir. Oyunun geliştiricisiyle bağlantılı değildir.
+Oyunun hiçbir dosyasını değiştirmez; yalnızca oyunun topluluk çevirileri için ayırdığı klasöre yeni bir dil ekler.
+
+
+UYUMLU OYUN SÜRÜMÜ
+------------------
+- Esoteric Ebb (Steam), 1.3 "Localization" beta dalı (açık beta).
+- Test edilen yapı: Steam build 25937589 (Kasım 2026).
+- Oyunun normal (beta olmayan) sürümüyle ve eski 1.2.x sürümleriyle ÇALIŞMAZ.
+
+
+1) BETA DALINI ETKİNLEŞTİRME
+----------------------------
+1. Steam Kütüphanesi'nde Esoteric Ebb'e sağ tıklayın > Özellikler.
+2. "Beta Sürümleri" (Betas) sekmesinde "localization" dalını seçin.
+3. Steam güncellemeyi indirsin.
+
+
+2) KURULUM
+----------
+1. Arşivdeki "Turkish" klasörünü şu konuma kopyalayın:
+
+   ...\Steam\steamapps\common\Esoteric Ebb\Esoteric Ebb_Data\StreamingAssets\Localization\
+
+   Oyun klasörünü bulmak için: Steam > Esoteric Ebb'e sağ tık > Yönet > Yerel dosyalara göz at.
+
+   Doğru sonuç (12 CSV dosyası):
+   ...\Localization\Turkish\Dialogs.csv
+   ...\Localization\Turkish\MiscTexts.csv
+   ... vb.
+
+   "Turkish" klasörü, "Official" ve "Template" klasörlerinin YANINDA durmalıdır, içlerinde değil.
+   "Official" klasöründeki dosyaları silmeyin ya da değiştirmeyin.
+
+2. Oyunu başlatın: Seçenekler > Dil > Türkçe.
+   Oyun içinde V / B tuşlarıyla da diller arasında geçiş yapabilirsiniz.
+
+
+2b) STEAM DECK (ve Linux) KURULUMU
+---------------------------------
+Yama yalnızca metin dosyalarından oluşur ve Windows'taki ile aynı klasöre kopyalanır.
+Steam Deck'te test edildi ve sorunsuz çalışıyor.
+
+1. Beta dalını seçin: Oyun Modu'nda kütüphanede Esoteric Ebb > Ayarlar (dişli) > Özellikler >
+   Beta Sürümleri > "localization".
+2. Masaüstü Modu'na geçin: Steam düğmesi > Güç > Masaüstü Moduna Geç.
+3. Steam'de Esoteric Ebb'e sağ tıklayın > Yönet > Yerel dosyalara göz at. Dosya yöneticisi (Dolphin)
+   oyun klasörünü açar. Klasörün olağan konumu:
+
+   Dahili depolama:
+   /home/deck/.local/share/Steam/steamapps/common/Esoteric Ebb/Esoteric Ebb_Data/StreamingAssets/Localization/
+   SD kart (adı karta göre değişir):
+   /run/media/<kart-adi>/steamapps/common/Esoteric Ebb/Esoteric Ebb_Data/StreamingAssets/Localization/
+
+   (".local" gizli bir klasördür; Dolphin'de görmek için Ctrl+H.)
+4. ZIP arşivine sağ tıklayıp "Extract" (Ark) ile açın ve "Turkish" klasörünü "Localization" klasörüne
+   kopyalayın. Klasör adı büyük/küçük harfiyle tam olarak "Turkish" olmalıdır (Linux harf duyarlıdır).
+5. Oyun Modu'na dönün, oyunu başlatın: Seçenekler > Dil > Türkçe.
+   (Steam Deck'te V / B klavye kısayolları yerine Seçenekler menüsünü kullanın.)
+
+Kaldırma Steam Deck'te de aynıdır: "Turkish" klasörünü silin.
+Steam Cloud kayıtları yamadan etkilenmez.
+
+
+3) KALDIRMA
+-----------
+"Localization" klasöründeki "Turkish" klasörünü silin. Oyun İngilizceye döner.
+Başka hiçbir dosya değişmediği için ek bir işlem gerekmez.
+
+
+4) GÜNCELLEME
+-------------
+Yeni yama sürümünde eski "Turkish" klasörünü silip yenisini kopyalayın (iki sürümü karıştırmayın).
+Oyun güncellendiğinde "Official" klasörü yenilenir, "Turkish" klasörü korunur. Ancak oyun yeni metin
+eklediyse bu satırlar yama güncellenene kadar İngilizce görünür (oyun eksik satırları otomatik olarak
+İngilizceye düşürür).
+
+
+SORUN GİDERME
+-------------
+- Dil listesinde Türkçe yok: "Turkish" klasörünün konumunu kontrol edin; beta dalının "localization"
+  olduğundan emin olun.
+- Bazı satırlar İngilizce: Karakter ve yer adları, kaynakta zaten başka dilde yazılmış satırlar
+  (Latince, İsveççe vb.) ve kısa ünlemler bilinçli olarak özgün bırakıldı. Oyun güncellemesinden sonra
+  çıkan yeni metin de İngilizce görünür.
+- Görev ekranında tarih İngilizce ("1st Day, 8h ..."): Bu metin eski (1.2) kayıtların içinde saklıdır,
+  yama bunu değiştiremez. Yeni oluşan görev güncellemeleri Türkçe görünür.
+- Seçenekler'de "Aydınlık Mod" açılıp kapatılınca sağdaki örnek diyalog kutuları (geliştiricinin
+  yazı boyutu / yazı tipi önerileri) İngilizce görünüyor: Bu satırlar yamada Türkçe olarak var; oyun
+  bu kutuları mod değişince İngilizce yeniden çiziyor (oyunun kendi davranışı). Seçenekler menüsünü
+  kapatıp yeniden açmak ya da oyunu yeniden başlatmak Türkçeye döndürür.
+- Kayıt dosyaları: Yama kayıtlarınıza dokunmaz. Yine de beta dalına geçmeden önce kayıtlarınızı
+  yedeklemeniz önerilir:
+  %USERPROFILE%\AppData\LocalLow\Christoffer Bodegard\Esoteric Ebb\SaveFiles
+
+
+ÇEVİRİ SÜRECİ HAKKINDA (şeffaflık notu)
+---------------------------------------
+Bu çeviri yapay zekâ destekli bir süreçle hazırlandı ve insan gözetiminde yönetildi:
+- Metnin tamamı yapay zekâ modelleriyle çevrildi; terim sözlüğü, karakter ses profilleri ve
+  sen/siz hitap kuralları önceden belirlenip bütün çeviriye uygulandı.
+- Ardından bütün oyuncuya dönük metin (yaklaşık 80.000 satır) İngilizceyle satır satır karşılaştırılarak
+  kapsamlı bir edebî redaksiyondan geçirildi; yaklaşık 8.200 satır düzeltildi.
+- Her düzeltme bağımsız bir ikinci denetimden geçti; ayrıca etiket, değişken, sayı ve terim
+  tutarlılığı otomatik olarak denetlendi. Oyun içinde arayüz, diyalog ve menüler kontrol edildi.
+- Oyunun tamamı insan tarafından baştan sona oynanarak test edilmedi. Hata, anlam kayması ya da
+  taşan metin görürseniz lütfen bildirin.
+
+
+GERİ BİLDİRİM
+-------------
+Hata bildirirken şunları yazmanız işimizi çok kolaylaştırır:
+- Ekran görüntüsü
+- Hatalı Türkçe metin ve (biliyorsanız) önerilen düzeltme
+- Oyundaki yer / sahne ve konuşan karakter
+Bildirim adresi: yamanın yayımlandığı sayfa (Nexus Mods "Bugs" sekmesi ya da Steam tartışma başlığı).
+
+
+TELİF
+-----
+Esoteric Ebb ve tüm içeriği geliştiricisine aittir. Bu paket yalnızca Türkçe metin içerir; oyunun
+orijinal metni, görselleri ya da program dosyaları pakette yoktur. Ücretsizdir, satılamaz.

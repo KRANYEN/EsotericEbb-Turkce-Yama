@@ -1,0 +1,1450 @@
+ID,Speaker,TR
+LanguageDropdown,,Türkçe
+FallbackLanguage,,EN
+DC,,DC
+dc_smallcaps,,dc
+You,,Sen
+Yes,,Evet
+No,,Hayır
+QuestingTree,,Görev Ağacı
+Questing,,Görevler
+Inventory,,Envanter
+Journal,,Günlük
+Spellbook,,Büyü Kitabı
+Success,,Başarı
+Failure,,Başarısızlık
+Failed,,Başarısız
+Locked,,Kilitli
+Crowns,,{0} Kron
+Strength,,Güç
+Level,,Seviye
+Dexterity,,Çeviklik
+Constitution,,Dayanıklılık
+Intelligence,,Zekâ
+Wisdom,,Bilgelik
+Charisma,,Karizma
+Proficient,,Uzman
+NAT_20,,NAT 20
+Natural_20,,DOĞAL 20
+NAT_1,,
+Natural_1,,DOĞAL 1
+Cantrips,,Temel Büyü
+Spells,,Büyüler
+Xp_Gained,,Deneyim kazanıldı: {0}xp!
+Crowns_Gained,,Eşya Kazanıldı: 'Bir Avuç Kron'.
+Item_Gained,,Eşya Kazanıldı: '{0}'.
+Feat_Unlocked,,Hüner Açıldı '{0}'
+Feat_Unlocked_NoName,,Hüner Açıldı
+Feat_EmptySlot,,[Boş Hüner Yuvası]
+QuestPoint_Added,,'{0}' Eklendi.
+QuestPoint_Completed,,'{0}' Tamamlandı.
+QuestPoint_Updated,,'{0}' Güncellendi.
+TriInteraction_Enter,,Gir
+TriInteraction_Trifle,,Kurcala
+TriInteraction_Behold,,Gözle
+TriInteraction_Engage,,- Başla -
+Examine_Examine,,İncele
+Examine_Memorize,,Ezberle
+Examine_Consume,,Tüket
+Haggle,,[Pazarlık: %{0}]
+Check,,Sınama
+IROLL_Strength,,[Güç Sınaması]
+IROLL_Dexterity,,[Çeviklik Sınaması]
+WOE,,BELA
+WEAL,,TALİH
+ADVANTAGE,,AVANTAJ
+DISADVANTAGE,,DEZAVANTAJ
+MoveOn_PostFix,,(Devam et.)
+Leave_PostFix,,(Ayrıl.)
+UI_Health,,
+UI_Health_NoParams,,
+UI_Health_HitPoints,,Can Puanı
+UI_Exhaustion,,{0} Bitkinlik
+UI_XP,,
+DoorLocked_Default_1,,Yerinden oynamıyor.
+DoorLocked_Default_2,,Yok. İşe yaramaz.
+DoorLocked_Default_3,,Buradan geçilmiyor.
+DoorLocked_Default_4,,Oraya gidemem.
+DoorLocked_Default_5,,Geçemem.
+DoorLocked_Default_6,,İleriye yol yok.
+DoorLocked_Default_7,,Bu yol kapalı.
+DoorLocked_Default_8,,Bu yoldan gidemem.
+DoorLocked_Default_9,,Yolun önü kesilmiş.
+DoorLocked_Default_10,,Geçilmez.
+DoorLocked_Default_11,,Olmayacak.
+DoorLocked_Default_12,,Bunu yapamam.
+DoorLocked_Default_13,,Bu bir seçenek değil.
+DoorLocked_Default_14,,Bu işe yaramaz.
+DoorLocked_Default_15,,Yok. Bunu yapamam.
+Levelup_Available,,[Seviye atlayabilirsin!]
+Spell_Level0,,Temel büyü
+Spell_Level1,,1.
+Spell_Level2,,2.
+Spell_Level3,,3.
+Spell_Level4,,4.
+Spell_Level5,,5.
+Spell_Level6,,6.
+Spell_Level7,,7.
+Spell_Level8,,8.
+Spell_Level9,,9.
+Spell_Level10,,10.
+Spell_Level11,,11.
+Spell_Level12,,12.
+SpellSlot_Available_Level1_0,,Birinci seviye Büyü Yuvası kalmadı.
+SpellSlot_Available_Level1_1,,Elimde bir birinci seviye Büyü Yuvası var. Azalıyor.
+SpellSlot_Available_Level1_2,,Elimde iki birinci seviye Büyü Yuvası var. İşe yarar.
+SpellSlot_Available_Level1_3,,Üç birinci seviye Büyü Yuvası! Her şeye hazırım.
+SpellSlot_Available_Level1_4,,Urth beni gözetiyor.
+SpellSlot_Available_Level1_5,,Hangi büyüyü yapayım?
+SpellSlot_Available_Level1_6,,Kendimi dinlenmiş hissediyorum.
+SpellSlot_Available_Level2_0,,İkinci seviye Büyü Yuvası kalmadı.
+SpellSlot_Available_Level2_1,,Elimde bir ikinci seviye Büyü Yuvası var. Harika.
+SpellSlot_Available_Level2_2,,Elimde iki ikinci seviye Büyü Yuvası var. Acaba hangi büyüyü yapsam...
+SpellSlot_Available_Level2_3,,Vay! Muhteşem!
+SpellSlot_Available_Level2_4,,Bana tel çalan diyecekler.
+SpellSlot_Available_Level2_5,,Arkan büyünün gerçek bir ustası...!
+SpellSlot_Available_Level2_6,,GÜCÜMÜN SINIRI YOK!
+SpellSlot_Available_Level3_0,,Üçüncü seviye Büyü Yuvası kalmadı.
+SpellSlot_Available_Level3_1,,Bir tane üçüncü seviye Büyü Yuvası. Akıllıca harcasam iyi olur.
+SpellSlot_Available_Level3_2,,İki üçüncü seviye Büyü Yuvası. Bu güçlü bir büyü.
+SpellSlot_Available_Level3_3,,Üç üçüncü seviye Büyü Yuvası. Büyüsel ustalığımın sınırı yok.
+SpellSlot_Available_Level3_4,,Dört üçüncü seviye Büyü Yuvası. Güzel.
+SpellSlot_Available_Level3_5,,Beş üçüncü seviye Büyü Yuvası! Durdurulamam!
+SpellSlot_Available_Level3_6,,Altı üçüncü seviye Büyü Yuvası. Buna izin var mı acaba?
+Glossary_AlreadyClicked,,Bu zaten sözlüğümde var.
+Change_Font,,Yazı tipini değiştir: {0}
+New_Turn,,Sıra: {0}
+CantAfford_0,,Buna param yetmez.
+CantAfford_1,,Daha çok kron lazım.
+CantAfford_2,,Çok pahalı.
+CantAfford_3,,Yok.
+CantAfford_4,,Belki maaş gününden sonra.
+CantAfford_5,,Bu beni üzüyor.
+ChoiceUnlock_NeedRest_0,,Sonra.
+ChoiceUnlock_NeedRest_1,,Önce dinlenmem lazım.
+ChoiceUnlock_NeedRest_2,,Birazdan.
+ChoiceUnlock_NeedRest_3,,Bunun için bir Jor Kırığı lazım.
+ChoiceUnlock_NeedRest_4,,Şimdi değil.
+ChoiceUnlock_Annoyed_0,,<b>Hayır</b>.
+ChoiceUnlock_Annoyed_1,,Bundan bıktım.
+ChoiceUnlock_Annoyed_2,,Şu an bunu gerçekten yapamam.
+ChoiceUnlock_Annoyed_3,,GİDİP bir <shake>JOR KIRIĞI</shake> bulmalıyım!
+ChoiceUnlock_Annoyed_4,,"Bunu bir türlü aşamıyorum, değil mi?"
+RollUnlock_NeedRest_0,,Bunu yapmadan önce dinlenmem lazım.
+RollUnlock_NeedRest_1,,Belki yarın.
+RollUnlock_NeedRest_2,,Sonra.
+RollUnlock_NeedRest_3,,Önce dinlen.
+RollUnlock_NeedRest_4,,Şu an olmaz.
+RollUnlock_NeedRest_5,,Ara vermem lazım.
+RollUnlock_NotEnoughHP,,[Ezoterik Nevrotiklik] Yeterli Can Puanı yok.
+RollUnlock_HpCost,,
+SpellClick_NotEnoughHP,,[Kan Büyüsü] Bunu yapmak için yeterli Can Puanı yok.
+SpellClick_NoSlot,,Kullanılabilir Büyü Yuvası yok.
+SpellClick_CantCast,,Bu büyü şu anda yapılamıyor.
+SpellClick_InEncounter,,Bunun için vakit yok!
+SpellClick_MaxHp,,İyileşmeye ihtiyacım yok.
+Encounter_Round,,Tur {0}
+Choice_Paranoia,,[Bulaşıcı Paranoya] İnisiyatif Avantajla atılıyor.
+Choice_Bless,,KUTSAMA - {0} attın (1d4).
+Choice_Enhance,,YETENEK GÜÇLENDİRME - {0} eklendi (Uzmanlık).
+Choice_CrusadersMantle,,HAÇLI PELERİNİ - {0} attın (1d12).
+Choice_DivineHex,,İLAHİ LANET {0} ekliyor!
+Choice_WhitemanesBlessing,,Akyele'nin Kutsaması - {0} attın (1d4).
+Choice_WEAL_Success,,Tel bir Talih veriyor!
+Choice_WEAL_Fail,,Telin Talihi tutmuyor...!
+Choice_WOE_Success,,Telin Belası kırılıyor...!
+Choice_WOE_Fail,,Tel bir Bela veriyor.
+Choice_LUCK_Once,,[Budalanın Şansı] Doğal 1 geldi. Bir kez yeniden atılıyor.
+Choice_LUCK_Multiple,,[Budalanın Şansı] Doğal 1 geldi. {0} kez yeniden atılıyor.
+Choice_LUCK_Damage,,[Budalanın Şansı] {0} ({1}d4) Can Puanı kaybedildi.
+Choice_PROF,,[Profesyonel Ruhban] Kritik başarısızlıktan kaçınıldı.
+Choice_VOICE_Nat20,,[Tanrının Sesi] O seni görüyor.
+Choice_VOICE,,[Tanrının Sesi] Kritik başarı elde ediyorsun.
+Choice_MUSH,,[Zindan Refleksleri] Uzmanlık ekleniyor.
+Choice_DREAM,,[İmparatorluk Rüyası] Uzmanlık ekleniyor.
+Choice_BARB,,[Askanii Barbar] Uzmanlık ekleniyor.
+Choice_NAT,,[Milliyetçi] Uzmanlık ekleniyor.
+Choice_DRUID,,[Mahallenin Dost Canlısı Druidi] Uzmanlık ekleniyor.
+Choice_FEMI,,[Güzel Leydi] Uzmanlık ekleniyor.
+Choice_MASC,,[Müstakbel Patrik] Uzmanlık ekleniyor.
+Choice_APO,,[Apolitik] Uzmanlık 1 arttı.
+Choice_APO_Election,,[Apolitik] Uzmanlık 10 arttı.
+Choice_ASIncrease,,Yetenek Puanı {0} arttı.
+Choice_ASDecrease,,Yetenek Puanı {0} azaldı.
+Lost_Item,,{0} kaybedildi.
+Lost_Crowns,,{0} Kron kaybedildi.
+Lost_Crowns_All,,{0} Kron kaybedildi. Artık hiç kalmadı.
+DayMessage_Day,,Gün {0}
+DayMessage_Night,,Gece
+DayMessage_Date_Day22,,"22 Mart, 27 SSÇ"
+DayMessage_Date_Day23,,"23 Mart, 27 SSÇ"
+DayMessage_Date_Day,,"{0} Mart, 27 SSÇ"
+LongRest_Done,,[Dinlenmiş: Bitkinlik kazanana dek çoğu Sınamada Avantaj.]
+LongRest_Snell,Snell,Ve... yatmaya gidiyorsun. O zaman ben kaçıyorum. <i>İyi geceler</i>.
+PillarScene_Snell,OBJ,
+PillarScene_Ettir,OBJ,
+PillarScene_Hey,OBJ,"""...Hey!"""
+PillarScene_No,OBJ,Hayır...
+PillarScene_NotAgain,OBJ,<i>Yine</i> mi?
+PillarScene_You,OBJ,Sen...
+PillarScene_This,OBJ,Bu...
+PillarScene_Strength_Low,STR,Sen koca bir <b>hayal kırıklığısın</b>.
+PillarScene_Dexterity_Low,DEX,"Sürekli <i>başarısız oluyorsun</i>, değil mi?"
+PillarScene_Constitution_Low,CON,Burada <b>öleceksin</b>.
+PillarScene_Intelligence_Low,INT,<b>Dahi değilsin</b>.
+PillarScene_Wisdom_Low,WIS,<b>Gerçekten kaybolmuşsun</b>.
+PillarScene_Charisma_Low,CHA,<b>Tamamen yalnızsın</b>.
+PillarScene_Strength_High,STR,<b>O</b> burada.
+PillarScene_Dexterity_High,DEX,Şu siktiğimin yeri...
+PillarScene_Constitution_High,CON,Hayattasın.
+PillarScene_Intelligence_High,INT,Ne tuhaf. İncele.
+PillarScene_Wisdom_High,WIS,Her şey kaybolmadı.
+PillarScene_Charisma_High,CHA,Belki buradan çıkmanın bir yolu vardır yine de.
+PillarScene_Dexterity0_0,DEX,Dur...
+PillarScene_Dexterity0_1,DEX,Burada neler oluyor?
+PillarScene_Dexterity6_0,DEX,Olamaz.
+PillarScene_Dexterity6_1,DEX,Yok yok yok. Bu hiç iyi değil.
+PillarScene_Dexterity6_2,DEX,Bunu HİÇ düşünmedin. Hiç mi hiç.
+PillarScene_Dexterity10_0,DEX,Siktir.
+PillarScene_Dexterity10_1,DEX,"Siktir, siktir, siktir."
+PillarScene_Dexterity10_2,DEX,Bu berbat bir fikirdi.
+PillarScene_Dexterity16_0,DEX,Tamam. Ufak bir hesap hatası.
+PillarScene_Dexterity16_1,DEX,Ama takma kafana. Bu iş sende.
+PillarScene_Dexterity16_2,DEX,Doğaçlama zamanı. <i>Hızlı</i>.
+PillarScene_Charisma0_0,CHA,Bağırmayı denesen mi?
+PillarScene_Charisma0_1,CHA,"Burada... <i>canavar</i> falan yoktur, değil mi?"
+PillarScene_Charisma6_0,CHA,"Bir sen varsın, bir de boşluk. Bu sefer kaçış yok."
+PillarScene_Charisma6_1,CHA,Bu <i>berbat</i>.
+PillarScene_Charisma10_0,CHA,"Evet, durum pek parlak görünmüyor."
+PillarScene_Charisma10_1,CHA,Ama belki... şu dışarıdaki her neyse onunla pazarlık edebilirsin?
+PillarScene_Charisma16_0,CHA,"Odaklan. Dışarıda ne varsa, onunla pazarlık edebilirsin."
+PillarScene_Charisma16_1,CHA,"Herkesin, her şeyin bir istediği var. Her zaman doğru bir seçim vardır."
+PillarScene_Constitution0_0,CON,PANİK. DEHŞET. ÖLÜM.
+PillarScene_Constitution0_1,CON,Bedenin çığlık atıyor. Her şey çığlık atıyor.
+PillarScene_Constitution6_0,CON,KORKU. BEDEN TİTRİYOR.
+PillarScene_Constitution6_1,CON,Hiçbir yer yok. HİÇBİR ŞEY yok.
+PillarScene_Constitution10_0,CON,KORKU. Derin. Tedirgin edici.
+PillarScene_Constitution10_1,CON,Midenin ilksel bir dehşetle kasılıyor.
+PillarScene_Constitution16_0,CON,KORKU. Ama... DAYANIYORSUN.
+PillarScene_Constitution16_1,CON,Beden dayanır. Her zaman dayanır.
+PillarScene_Wisdom0_0,WIS,Burası tuhaf bir yer. Kafa karıştırıcı...
+PillarScene_Wisdom0_1,WIS,Zihnin dönüyor. Daireler çizerek mi yürüyorsun?
+PillarScene_Wisdom6_0,WIS,Duyuların hiçbir şey algılamıyor.
+PillarScene_Wisdom6_1,WIS,Kafa karıştırıcı. Zihnin bunu tam kavrayamıyor.
+PillarScene_Wisdom10_0,WIS,Öte'ye bakıyorsun.
+PillarScene_Wisdom10_1,WIS,Zihnini... karanlıkta bırakıyor.
+PillarScene_Wisdom10_2,WIS,Ezoterik yüzeyin üzerinde dengede duran ince bir ışık şeridi dışında.
+PillarScene_Wisdom16_0,WIS,Öte de dönüp sana bakıyor.
+PillarScene_Wisdom16_1,WIS,Her şeyi ve hiçbir şeyi hissediyorsun.
+PillarScene_Wisdom16_2,WIS,Ezoterik yüzeyin üzerinde dengede duran ince bir ışık şeridi. Onu izle.
+PillarScene_Intelligence0_0,INT,Hm...
+PillarScene_Intelligence0_1,INT,
+PillarScene_Intelligence6_0,INT,Bunların hepsi kuşkusuz bir yanılsama.
+PillarScene_Intelligence6_1,INT,Dünyalar arasındaki yerler öylece... hiçlik olamaz. Bu gülünç olurdu.
+PillarScene_Intelligence10_0,INT,Hesapla. İşle. Örüntüyü bul.
+PillarScene_Intelligence10_1,INT,Öte'nin tüm mantığa meydan okuduğunu biliyorsun. Bu <i>Purus Esotericus</i>.
+PillarScene_Intelligence10_2,INT,Onu yalnızca sen fethedebilirsin.
+PillarScene_Intelligence16_0,INT,Büyüleyici. Dehşet verici. Eşi benzeri görülmemiş.
+PillarScene_Intelligence16_1,INT,Dehan seni buraya getirdi. Bu <i>Purus Esotericus</i> diyarına.
+PillarScene_Intelligence16_2,INT,Onu yalnızca sen fethedeceksin.
+PillarScene_Strength0_0,STR,Bedenin seni yüzüstü bırakıyor.
+PillarScene_Strength0_1,STR,Sadece... pes et. Bu kadar ileri gitmek zaten sana göre değildi.
+PillarScene_Strength0_2,STR,Erkek olmayı hak etmiyorsun.
+PillarScene_Strength6_0,STR,Son bu.
+PillarScene_Strength6_1,STR,Bunun için yeterince güçlü değilsin.
+PillarScene_Strength10_0,STR,Düşünüp taşınma zamanı değil.
+PillarScene_Strength10_1,STR,Şimdi HAREKETE geçme zamanı.
+PillarScene_Strength16_0,STR,DİŞİNİ SIK. Bu senin sınavın.
+PillarScene_Strength16_1,STR,Kahramanlar sendelemez. İLERİ ATIL.
+PillarScene_BigMessage_0,OBJ,Yukarıdaki tuhaf ışıklarla kamaşan gözlerin yavaş yavaş alışıyor.
+PillarScene_BigMessage_1,OBJ,İleriye dikkatle bakıyorsun.
+PillarScene_BigMessage_2,OBJ,Karanlıkta bir Işık Sütunu görüyorsun.
+PillarScene_BigMessage_3,OBJ,Bir şey seni ileri çağırıyor.
+EndScene_0,,Bu <shake>zor</shake>...!
+EndScene_1,,Eminim iyi bir karar verdim...
+EndScene_2,,Acaba Snell nereye gitti...?
+EndScene_3,,Tamam. Zamanı geldi. Değil mi?
+FinalMessage_0,OBJ,Böylece bugünkü oturumu bitiriyoruz.
+FinalMessage_1,OBJ,Bu macera boyunca senin için DM'lik yapmak bir onurdu. Ruhbanını izlemek <i>inanılmaz</i> ilginçti.
+FinalMessage_AvikRich,OBJ,"(Çok Şeyler Destesi'ni o cüceye verdiğine hâlâ inanamıyorum, hassiktir.)"
+FinalMessage_LEVEL,OBJ,(Sonuna 1. seviyede ulaşmana hâlâ şaşkınım. Kişisel bir meydan okuma falan mıydı?)
+FinalMessage_TeaShop,OBJ,(Çay Dükkânı'na hiç girmediğine hâlâ inanamıyorum. Bir kere bile.)
+FinalMessage_EverGlad,OBJ,(Ever-Glad'in sözleşmesini imzaladığına hâlâ inanamıyorum. Bu planlarımı epey değiştirecek.)
+FinalMessage_CLERIC,OBJ,"(Ya da şöyle diyeyim, <i>O</i> Ruhban, değil mi?)"
+FinalMessage_WIZARD,OBJ,"(Ya da şöyle diyeyim, <i>büyücün</i>, değil mi?)"
+FinalMessage_ROGUE,OBJ,"(Ya da şöyle diyeyim, senin <i>Hıyar Düzenbazın</i>, değil mi?)"
+FinalMessage_BARB,OBJ,"(Ya da şöyle diyeyim, işlenmemiş et yiyen <i>BARBARIN</i>, değil mi?)"
+FinalMessage_BARD,OBJ,"(Ya da şöyle diyeyim, gelecekte efsane olacak <i>DANSÇI OZANIN</i>, değil mi?)"
+FinalMessage_DRUID,OBJ,"(Ya da şöyle diyeyim, mahallenin dost canlısı <i>DRUİDİN</i>, değil mi?)"
+FinalMessage_Compliment,OBJ,(Bu bir iltifat.)
+FinalMessage_Date_Three_0,OBJ,"Her nasılsa, bu macera boyunca ÜÇ randevu ayarlamayı başardın. Bunların gerçekten senin lehine sonuçlanıp sonuçlanmayacağı henüz belli değil."
+FinalMessage_Date_Three_1,OBJ,"İçimden bir ses, en azından unutulmaz bir izlenim bırakacağını söylüyor. Hem de üç tane. <i>Hassiktir</i>."
+FinalMessage_Date_Ettir_0,OBJ,"Her nasılsa, Ettir'le gerçekten bir randevu koparmayı başardın. <i>Kelimenin tam anlamıyla</i> bir melekle."
+FinalMessage_Date_Ettir_1,OBJ,Eminim o da bu duruma benim kadar şaşırmıştır. Yine de sonuna kadar gittin ve bu kadim metafizik varlığın önünde - ne kadar küçük bir ölçüde olursa olsun - kendini ilginç gösterdin.
+FinalMessage_Date_Ettir_2,OBJ,Bununla gurur duy. Ve biraz da kork.
+FinalMessage_Date_Moongore_0,OBJ,"Her nasılsa, <i>Moongore'la</i> gerçek, bir nevi, bir randevu koparmayı başardın. Çok sağlıklı bir seçim."
+FinalMessage_Date_Moongore_1,OBJ,"İçimden bir ses, bunun sonunda baştan aşağı alçıya gireceğini söylüyor."
+FinalMessage_Date_Moongore_2,OBJ,(O anlamda değil.)
+FinalMessage_Date_Viira_0,OBJ,"Her nasılsa, yakışıklı ork Viira'yla gerçek bir randevu ayarlamayı başardın."
+FinalMessage_Date_Viira_1,OBJ,"İçimden bir ses, en azından unutulmaz bir izlenim bırakacağını söylüyor."
+FinalMessage_Date_Viira_2,OBJ,(Unutma: seni sadece kullanıyor - ve sorun değil.)
+FinalMessage_Isk_0,OBJ,"Ha, bir de yeni dostun Isk'i unutma!"
+FinalMessage_Isk_1,OBJ,Sevgili karısını geri getirmek için <i>korkunç derecede</i> güçlü bir büyü aramak zorunda kalacak. Sence başarabilir mi? Belki ona yardım etmen gerekecek...
+FinalMessage_Meek_0,OBJ,"Meek'e gelince, anlaşılan ömür boyu bir refakatçin var."
+FinalMessage_Meek_1,OBJ,Yine de gözünü dört açsan iyi olur. Onun eski efendisi kesinlikle hâlâ etrafta - belki bir ara onunla sohbet bile edersin.
+FinalMessage_Meek_Ant,OBJ,"Doğru - bir de cebinde bir Kafatası Karıncası var. Vay be, bu 'arkadaşlardan' bayağı topluyorsun, değil mi?"
+FinalMessage_Ant_Individual_0,OBJ,Yanında bir Kafatası Karıncası olduğunu da unutma. Belki artık seninle yaşayacak. Herhalde yaşar.
+FinalMessage_Ant_Individual_1,OBJ,Annen çıldıracak.
+FinalMessage_Ant_Hive_0,OBJ,"Ha, bir de aşağıda bıraktığın o Kafatası Karıncası'nı muhtemelen bir daha görmeyeceksin."
+FinalMessage_Ant_Hive_1,OBJ,Tabii istersen görebilirsin. Yani. Bunu ayarlayabiliriz. Belki.
+FinalMessage_Mines,OBJ,"Sonra bir de Akzel'in aradığı o 'Kayıp Madenler' etrafındaki sorular var. Bana kalırsa bu, daha yüksek seviyeli bir zindan."
+FinalMessage_Mines_Key,OBJ,Belki o garip 'Hiçbir Yerin Anahtarı'nın bununla bir ilgisi vardır! Bekleyip göreceğiz.
+FinalMessage_Mines_NoKey,OBJ,"Bence bu, bir sonraki macera için harika bir odak olabilir. İyi bir hazine avını kim sevmez ki?"
+FinalMessage_Deal_0,OBJ,"Bu arada, Modissa ile Rollo ilginç bir ikili oldu, değil mi?"
+FinalMessage_Deal_1,OBJ,Bu karışıklığın ileride ciddi bir belaya yol açacağını söyleyebilirim. Bir Azgal-Milliyetçi ittifakı mı? Bu kesinlikle uzun sürmez. Sürer mi?
+FinalMessage_GoldenHorde,OBJ,"Ne olursa olsun, Altın Orda şu şehrinin üzerinde tetikte - ışın saçan - bir göz tutacak."
+FinalMessage_GoldenHorde_A,OBJ,Neyse ki o göz seninle pek ilgilenmeyecek. Gerçi belki bu kötü bir şey. Görmek heyecan verici olacak.
+FinalMessage_GoldenHorde_B,OBJ,"Ve o göz, o toplantıda oynama biçimin yüzünden <i>sana</i> takılıp kalabilir. Görmek heyecan verici olacak."
+FinalMessage_Visken_0,OBJ,"Visken'e gelince, senin küçük maceran onun için hiçbir şey ifade etmiyor. Tabii ki."
+FinalMessage_Visken_1,OBJ,"Ama gece yarısı görüşmenizden sonra, onun ve yardımcılarının yolunun öyle ya da böyle yeniden seninle kesişeceğinden oldukça eminim."
+FinalMessage_Visken_Oath,OBJ,Özellikle de o yemini ettiğin için. Hayırlı olsun.
+FinalMessage_Iomestra_0,OBJ,"Bir de... <i>Iomestra</i> var. Ona gerçekten rastlamadın, değil mi?"
+FinalMessage_Iomestra_1,OBJ,Belki rastladın. Asla emin olamayız. Jor'un Telleri'nin tuhaf bir yanı var. Onları kafanda iyi oynuyorsun ama bu çarpık Yırtıklar hakkında daha fazlasını keşfettikçe kendine şu kısa soruyu sor:
+FinalMessage_Iomestra_2,OBJ,<b>YARI YARIYA OLAN NEDİR?</b>
+FinalMessage_Crowns_0,OBJ,"Ruhbanın ayrıca Çok Şeyler Destesi'nden gelen zenginliklerle dolup taşıyor, tabii ki."
+FinalMessage_Crowns_Pretend,OBJ,"(Merak etme, parayı oradan aldığın gibi davranacağız.)"
+FinalMessage_Crowns_1,OBJ,Eğlenceni fazla bozmak istemem ama... bunun vergisini <i>ödemek</i> zorunda kalacak. Üstelik bunu resmî bir görev sırasında topladı.
+FinalMessage_Crowns_2,OBJ,Yarısından azını elinde tutmayı bekle. Üzgünüm. Kurallar bunlar. Ben yazmadım.
+FinalMessage_Crowns_3,OBJ,"Tamam, teknik olarak yazdım. Ama güven bana, ruhbanının <i>hatırı sayılır bir kısmını</i> elinde tutmasını sağlarım."
+FinalMessage_Crowns_LandRights,OBJ,Ayrıca şu zindan arazi haklarını da satın aldın... Yani bundan daha da fazla para kazanacağına eminim. Eninde sonunda. Değil mi?
+FinalMessage_Fool_0,OBJ,Bir şey daha- BUDALA kartından gelen o kalıcı dezavantaj sende kalacak.
+FinalMessage_Fool_1,OBJ,Üzgünüm. Kurallar bunlar. Ben yazmadım.
+FinalMessage_Fool_2,OBJ,"Tamam, teknik olarak yazdım. Ama bunu eğlenceli bir meydan okuma olarak gör. Zor mod!"
+FinalMessage_Fool_Sword_0,OBJ,Daha önemlisi: sırtında <i>Tol'un Kılıcı'nı</i> taşıyorsun. Kabzasında ne yazdığını düşün.
+FinalMessage_Fool_Sword_1,OBJ,"O dezavantaj sayesinde o ipucunun kilidini olması gerekenden çok, <i>çok</i> daha erken açtın. On seviye daha erken diyorum. Bununla gurur duyabilirsin."
+FinalMessage_ROGUECard_0,OBJ,"Bir şey daha- DÜZENBAZ kartını çektin, değil mi? Çok Şeyler Destesi'nden?"
+FinalMessage_ROGUECard_1,OBJ,"Evet, bu seni ısıracak. Şöyle diyeyim, Norvik'te bir yerlerde çok kızgın yaşlı bir adam şu anda - gizlice - senin ölümünü planlıyor."
+FinalMessage_ROGUECard_2,OBJ,Ama bu sadece eğlenceli bir meydan okuma olacak. Zor mod!
+FinalMessage_Darrow_0,OBJ,Ama sonuçta en çok Darrow'la olan ilişkin ilgimi çekti. Kan Dili Kehaneti hakkındaki o bilgilerin hepsini paylaşmış olması.
+FinalMessage_Darrow_1,OBJ,"Bu, ileride ruhbanını kesinlikle rahat bırakmayacak. Lafı gelmişken..."
+FinalMessage_Urth,OBJ,Ama sonuçta en çok Urth'la karşılaşman ilgimi çekti.
+FinalMessage_Urth_Snell_0,OBJ,Snell için geçmişin dehşetleriyle bir karşılaşmaydı.
+FinalMessage_Urth_Ettir,OBJ,Ettir için bir hatırlatmaydı - yerinde durdukça etrafındaki her şey daha hızlı dönüyor.
+FinalMessage_Urth_Snell_1,OBJ,O Ruhban için ise kalıcı bir izlenim bırakmış olmalı.
+FinalMessage_Urth_Snell_2,OBJ,Geleceğini şekillendirecek bir izlenim. Ve gelmekte olan Çağ'ı da.
+FinalMessage_Urth_Snell_3,OBJ,Lafı açılmışken...
+FinalMessage_Urth_Alone_0,OBJ,"Tanrınla, Boşluk'ta tek başına buluştun."
+FinalMessage_Urth_Alone_1,OBJ,Sadece bir adam. Ya da belki geçmişin bir hayaleti - son sözleri <i>sana</i> bir mesaj.
+FinalMessage_Urth_Alone_2,OBJ,"O Ruhban'ın geleceğini nasıl şekillendirecek, merak ediyorum. Ve gelmekte olan Çağ'ı da."
+FinalMessage_Urth_Alone_3,OBJ,Lafı açılmışken...
+FinalMessage_2,OBJ,Seçim bittiğine göre bu kampanyanın bir zaman atlamasına ihtiyacı var gibi. Birkaç ay? <i>Yıllar</i>?
+FinalMessage_3,OBJ,Norvik çalkantılı zamanlara giriyor. {0}
+FinalMessage_3_NATIONALIST,OBJ,"Ama Partiye sadık ruhbanın, dengileri arasında elbette kendine bir yer bulacak."
+FinalMessage_3_FREESTRIDER,OBJ,Ama Hürgezer ruhbanın bu modern dünyada elbette başarılı olacak. Ya da en azından bir iş bulacak.
+FinalMessage_3_AZGALIST,OBJ,Ama Azgalcı ruhbanın davada elbette bir amaç bulacak.
+FinalMessage_3_ARCANIST,OBJ,"Ama ruhbanın, <i>Tanrı-Büyücü-Kral</i> olarak bunların hepsinin üstüne elbette yükselecek."
+FinalMessage_3_APOLITICAL,OBJ,Ama harika derecede apolitik ruhbanın kaosta kendini elbette evinde hissedecek.
+FinalMessage_3_AGRARIAN,OBJ,"Ama zavallı, zavallı Elmaoğlan-Tarımcın Tepeler'de elbette biraz huzur bulacak."
+FinalMessage_4,OBJ,"Bundan sonra ne yapacağını görmek için sabırsızlanıyorum.
+<i>-Christoffer Bodegård</i>"
+Cant_Reach,,Buradan oraya ulaşamıyorum.
+QuickResponse_Empty,,Hm. Söyleyecek bir şey yok mu?
+Success_Uppercase,,BAŞARI
+Resisted_Uppercase,,DİRENİLDİ
+Resistance_Magic,,Büyüye Direnç
+Resistance_Legendary,,Efsanevi Direnç
+Counterspell,,Karşı Büyü
+Spell_Failed,,Büyü Başarısız
+Spell_Succeeded,,Büyü Başarılı
+Spell_Timer_Expire,,{0} sona erdi.
+Arcanist_Roll,,"[Arkanist] {0} attın (1d100), Büyü Yuvası geri kazanıldı."
+Lichdom_NoDamage,,[Neredeyse Lichlik] Hasar almıyorsun.
+Lichdom_BigHeal,,[Neredeyse Lichlik] {0} iyileşme. Bitkinlik bir seviye azalıyor.
+Lichdom_SmallHeal,,[Neredeyse Lichlik] İyileşme yalnızca {0}. Bitkinlik azalmıyor.
+Patron_KeepAlive,,[Temas Eden Hami] Uğursuz bir varlık seni hayatta tutuyor.
+Periapt_KeepAlive,,[Sağlık Periaptı] Bilincini kaybettiğin an anında geri getiriliyorsun.
+BlockMessage_RingOfProtection,,Koruma Yüzüğü 1 hasarı engelliyor!
+BlockMessage_Azgalist,,[Azgalcı] 1 hasar engellendi.
+BlockMessage_ShieldOfFaith,,İnanç Kalkanı 1 hasarı engelliyor.
+BlockMessage_Barkskin,,Kabuk Deri {0} hasara direniyor.
+BlockMessage_EsotericRage,,Ezoterik Öfke {0} hasara direniyor.
+BlockMessage_Belly,,[Ruhun Karanlık Karnı] {0} hasara direnildi.
+BlockMessage_Fragile,,[Kırılgan Ölümsüzlük] Yaşıyorsun.
+DeathRoll_Man,,[İyi Bir Adam] {0} Can Puanı geri kazanıldı.
+DeathRoll_Exhaust_Increase,,Bitkinlik arttı...
+DeathRoll_Exhaust_Decrease,,Bitkinlikten kaçındın...!
+Snell_SpinCheck,,Neden böylesin?
+ExamineItem_Spell,,Bu büyüyü zaten ezberledim.
+ExamineItem_Food_NoHeal,,Bunu yapmak için bir sebebim yok.
+ExamineItem_Food_Heal,,{0} iyileşme!
+ExamineItem_Food_Heal_Mill,,[Binyılların Muhafızı] {0} iyileşme!
+ExamineItem_Food_Sick,,Pek iyi hissetmiyorum...
+ExamineItem_Food_Full,,"Yiyemem, çok tokum."
+ExamineItem_Food_Keep,,Bunlardan en az <i>bir</i> tanesini saklamalıyım.
+ExamineItem_Food_AbilityScore,,"{1}, {0} kadar arttı"
+ExamineItem_First_Full,,Birinci seviye büyü yuvalarım harcanmamış.
+ExamineItem_First_Refill,,<b>*Öhö*</b>
+ExamineItem_Second_Full,,İkinci seviye yuvalarım tamamen dolu.
+ExamineItem_Second_Missing,,Geri kazanılacak ikinci seviye yok.
+ExamineItem_Second_Refill,,<b>Yumuşacık iniyor.</b>
+ExamineItem_Third_Full,,Üçüncü seviye mi? Onlar tam.
+ExamineItem_Third_Missing,,Üçüncü seviye mi? Henüz değil.
+ExamineItem_Third_Refill,,<b>Yama uygulandı. <i>Ezoterik</i> hissettiriyor.</b>
+Pickpocket_Item,,Yankesicilik Eşyası
+Pickpocket_Success,,Yankesicilik Başarılı
+Pickpocket_Failure,,Yankesicilik Başarısız
+Pickpocket_NotAllowed_0,,Bunu yapamam.
+Pickpocket_NotAllowed_1,,Şimdi onu çalmam mümkün değil.
+Pickpocket_NotAllowed_2,,Bugün onu ele geçiremeyeceğim.
+Pickpocket_NotAllowed_3,,Önce biraz beklemem lazım.
+Pickpocket_NotAllowed_4,,Hırsızlığın bekleme süresi mi var? Lanet olsun.
+Pickpocket_NotAllowed_5,,Lanet bir molaya ihtiyacım var.
+MageHand_NotAllowed,,Büyücü Eli ile taşınamaz!
+AddItem_Spell_Toss,,Bu büyüyü zaten ezberledim. (Omzunun üstünden fırlatıp atıyorsun.)
+AddItem_Spell_Memorized,,{0} ezberlendi.
+AddItem_ExtraCrown,,[Para Konuşur] Fazladan bir Kron buldum!
+AddItem_ExtraCrowns,,[Para Konuşur] Fazladan {0} Kron buldum!
+AddItem_ExtraItem,,[Tarımcı] Fazladan bir tane buldum!
+PayCrowns,,{0} Kron ödedim.
+PayCrowns_Free,,O kadar pazarlık ettim ki bedavaya aldım!
+PayCrowns_Haggled,,Bir Kron pazarlıkla düştü! Yalnızca {0} ödedim.
+PayCrowns_HaggledOne,,{1} Kron pazarlıkla düştü. Yalnızca {0} ödedim!
+PayCrowns_HaggledProfit,,O kadar pazarlık ettim ki nasıl olduysa kâr ettim. {0} Kron aldım!
+Feat_CantEquip_Cooldown,,Bunu yarına kadar takamam.
+Feat_CantEquip_ToManyFeats,,Çok fazla Hüner seçildi.
+Exhaustion_WellRested_Gone,,Artık dinlenmiş değilsin.
+SheetRoll_Behold,,"Gözlem, DC {0}"
+Sheet_BeholdBackground,,Seviye {0} '{1}'
+Democratic_Heal,,[Demokratik Haberci] {0} (1d4) Can Puanı geri kazanıldı.
+DialogError,,UYARI: HATA OLUŞTU: '{0}'
+DialogWarning,,UYARI: Diyalogda eksik metin satırı: '{0}'
+Saving_Autosaving,,Otomatik kaydediliyor...
+Saving_Quicksaving,,Hızlı kaydediliyor...
+Saving_InDialog,,Diyalog sırasında kaydedilemez
+Saving_NoQuickSave,,Şu an kaydedilemez
+Saving_Save,,- Kaydet -
+Saving_Overwrite,,- Üzerine Yaz -
+Loading_InDialog,,Diyalog sırasında yüklenemez
+Loading_NoQuickLoad,,Şu an yüklenemez
+Loading_NoSaveFile,,Yüklenecek kayıt dosyası yok
+Confirm_QuickLoad,,Hızlı yüklensin mi?
+Confirm_QuitToMenu,,Menüye çıkılsın mı?
+Confirm_Skip_Level,,Bu seviye ilerlemesi atlansın mı? Sonradan karakter sayfanı açıp alabilirsin.
+Confirm_Spend_HP,,Kilidi açmak için {0} Can Puanı <shake>feda</shake> edilsin mi?
+Confirm_Spend_Shard,,Kilidi açmak için 1x Jor Kırığı harcansın mı?
+Confirm_Skip_Credits,,Jenerik atlansın mı?
+Confirm_DeepStorage,,Kese ters çevrilsin mi? Depolanan tüm eşyalar envanterine boşalacak.
+Confirm_Spell_Cast,,{0} büyüsünü {1}
+Confirm_Spell_Replace,,Şu an Konsantrasyonun {0} büyüsünde. Bunun yerine {1} büyüsünü {2}
+Confirm_Spell_Cost_Spellslot,,{0} seviye bir büyü yuvası kullanarak yapmak ister misin?
+Confirm_Spell_Cost_Hp,,{0} Can Puanı <shake>feda ederek</shake> yapmak ister misin?
+Confirm_Spell_Cost_Storing,,Büyü Depolama Yüzüğü üzerinden {0}/{1} şarj kullanarak yapmak ister misin?
+Confirm_Spell_Cost_Incense,,bir <b>Tütsü</b> kullanarak yapmak ister misin?
+Confirm_Spell_Cost_Bondust,,biraz <b>Kemik Tozu</b> kullanarak yapmak ister misin?
+Confirm_Spell_Cost_Dreampatch,,bir <b>Düş Yaması</b> kullanarak yapmak ister misin?
+Confirm_Spell_Cost_Item,,bir eşya kullanarak yapmak ister misin?
+Confirm_Feat_Equip,,{0} karakter sayfana eklensin mi?
+Confirm_Feat_Unequip,,{0} karakter sayfandan çıkarılsın mı? Yalnızca dinlendikten sonra geri ekleyebilirsin.
+Confirm_ShortRest,,1 saatlik Kısa Dinlenme için 1 Can Zarı harcansın mı?
+Toggle_Running,,[Koşma açıldı/kapandı]
+SpellSlot_Regain_Incense,,[Tütsü Kasesi] 1. seviye bir büyü yuvası geri kazanıldı.
+Exhaustion_Endure,,[Azgalcı Tahammül] Bitkinlik bir seviye azaldı.
+Exhaustion_NoSleep,,Ben... yorgunum. [BİTKİNLİK KRİTİK]
+NoSleep_Hour0_You,,Geç oluyor. Uyumaya gitmeliyim.
+NoSleep_Hour1_Snell,Snell,"""Bütün gece ayakta mı kalacaksın? Bence yapma, Ruhban."""
+NoSleep_Hour2_Snell,Snell,"""İşi bitirmekten yanayım ama dinlenmek de önemli, anlarsın ya?"""
+NoSleep_Hour3_Snell,Snell,"""Sabaha kadar mı çalışacaksın? ...Pekâlâ. Yapalım şunu."""
+NoSleep_Hour4_Snell,Snell,"""Mm? Ne? ...Uyanığım."""
+NoSleep_Hour5_Snell,Snell,"""Şimdi dönersek gün doğmadan yatağa girebiliriz."""
+NoSleep_Hour7_Snell,Snell,"""On yıl önce böyle bir geceyi hiç sorun etmeden çekerdim. Şimdi kendimi Baykuş Ayısı boku gibi hissediyorum."""
+Item_NoWear_Spellbook,,Metinler oraya takılamaz.
+Item_NoWear_Head,,Hayır. Bu belli ki başa giyilir.
+Item_NoWear_Weapon,,Silah oraya olmaz.
+Item_NoWear_Misc,,Bence bu bir aksesuar.
+Item_NoWear_KeyItem_0,,Bunu giyebilirim herhalde...
+Item_NoWear_KeyItem_1,,Ben böyle şeyler giymem.
+Item_NoWear_Incense,,Bunun... başka kullanımları var.
+Item_NoWear_Shard,,Buna dikkat etmem gerek.
+Item_NoWear_Potion,,Bunu tüketebilirim. Giyemem.
+Item_NoWear_Scroll,,Pek olmaz.
+Item_NoPickup_Helm,,<b>Hayır. Yapmayacağım.</b>
+Item_DeepStorage_One,,Kesenin dibinde bir eşya bulundu!
+Item_DeepStorage_Many,,Kesenin dibinde {0} eşya bulundu!
+Companion_Pickup_Snell_0,Snell,"""<i>Günaydın</i>, Ruhban."""
+Companion_Pickup_Snell_1,Snell,"""Çıkmaya hazır mısın? Güzel."""
+Companion_Pickup_Snell_2,Snell,"""Hey, Ruhban. Evet, gidelim."""
+Companion_Pickup_Ettir_0,Ettir,"""Gidelim."""
+Companion_Pickup_Ettir_1,Ettir,"""Hazırım."""
+Companion_Pickup_Ettir_2,Ettir,"""Yardımım dokunacaktır."""
+Boon_Strength,STR,Daha <shake>güçlü</shake> hissediyorsun...!
+Boon_Dexterity,DEX,Vay...! <shake>İlahi</shake> derecede hızlı hissediyorsun...!
+Boon_Consitution,CON,İlahi. Ebedi. <shake>SAĞLAM</shake>.
+Boon_Intelligence,INT,İlahi güçle sunulmuş bir bilgi <shake>enginliği</shake>.
+Boon_Wisdom,WIS,Tanrın yakınında. Seni <shake>seviyor</shake>.
+Boon_Charisma,CHA,Hele şükür be! Sonunda biraz <shake>kutsal</shake> ilgi.
+Spellbook_NoSpells,,Yapmak üzere hazırlanmış büyü yok.
+Spellbook_NoSpells_Spam_0,,Duaya ihtiyacın var. Çaresizce. Hemen şimdi.
+Spellbook_NoSpells_Spam_1,,Off. Başım ağrımaya başladı. Dur artık.
+Spellbook_NoSpells_Spam_2,,Birkaç kez daha - eminim işe yarar.
+SpellBook_InvalidTarget,,Geçerli hedef yok.
+SpellBook_Target,,- Yap: {0} -
+SpellBook_Target_Title,,{0} için hedef
+SpellBook_Warning_Magic,,Uyarı: Büyüye Direnç
+SpellBook_Warning_Legendary,,Uyarı: Efsanevi Direnç
+SpellBook_ItemCast,,{0} harcandı.
+SpellBook_Prepare,,- Hazırla -
+SpellBook_Unprepare,,- Hazırlığı Boz -
+SpellBook_Prepare_Amount,,Hazırlanacak Büyüler: {0}
+SpellBook_PreparedSpells,,Hazırlanan Büyüler
+SpellBook_PreparedSpells_Info,,"Şu anda hazırladığın büyü sayısı. Büyüleri istediğin zaman bir mabet ziyaret ederek hazırlayabilirsin.
+
+Hazırlayabileceğin sayı: 2 + sınıf seviyen + zekâ değiştiricin."
+SpellBook_DifficultyClass,,Zorluk Derecesi
+SpellBook_DifficultyClass_Info,,"Bu, bir hedefin senin büyülerinden birine karşı kurtulma zarı atarken ulaşması gereken DC değeridir. 
+
+DC şudur: 8 + bilgelik ya da zekâ değiştiricin (hangisi yüksekse) + uzmanlık bonusun."
+SpellBook_CollectedSpells,,Toplanan Büyüler
+SpellBook_CollectedSpells_Info,,Büyü Kitabı'ndaki büyü sayısı. Büyü parşömenlerini toplayıp ezberleyerek daha fazlasını edinebilirsin.
+SpellTile_NoCast,,O büyüyü yapmak için bir sebep yok.
+SpellTile_ShortRest,,Kısa Dinlenme
+SpellTile_ShortRest_Info,,"Toparlanmak için 1 saat harca. (1d8) HP kazan, 1 Bitkinlik seviyesini kaldır ve 1 Büyü Yuvası geri kazan. Dinlendikten sonra tüm zar Sınamalarının kilidi açılır."
+SpellTile_ShortRest_Desc,,"{0}/{1}
+Toparlanmak için 1 saat harca. (1d8) HP kazan, 1 Bitkinlik seviyesini kaldır ve 1 Büyü Yuvası geri kazan. Dinlendikten sonra tüm zar Sınamalarının kilidi açılır."
+MiscTile_NoDice,,Can Zarı kalmadı.
+ShortRest_NeedLongRest,,Hayır. <i>Uzun</i> bir dinlenmeye ihtiyacım var. (Fazlasıyla bitkinim ve saat sabahın 5'i.)
+ShortRest_Lone,,[Yalnız Ruhban] {0} Can Puanı geri kazanıldı.
+ShortRest_Exhaustion,,Bitkinlik 1 seviye azaldı.
+ShortRest_Heal_Lone,,[Candan Yoldaşlık] {0} ve {1} atıldı (1d8 Avantaj). En yüksek olanla iyileşiliyor.
+ShortRest_Heal,,Can Zarı'nda {0} geldi (1d8).
+ShortRest_Spellslots,,Ezberlenmiş büyülere göz atılıyor...
+ShortRest_Third,,Bir üçüncü seviye Büyü Yuvasını geri kazanmayı başardın!
+ShortRest_Second,,Bir ikinci seviye Büyü Yuvasını geri kazanmayı başardın.
+ShortRest_First,,Bir birinci seviye Büyü Yuvasını geri kazanmayı başardın.
+ShortRest_Memorizer_Third,,[Usta Ezberci] Bir üçüncü seviye Büyü Yuvasını geri kazanmayı başardın!
+ShortRest_Memorizer_Second,,[Ezberci] Bir ikinci seviye Büyü Yuvasını geri kazanmayı başardın.
+ShortRest_Memorizer_First,,[Ezberci] Bir birinci seviye Büyü Yuvasını geri kazanmayı başardın.
+ShortRest_Unlock_AbilityCheck,,[Tüm yetenek Sınamalarının kilidi açıldı.]
+ShortRest_NoSnell,,Tamam. Şimdilik bu kadar dinlenme yeter.
+ShortRest_Snell_0,,Hazır mısın? Güzel. Gidelim.
+ShortRest_Snell_1,,Dinlenmen bitti mi?
+ShortRest_Snell_2,,"Hm? Ha, gidiyor muyuz? Tamam."
+ShortRest_Snell_3,,Nefes almak iyi geldi. Ama yapacak işlerimiz var.
+ShortRest_Snell_4,,"Tamam, gitmeye hazırım."
+TriInteraction_Closer,,Daha yaklaşmam lazım.
+TriInteraction_OutOfReach_0,,Oraya buradan uzanamıyorum.
+TriInteraction_OutOfReach_1,,Çok uzak.
+TriInteraction_OutOfReach_2,,Erişemiyorum.
+Bark_DS_ArcaneRiddle,Olzis,"""<i>Vay vay...</i>"""
+Bark_DS_PrimalRiddle,,<i>Büyüme. Çek git.</i>
+Bark_DS_DivineRiddle,,<shake>AÇIL!</shake>
+Bark_OP_ArcaneSecret,,Oh. Bir şey oldu.
+Spell_GoodApple,,{0} İyi Elma yaratıldı.
+Spell_GoodApple_Wisdom,,{0} İyi Elma yaratıldı (5 + {1} BİLGELİK)
+Spell_Augury_0,,Bir <i>Tel</i>. Beni nereye götürecek?
+Spell_Augury_1,,Hmm.
+Spell_Augury_2,,İşte... görüyorum. Diyor ki...
+Spell_Augury_WEAL,,<wiggle>TALİH...!</wiggle>
+Spell_Augury_WEAL_Low,,Şanslıyım.
+Spell_Augury_WEAL_Medium,,Harika. Bakalım ne olacak!
+Spell_Augury_WEAL_High,,Talih bana gülüyor. Her zamanki gibi.
+Spell_Augury_WOE,,<shake>BELA...</shake>
+Spell_Augury_WOE_Low,,Hay aksi.
+Spell_Augury_WOE_Medium,,Siktir. <i>Siktir</i>.
+Spell_Augury_WOE_High,,...Çok kötü bir şey olacak.
+Spell_AuraofVitality,,{0} atıldı ({1}d6)
+Spell_AuraofVitality_Cleric,,[O Ruhban] {0} atıldı ({1}d6) + {2}
+Spell_AuraofVitality_Tingle,,[Ezoterik Karıncalanma] {0} atıldı ({1}d6) + {2}
+Spell_AuraofVitality_Snell_0,,Hassiktir. Bu da <i>iyi</i> bir iyileşmeymiş...
+Spell_AuraofVitality_Snell_1,,<b>Haydi! Evet!</b>
+Spell_AuraofVitality_Snell_2,,Evet. Şimdi kendimi gayet harika hissediyorum.
+Spell_AuraofVitality_Snell_3,,İşte bunu diyorum!
+Spell_AuraofVitality_Enc,,Canlılık Aurası için {0} atıldı (2d6).
+Spell_AuraofVitality_Enc_Cleric,,[O Ruhban] Canlılık Aurası için {0} (2d6) + {1} atıldı.
+Spell_AuraofVitality_Enc_Tingle,,[Ezoterik Karıncalanma] Canlılık Aurası için {0} (4d6) + {1} atıldı.
+Spell_AuraofVitality_Enc_Snell_0,,"Böyle devam, Ruhban!"
+Spell_AuraofVitality_Enc_Snell_1,,Tam da ihtiyacım olan şeydi.
+Spell_AuraofVitality_Enc_Snell_2,,Bu işe yarar. Sağ ol.
+Spell_AuraofVitality_Enc_Snell_3,,"Güzel, şimdi dövüşe odaklan!"
+Spell_CureWounds,,{0} atıldı (1d8)
+Spell_CureWounds_wis,,{0} atıldı (1d8) + {1} (BİLGELİK)
+Spell_CureWounds_wis_Cleric,,[O Ruhban] {0} atıldı (1d8) + {1} (BİLGELİK) + {2}
+Spell_CureWounds_wis_Tingle,,[Ezoterik Karıncalanma] {0} atıldı (2d8) + {1} (BİLGELİK) + {2}
+Spell_CureWounds_str_Cleric,,[O Ruhban] {0} atıldı (1d8) + {1} (GÜÇ) + {2}
+Spell_CureWounds_str_Tingle,,[Ezoterik Karıncalanma] {0} atıldı (2d8) + {1} (GÜÇ) + {2}
+Spell_PrayerofHealing,,{0} atıldı (2d8)
+Spell_PrayerofHealing_wis,,{0} atıldı (2d8) + {1} (BİLGELİK)
+Spell_PrayerofHealing_wis_Cleric,,[O Ruhban] {0} atıldı (2d8) + {1} (BİLGELİK) + {2}
+Spell_PrayerofHealing_wis_Tingle,,[Ezoterik Karıncalanma] {0} atıldı (4d8) + {1} (BİLGELİK) + {2}
+Spell_PrayerofHealing_str_Cleric,,[O Ruhban] {0} atıldı (2d8) + {1} (GÜÇ) + {2}
+Spell_PrayerofHealing_str_Tingle,,[Ezoterik Karıncalanma] {0} atıldı (4d8) + {1} (GÜÇ) + {2}
+Spell_PrayerofHealing_Snell_0,Snell,"""Sağ ol."""
+Spell_PrayerofHealing_Snell_1,Snell,"""Harika. Azıcık enerji."""
+Spell_PrayerofHealing_Snell_2,Snell,"""Dinç hissediyorum."""
+Spell_PrayerofHealing_Snell_3,Snell,"""Eline sağlık, Ruhban."""
+Spell_PrayerofHealing_Ettir_0,Ettir,"""Teşekkür ederim, Ruhban."""
+Spell_PrayerofHealing_Ettir_1,Ettir,"""Bu gerekli değildi. Yine de minnettarım."""
+Spell_PrayerofHealing_Ettir_2,Ettir,"""Şifan güçlü."""
+Spell_PrayerofHealing_Ettir_3,Ettir,"""Urth'un büyüsü anıları geri getiriyor."""
+Spell_InflictWound_Hit,,İSABET
+Spell_InflictWound_Miss,,ISKA
+IdeaBox_Locked,,???
+IdeaBox_QuestTimes_0,,<i>başarısızca</i>
+IdeaBox_QuestTimes_1,,<i>tek bir kez</i>
+IdeaBox_QuestTimes_2,,{0} kez
+IdeaBox_UpdatedOn,,Güncelleme: {0}
+IdeaBox_1stDay,,"1. Gün, {0}"
+IdeaBox_2ndDay,,"2. Gün, {0}"
+IdeaBox_3rdDay,,"3. Gün, {0}"
+IdeaBox_DayBeforeElection,,"Seçimden Önceki Gün, {0}"
+IdeaBox_ElectionDay,,"Seçim Günü, {0}"
+ItemType_Weapon,,Silah
+ItemType_Head,,Baş
+ItemType_Spellbook,,Büyü Kitabı
+ItemType_Scroll,,Parşömen
+ItemType_Potion,,İksir
+ItemType_Shard,,Kırık
+ItemType_Incense,,Tütsü
+ItemType_Coin,,Sikke
+ItemType_Misc,,Çeşitli
+ItemType_KeyItem,,Anahtar Eşya
+ItemType_AllItem,,Tüm Eşyalar
+ItemType_StrMod,,Güç Bonusu
+ItemType_DexMod,,Çeviklik Bonusu
+ItemType_ConMod,,Dayanıklılık Bonusu
+ItemType_IntMod,,Zekâ Bonusu
+ItemType_WisMod,,Bilgelik Bonusu
+ItemType_ChaMod,,Karizma Bonusu
+ItemType_None,,Yok
+ItemTitle_Normal_Weapon,,Silahlar
+ItemTitle_SlightlyOff_Weapon,,Silahlar
+ItemTitle_Stupid_Weapon,,Silaklar
+ItemTitle_VeryStupid_Weapon,,Vurmalık Şey
+ItemTitle_Normal_Head,,Miğferler
+ItemTitle_SlightlyOff_Head,,Başlıklar
+ItemTitle_Stupid_Head,,Baş Şey
+ItemTitle_VeryStupid_Head,,Yüz
+ItemTitle_Normal_Spellbook,,Edebiyat
+ItemTitle_SlightlyOff_Spellbook,,Metinler
+ItemTitle_Stupid_Spellbook,,Kâğıtlar
+ItemTitle_VeryStupid_Spellbook,,Okuyamıyorum
+ItemTitle_Normal_Scroll,,Parşömenler
+ItemTitle_SlightlyOff_Scroll,,Kâğıt Rulolar
+ItemTitle_Stupid_Scroll,,Rulo Şeyler
+ItemTitle_VeryStupid_Scroll,,Sihirli Peçete
+ItemTitle_Normal_Potion,,Tüketilebilirler
+ItemTitle_SlightlyOff_Potion,,Yiyecek
+ItemTitle_Stupid_Potion,,Atıştırmalık
+ItemTitle_VeryStupid_Potion,,Hamhamlar
+ItemTitle_Normal_Shard,,Kırıklar
+ItemTitle_SlightlyOff_Shard,,Parlak Parçalar
+ItemTitle_Stupid_Shard,,Işıltılı Taşlar
+ItemTitle_VeryStupid_Shard,,Neden?
+ItemTitle_Normal_Incense,,Ruhban Eşyaları
+ItemTitle_SlightlyOff_Incense,,Ruhban Aletleri
+ItemTitle_Stupid_Incense,,Kutsal Şeyler
+ItemTitle_VeryStupid_Incense,,Lezzetli Şeyler
+ItemTitle_Normal_Coin,,Norvikli Kronlar
+ItemTitle_SlightlyOff_Coin,,Kronlar
+ItemTitle_Stupid_Coin,,Paralar
+ItemTitle_VeryStupid_Coin,,Paracıklar
+ItemTitle_Normal_Misc,,Biblolar
+ItemTitle_SlightlyOff_Misc,,Biblalar
+ItemTitle_Stupid_Misc,,Takma Şeyler
+ItemTitle_VeryStupid_Misc,,Zımbırtılar
+ItemTitle_Normal_KeyItem,,Anahtar Eşyalar
+ItemTitle_SlightlyOff_KeyItem,,Anahtar Eşyalar
+ItemTitle_Stupid_KeyItem,,Önemliler
+ItemTitle_VeryStupid_KeyItem,,Anahtarlar?
+ItemTitle_Normal_AllItem,,Tüm Eşyalar
+ItemTitle_SlightlyOff_AllItem,,Tüm Eşyalar
+ItemTitle_Stupid_AllItem,,Her Şey
+ItemTitle_VeryStupid_AllItem,,Hepsi Burada
+ItemTitle_Normal_StrMod,,Güç
+ItemTitle_SlightlyOff_StrMod,,Güç
+ItemTitle_Stupid_StrMod,,Güçlü
+ItemTitle_VeryStupid_StrMod,,Kudret
+ItemTitle_Normal_DexMod,,Çeviklik
+ItemTitle_SlightlyOff_DexMod,,Çeviklik
+ItemTitle_Stupid_DexMod,,Hızlı
+ItemTitle_VeryStupid_DexMod,,Çeviklik?
+ItemTitle_Normal_ConMod,,Dayanıklılık
+ItemTitle_SlightlyOff_ConMod,,Dayanıklılık
+ItemTitle_Stupid_ConMod,,Sağlam
+ItemTitle_VeryStupid_ConMod,,Bağırsak Hisleri
+ItemTitle_Normal_IntMod,,Zekâ
+ItemTitle_SlightlyOff_IntMod,,Zekâ
+ItemTitle_Stupid_IntMod,,Akıllı
+ItemTitle_VeryStupid_IntMod,,Koca Beyin
+ItemTitle_Normal_WisMod,,Bilgelik
+ItemTitle_SlightlyOff_WisMod,,Bilgelik
+ItemTitle_Stupid_WisMod,,Duygular
+ItemTitle_VeryStupid_WisMod,,Aşk
+ItemTitle_Normal_ChaMod,,Karizma
+ItemTitle_SlightlyOff_ChaMod,,Karizma
+ItemTitle_Stupid_ChaMod,,Çekicilik
+ItemTitle_VeryStupid_ChaMod,,Aşka Muhtaç
+SpecType_Class,,sınıf
+SpecType_PoliticalStance,,siyasi duruş
+SpecName_Cleric,,Ruhban
+SpecName_Rogue,,Düzenbaz
+SpecName_Wizard,,Büyücü
+SpecName_Druid,,Druid
+SpecName_Bard,,Ozan
+SpecName_Barbarian,,Barbar
+SpecName_Nationalist,,Milliyetçi
+SpecName_Freestrider,,Hürgezer
+SpecName_Azgalist,,Azgalcı
+SpecName_Arcanist,,Arkanist
+SpecName_Apolitical,,Apolitik
+SpecName_Agrarian,,Tarımcı
+SpecName_Rogue_DickAss,,Hıyar
+SpecName_Cleric_Article,,O
+SpecName_Barbarian_DeathDefying,,Ölüme Meydan Okuyan
+SpecName_Bard_Philogynistic,,Kadınsever
+SpecName_Druid_NatureLoving,,Doğa Aşığı
+SpecName_Indefinitive_Cleric,,bir <b>Ruhban</b>
+SpecName_Indefinitive_Rogue,,bir <b>Düzenbaz</b>
+SpecName_Indefinitive_Wizard,,bir <b>Büyücü</b>
+SpecName_Indefinitive_Druid,,bir <b>Druid</b>
+SpecName_Indefinitive_Bard,,bir <b>Ozan</b>
+SpecName_Indefinitive_Barbarian,,bir <b>Barbar</b>
+SpecName_Indefinitive_Nationalist,,bir <b>Milliyetçi</b>
+SpecName_Indefinitive_Freestrider,,bir <b>Hürgezer</b>
+SpecName_Indefinitive_Azgalist,,bir <b>Azgalcı</b>
+SpecName_Indefinitive_Arcanist,,bir <b>Arkanist</b>
+SpecName_Indefinitive_Apolitical,,bir <b>Apolitik</b>
+SpecName_Indefinitive_Agrarian,,bir <b>Tarımcı</b>
+Race_Human_Urthfolk,,"İnsan, Urth Halkı"
+Race_Human_Reedsfolk,,"İnsan, Reeds Halkı"
+Race_Human_Coastfolk,,"İnsan, Kıyı Halkı"
+Race_Human_Hordefolk,,"İnsan, Horda Halkı"
+Race_Halfling_Fordfolk,,"Buçukluk, Geçit Halkı"
+Race_Halfling_Stormblood,,"Buçukluk, Fırtınakanı"
+Race_Elf_Illym,,Illym Elfi
+Race_Elf_Ym,,Ymianlı Elf
+Race_Elf_Pimea,,Pimeä Elfi
+Race_Dwarf_Exile,,Sürgün Cüce
+Race_Under_Dwarf,,Altcüce
+Race_Empire_Dwarf,,Yüksek Cüce
+Race_Gnome_Tealfolk,,"Gnom, Su Yeşili Halkı"
+Race_Gnome_Glintfolk,,"Gnom, Parıltı Halkı"
+Race_Goblin_Forest,,Orman Goblini
+Race_Goblin_Hill,,Tepe Goblini
+Race_Goblin_Cave,,Mağara Goblini
+Race_Bugbear,,Bugbear
+Race_Ogre,,Ogre
+Race_Troll,,Trol
+Race_Birdfolk,,Kuş Halkı
+Race_Orc_Fellfolk,,Fellfolk Orku
+Race_Orc_Belifolk,,Belifolk Orku
+Race_Merfolk,,Deniz Halkı
+Race_Kobold,,Kobold
+Race_Crocoliskfolk,,Krokolisk Halkı
+Race_Snailfolk,,Salyangoz Halkı
+Race_Undead,,Ölümsüz
+Race_Devil,,Şeytan
+Race_Demon,,İblis
+Race_Celestial,,Göksel
+Race_Aberration,,Aberasyon
+Race_Beast,,Yaratık
+Race_Monstrosity,,Canavar
+Race_Plant,,Bitki
+Race_Fey,,Peri
+Race_Elemental,,Elemental
+Alignment_Lawful_Good,,"Yasal
+İyi"
+Alignment_Neutral_Good,,"Nötr
+İyi"
+Alignment_Chaotic_Good,,"Kaotik
+İyi"
+Alignment_Lawful_Neutral,,"Yasal
+Nötr"
+Alignment_True_Neutral,,"Tam
+Nötr"
+Alignment_Chaotic_Neutral,,"Kaotik
+Nötr"
+Alignment_Lawful_Evil,,"Yasal
+Kötü"
+Alignment_Neutral_Evil,,"Nötr
+Kötü"
+Alignment_Chaotic_Evil,,"Kaotik
+Kötü"
+GlossaryTags_City,,Şehir
+GlossaryTags_Skills,,Beceriler
+GlossaryTags_Esoterics,,Ezoterikler
+GlossaryTags_Folk,,Halklar
+GlossaryTags_Geography,,Coğrafya
+GlossaryTags_History,,Tarih
+GlossaryTags_Language,,Dil
+GlossaryTags_Literature,,Edebiyat
+GlossaryTags_Nature,,Doğa
+GlossaryTags_Politics,,Siyaset
+GlossaryTags_Religion,,Din
+GlossaryTags_Spells,,Büyüler
+GlossaryTags_Strength,,Güç
+GlossaryTags_Dexterity,,Çeviklik
+GlossaryTags_Constitution,,Dayanıklılık
+GlossaryTags_Intelligence,,Zekâ
+GlossaryTags_Wisdom,,Bilgelik
+GlossaryTags_Charisma,,Karizma
+AbilityScoreReveal_0,DEX,"Hm? Dur, su...?"
+AbilityScoreReveal_1,INT,Bir Jor Kırığı.
+AbilityScoreReveal_2,WIS,Karanlıkta ezoterik bir kırık.
+AbilityScoreReveal_3,STR,<i>Pati izleri</i>...?
+AbilityScoreReveal_4,WIS,HİÇ KIPIRDAMA.
+AbilityScoreReveal_5,WIS,Misk gibi bir koku - bir <i>hava akımı</i>.
+AbilityScoreReveal_6,DEX,Kahretsin. Maceracıların işi gerçekten zor.
+AbilityScoreReveal_7,STR,Onu kaldırabilirsin.
+AbilityScoreReveal_8,STR,Bir fare! Yakala şunu!
+AbilityScoreReveal_9,STR,Bu AĞIR kayaların altında saklı bir şey var.
+AbilityScoreReveal_10,INT,Bu büyücü- taşlaşmış yüzeyinde ilginç bir şey bulabilirsin.
+AbilityScoreReveal_11,WIS,Buradaki duvar- bir kapı.
+AbilityScoreReveal_12,DEX,Burada ganimet var!
+AbilityScoreReveal_13,DEX,Burada daha çok ganimet var!
+AbilityScoreReveal_14,CON,"Demir - gevşek. Önce çevir, sonra çek."
+AbilityScoreReveal_15,INT,Bir kitap. İncele.
+AbilityScoreReveal_16,CHA,Dikkat çekmek için üstüne çıkılacak türden bir kayaya benziyor...
+AbilityScoreReveal_17,CON,Bu... DA NE...?
+AbilityScoreReveal_18,STR,O tuğlayı oynatabilirsin.
+DoorLocked_0_0,,Burada bir tür anahtar lazım.
+DoorLocked_0_1,,Sıkı sıkıya sürgülenmiş.
+DoorLocked_0_2,,Yukarı çıkmak için bir tür anahtar lazım. Belki bir... kripta anahtarı.
+DoorLocked_1_0,,Bu uzun koridor korunuyor. Buradan gidemem.
+DoorLocked_1_1,,Evet. Önce tahttaki goblinle konuşmam gerek.
+DoorLocked_1_2,,Çıkarın beni! <shake>ÇIKMAK</shake> istiyorum!
+DoorLocked_2_0,,Burada sağlam sürgülü kapılar var.
+DoorLocked_2_1,,Önce tahttaki kadınla konuşmalıyım.
+DoorLocked_2_2,,"Biri bana ters ters bakıyor, hissediyorum."
+DoorLocked_3_0,,Vay canına. Sıkı sıkı sürgülemişler.
+DoorLocked_3_1,,Bu yoldan oraya çıkamam.
+DoorLocked_3_2,,Eh. İpim var. Tırmanıp çıkabilirim.
+DoorLocked_4_0,,Burası sıradan bir daire. Ama...
+DoorLocked_4_1,,Belki buraya sonra girebilirim. İçimden bir ses girebileceğimi söylüyor.
+DoorLocked_4_2,,Bu çok güzel bir daireye benziyor.
+DoorLocked_4_3,,Garip. Bu dairenin özel olduğunu biliyor gibiyim. Neden?
+DoorLocked_5_0,,Snell zaten yanımda.
+DoorLocked_5_1,,Eve gitmesini istiyorsam Snell'e söylemem gerek.
+DoorLocked_5_2,,Burası Snell'in dairesi.
+DoorLocked_5_3,,Kapıda Snell yazıyor.
+DoorLocked_6_0,,Snell burada olmalı.
+DoorLocked_6_1,,Snell içeride uyuyor sanırım.
+DoorLocked_6_2,,"Yok, onu uyandırmasam iyi olur."
+DoorLocked_6_3,,Keşke Snell uyuyor olmasaydı.
+DoorLocked_7_0,,Ben burada oturmuyorum.
+DoorLocked_7_1,,Burası sıradan bir daire.
+DoorLocked_7_2,,Bu kapıyla ilgilenmem için bir sebep yok.
+DoorLocked_8_0,,Gün batımına kadar açılmaz.
+DoorLocked_8_1,,Buradan geçemem.
+DoorLocked_8_2,,Bu kapının kilidi nedense maymuncukla açılmıyor. Çok ezoterik.
+DoorLocked_8_3,,İçeri girmek için beklemem gerek. Saat 18:00'e kadar.
+DoorLocked_9_0,,Bu daire - içeri girmem için bir sebep yok.
+DoorLocked_9_1,,Hayır.
+DoorLocked_9_2,,Rastgele kapılarla uğraşacak değilim. Çılgınlık olur.
+DoorLocked_10_0,,Bugünlük kapanmış.
+DoorLocked_10_1,,Belki başka bir giriş yolu vardır?
+DoorLocked_10_2,,"Yok, olmaz. Sıkı sıkıya sürgülenmiş."
+DoorLocked_10_3,,İçeri girmenin başka yolları da var...
+DoorLocked_11_0,,Bugünlük kapanmış.
+DoorLocked_11_1,,"Yok, olmaz. Sıkı sıkıya sürgülenmiş."
+DoorLocked_11_2,,Yarın gelirim herhalde.
+DoorLocked_12_0,,Kapalı. Gerçekten kapalı. Büyüyle bile giremem buraya.
+DoorLocked_12_1,,Sıkı sıkıya sürgülenmiş. Buraya girmem mümkün değil.
+DoorLocked_13_0,,Kapalı. Sürgülenmiş.
+DoorLocked_13_1,,Bugünlük kapanmış gibi.
+DoorLocked_14_0,,İçeriden horlama sesi geliyor.
+DoorLocked_14_1,,Buraya girmem mümkün değil.
+DoorLocked_14_2,,Sabah açık olmalı.
+DoorLocked_15_0,,Bu merdivenlerin aşağısında sürgülü bir kapı var.
+DoorLocked_15_1,,İzinsiz buradan geçemem.
+DoorLocked_15_2,,Olmaz. Bu yol şimdilik kapalı.
+DoorLocked_15_3,,Burası depoya çıkıyor gibi...
+DoorLocked_15_4,,Buradan geçemem.
+DoorLocked_16_0,,Buradaki kapı sürgülü.
+DoorLocked_16_1,,Hı. Bu tünelin kapısı açılmıyor.
+DoorLocked_16_2,,Lanet olsun. Buradan geçemem.
+DoorLocked_16_3,,Bu taraftan açamam. Dolaşmam gerek.
+DoorLocked_17_0,,Burası hâlâ mühürlü.
+DoorLocked_17_1,,Bu tahtaları bu taraftan kıramam.
+DoorLocked_17_2,,Evet. Bunlar ezoterik biçimde mühürlenmiş tahtalar.
+DoorLocked_17_3,,Bunu dışarıdan açmam gerek.
+DoorLocked_17_4,,Ah. Demek normal giriş burası. Anladım.
+DoorLocked_18_0,,Buradan geçmem mümkün değil. Arkasında en az beş kapı daha var gibi.
+DoorLocked_18_1,,Bu yol eski bir kriptaya iniyor sanırım.
+DoorLocked_18_2,,Burada anahtar lazım. Şüphesiz.
+DoorLocked_18_3,,Hm. Burası için bir tür 'kripta anahtarı' gerekiyor.
+DoorLocked_18_4,,'Kilit Açma' bile çözemez bunu. Arkasında bir sürü kilitli geçit daha var.
+DoorLocked_19_0,,Gün batımına kadar açılmaz.
+DoorLocked_19_1,,Buradan geçemem.
+DoorLocked_19_2,,Bu kapının kilidi nedense maymuncukla açılmıyor. Çok ezoterik.
+DoorLocked_19_3,,İçeri girmek için beklemem gerek. Saat 18:00'e kadar.
+DoorLocked_19_4,,"""Beni içeri alın! <shake>Meyhane deneyimi</shake> istiyorum!"""
+DoorLocked_19_5,,"Sabır, Vourgeni keşişleri arasında bir erdemdir. Urth Halkı arasında <i>değil</i>."
+DoorLocked_20_0,,Anahtar lazım.
+DoorLocked_20_1,,Burası devlet malı.
+DoorLocked_20_2,,Anahtarsız buraya girmem mümkün değil.
+DoorLocked_20_3,,Buraya giremem.
+Boon_Name_0,,Toparlanma: 1d4 Can Puanı geri kazan.
+Boon_Name_1,,Enerjik: 1 seviye Bitkinlikten kurtul.
+Boon_Name_2,,Yenilenmiş: Harcanmış 1 Can Zarını geri kazan.
+Boon_Name_3,,Büyülü: 1. seviye 1 Büyü Yuvası geri kazan.
+Boon_Name_4,,Mistik: 2. seviye 1 Büyü Yuvası geri kazan.
+Boon_Name_5,,Ezoterik: 3. seviye 1 Büyü Yuvası geri kazan.
+Boon_Name_6,,Şanslı Buluntu: 2d6 Kron içeren bir kese bul.
+Boon_Name_7,,Şanslı Buluntu: 6d6 Kron içeren bir kese bul.
+Boon_Name_8,,Can Atılımı: 3d4 Can Puanı kazan.
+Boon_Name_9,,Canlanmış: 2 seviye Bitkinlikten kurtul.
+Boon_Name_10,,Yeniden Doğan: Harcanmış 2 Can Zarını geri kazan.
+Boon_Name_11,,Arkan Gençleşme: 1. seviye 2 Büyü Yuvası geri kazan.
+Boon_Name_12,,Mistik Diriliş: 2. seviye 2 Büyü Yuvası geri kazan.
+Boon_Name_13,,Ezoterik Yenilenme: 3. seviye 2 Büyü Yuvası geri kazan.
+Boon_Name_14,,Talihli Buluntu: 12d6 Kron içeren büyük bir kese bul.
+Boon_Name_15,,Talihli Buluntu: 20d6 Kron içeren bir kese bul.
+Boon_Name_16,,İnanılmaz Buluntu: 24d6 Kron içeren BÜYÜK bir kese bul.
+Boon_Name_17,,İlahi Dokunuş: 6d4 Can Puanı geri kazan.
+Boon_Name_18,,"Büyüye Hazır: Birinci, ikinci ve üçüncü seviyeden 1'er Büyü Yuvası geri kazan."
+Boon_Name_19,,<b>Bir Tanrı Armağanı: Bir hafta boyunca 1 Yetenek Puanı kazan.</b>
+Hover_1d4,,
+Hover_1d12,,
+Variable_Desc_Hardmode_0,,<i>DM senden hoşlanmıyor.</i>
+Variable_Desc_Hardmode_1,,<i>Belli ki zor moddasın.</i>
+Variable_Desc_Hardmode_2,,<i>DM-Seni-Öldürmek-İstiyor.</i>
+Variable_Desc_Hardmode_3,,<i>Bu zorluğu sen seçtin.</i>
+Variable_Desc_Hardmode_4,,<i>DM tam bir kötü herif.</i>
+Variable_Desc_Hardmode_5,,<i>DM'in sana zorluk çıkarıyor.</i>
+Variable_Desc_Plants,,Bitkilere karşı Avantaj
+Variable_Desc_Bureaucrats,,Bürokratlara karşı Avantaj
+Variable_Desc_Elementals,,Elementallere karşı Avantaj
+Variable_Desc_ProtectionFromEvil,,"KÖTÜLÜKTEN, İYİLİKTEN VE SAİR ŞEYLERDEN KORUNMA"
+Variable_Desc_Meek_0,,Meek yardım ediyor!
+Variable_Desc_Meek_1,,Meek gözcülük ediyor!
+Variable_Desc_Meek_2,,Meek burada!
+Variable_Desc_Meek_3,,Meek seni destekliyor!
+Variable_Desc_Meek_4,,
+Variable_Desc_Meek_5,,Meek seni tetikte tutuyor
+Variable_Desc_DetectThoughts,,Yararlı bazı <i>Düşünceleri</i> <i>Sezdin</i>...
+Variable_Desc_Dwarves,,Cücelere karşı Avantaj
+Variable_Desc_Elves,,Elflere karşı Avantaj
+Variable_Desc_Aberrations,,Aberasyonlara karşı Avantaj
+Variable_Desc_Urthfolk,,Urth Halkına karşı Avantaj
+Variable_Desc_Evil,,Kötülere karşı Avantaj
+Variable_Desc_Good,,İyilere karşı Avantaj
+Variable_Desc_Chaotic,,Kaotiklere karşı Avantaj
+Variable_Desc_Lawful,,Yasallara karşı Avantaj
+Variable_Desc_Exhausted_0,,Bitkinsin.
+Variable_Desc_Exhausted_1,,Bitkinsin. Ama dayanabilirsin.
+Variable_Desc_Rested,,Dün gece 8 SAATTEN fazla uyudun.
+Variable_Desc_Lie,,Bir Güzel Yalan.
+Variable_Desc_Fool,,BUDALA.
+Variable_Desc_Jester,,SOYTARI.
+Variable_Desc_Bless,,KUTSAMA etkisi altında.
+Variable_Desc_Enhance,,YETENEK GÜÇLENDİRME etkisi altında.
+Variable_Desc_CrusadersMantle,,HAÇLI PELERİNİ etkisi altında.
+Variable_Desc_EsotericRage,,EZOTERİK ÖFKE etkisi altında.
+Variable_Desc_DivineHex,,Hedefe İLAHİ LANET yerleştirildi.
+Variable_Desc_WhitemanesBless,,AKYELE'NİN KUTSAMASI etkisi altında.
+Variable_Desc_Weal,,TALİH.
+Variable_Desc_Woe,,BELA.
+Difficulty_0_0,,Hiç Zor Değil
+Difficulty_0_1,,Sorun Olmamalı
+Difficulty_0_2,,Dert Değil
+Difficulty_0_3,,Terletmez
+Difficulty_0_4,,D.B.G.Y. (Denemeye Bile Gerek Yok)
+Difficulty_0_5,,Çocuk Oyuncağı
+Difficulty_1,,Zahmetsiz
+Difficulty_6,,Orta
+Difficulty_11,,Zorlu
+Difficulty_16,,Korkutucu
+Difficulty_21,,İmkânsız
+Difficulty_26,,Tanrısal
+Area_LL,,Aşağı İn
+Area_VL,,Visken'in İni
+Area_TS,,Tolstad
+Area_TSS,,Güney Tolstad
+Area_TSE,,Doğu Tolstad
+Area_TSW,,Batı Tolstad
+Area_TSN,,Kuzey Tolstad
+Area_DN,,Darrow'un Yuvası
+Area_GT,,Muhafız Kulesi
+Area_RM,,Silindirhane
+Area_TE,,Çay Dükkânı
+Area_ST,,Gizli Tünel
+Area_TU,,Urth Tapınağı
+Area_DS,,Sarhoş Sfenks
+Area_GG,,Goblin Bahçesi
+Area_GW,,Lonca Deposu
+Area_PC,,Sütun Geçidi
+Area_SH,,Simii'nin Deliği
+Area_SP,,Snell'in Evi
+Area_SO,,Snurre'nin Bürosu
+Area_AR,,
+Area_WL,,Suyolu Manzarası
+Area_CB,,Alt Şehir
+Area_CRYPT,,Urth'un İlk Kriptası
+Area_LIBRARY,,Canlı Kütüphane
+Area_NORTH_CAVERNS,,Kuzey Mağaraları
+Area_ROOTS,,Kökler
+Area_SOUTH_CAVERNS,,Güney Mağaraları
+Area_SEWERS,,Lağımlar
+Area_LP,,Lisa'nın Yeri
+Area_OP,,Eski Hapishane
+Area_UP,,Altkıyı Yolu
+Area_JC,,Jor'un Kavşağı
+SubArea_CN,,Orta Norvik
+SubArea_CB,,Şehrin Altındaki Şehir
+SubArea_LT,,Alt Tolstad
+SubArea_UT,,Üst Tolstad
+SubArea_UR,,Yukarıoyuk Sırtı
+SubArea_DS_BeyondName,,Öte
+SubArea_Journal_Crypts,,Kriptalar
+SubArea_Journal_Stairs,,Merdivenler
+SubArea_Journal_Doom,,Kıyamet
+SubArea_Journal_Niche,,Dikenler mi?
+SubArea_Journal_Study,,Çalışma Odası
+SubArea_Journal_LostApartment,,Kayıp Daire
+SubArea_Journal_Survey,,Anket
+SubArea_Journal_Shrine,,Mabet
+Notification_JournalUpdated,,Günlük Güncellendi
+ActiveSpellUI_Text,,{0} dakika kaldı.
+Time_Dusk,,Alacakaranlık
+Time_Dawn,,Şafak
+Time_Day,,{0}. Gün
+Time_Election,,Son
+Time_Election_Day,,Seçim Günü
+InfoList_Proficient,,<i>Yetkin</i>
+InfoList_Potion,,İçilen İksir
+InfoList_FEAT_MILL,,[Binyılların Muhafızı]
+InfoList_AbilityScore,,Urth'un Kutsaması
+InfoList_Enhance,,YETENEK GÜÇLENDİRME
+CalculateModifiers_Modified,,(Değiştirilmiş)
+NewGame_RemainingPoints,,Yetenek Puanları - Kalan Puan: {0}
+NewSpec_New,,"Artık bir <b>{0}</b> oldun.
+Kazanılan deneyim: {2} seçtiğin için {1}xp."
+NewSpec_Replace,,"Artık bir <i>""{3}""</i> değilsin...
+Bunun yerine artık bir <b>{0}</b> oldun!
+{2} seçimini değiştirdiğin için {1}xp kazandın."
+NewSpec_FlipFlop_Warning,,"(Ama cidden, bir {0} seçip ona sadık kalmalısın. Bir dahaki sefere <i>kararsızlık</i> için hiç XP kazanmayacaksın.)"
+NewSpec_FlipFlop_New,,"Artık bir <b>{0}</b> oldun.
+Bu kadar çok değiştirdiğin için yalnızca {1}xp kazandın. Hadi ama. Cidden. Artık bir {2} seç."
+NewSpec_FlipFlop_Replace,,"Artık bir <i>{0}</i> değilsin...
+Bu kadar çok değiştirdiğin için yalnızca {1}xp kazandın. Hadi ama. Cidden. Artık bir {2} seç."
+HighestSpec_XpGain_Initial,,Bu {2} seçimini {1} kez yaptığın için {0}xp kazandın (5 x {1}).
+HighestSpec_XpGain,,{0}xp kazandın (5 x {1}).
+HighestSpec_Class_Message_0,,Her şeye rağmen artık {0} oldun.
+HighestSpec_Class_Message_0_Cleric,,Bir <b>Ruhban</b> olmaya biraz daha yöneliyorsun.
+HighestSpec_Class_Message_3,,{0} olma yolu giderek daha tanıdık geliyor.
+HighestSpec_Class_Message_4,,{0} olmaya doğru artan bir çekim hissediyorsun.
+HighestSpec_Class_Message_5,,Artık inkâr etmenin âlemi yok. Sen {0} oldun.
+HighestSpec_Class_Message_6,,İçindeki <b>{0}</b> sessiz bir güvenle kıpırdanıyor.
+HighestSpec_Class_Message_6_Apolitical,,İçindeki <b>Apolitiklik</b> sessiz bir güvenle kıpırdanıyor.
+HighestSpec_Class_Message_7,,Diğerleri adımlarındaki <b>{0}</b> havasını fark etmeye başlıyor.
+HighestSpec_Class_Message_7_Apolitical,,Diğerleri adımlarındaki <b>Apolitikliği</b> fark etmeye başlıyor.
+HighestSpec_Class_Message_8,,<b>{0}</b> tarzı davranışlara bağlılığın derinlere işlemiş.
+HighestSpec_Class_Message_9,,'<b>{0}</b>' dediğin <i>sensin</i>.
+HighestSpec_Class_Message_10,,Gerçek bir <b>{0}</b> olmanın yükünü ve gururunu taşıyorsun.
+HighestSpec_Class_Message_10_Apolitical,,Gerçek bir <b>Apolitik</b> kişi olmanın yükünü ve gururunu taşıyorsun.
+HighestSpec_Class_Message_11,,{0} olmaya bağlılığını pek az kişi sorgular.
+HighestSpec_Class_Message_12,,"{0} olmak, dünyayı görüş biçimini şekillendirdi."
+HighestSpec_Class_Message_13,,Sen konuşunca insanlar {0} sesi duyuyor.
+HighestSpec_Class_Message_14,,"{0} olmak, kararlarına ikinci bir doğa gibi işliyor."
+HighestSpec_Class_Message_15,,Birçok kişinin olmak istediği şey oldun - sadık bir <b>{0}</b>.
+HighestSpec_Class_Message_16,,Adınla '<b>{0}</b>' giderek aynı şey oluyor.
+HighestSpec_Class_Message_17,,Efsaneler seninki gibi inançlar üzerine kurulur. {0} varlığını sürdürüyor.
+HighestSpec_Class_Message_18,,'<b>{0}</b>' ruhuna kazınmış.
+HighestSpec_Class_Message_19,,{0} olmanın timsali olarak duruyorsun.
+HighestSpec_Class_Message_20,,Kanıtlayacak bir şey kalmadı. <i>Tek</i> <b>{0}</b> sensin.
+HighestSpec_Political_Message_0,,{0} oldun.
+HighestSpec_Political_Message_3,,Giderek daha çok {0} oluyorsun.
+HighestSpec_Political_Message_4,,Kendini {0} olarak konumlamaya devam ediyorsun.
+HighestSpec_Political_Message_5,,Kendini <b>{0}</b> ideallerini savunurken buluyorsun.
+HighestSpec_Political_Message_6,,{0} argümanlarını zahmetsizce savunuyorsun.
+HighestSpec_Political_Message_7,,{0} kaygılarını dile getiriyorsun.
+HighestSpec_Political_Message_8,,Kesinlikle <b>{0}</b> parti çizgisinde hareket ediyorsun.
+HighestSpec_Political_Message_8_Apolitical,,Kesinlikle <b>Apolitik</b> felsefe doğrultusunda hareket ediyorsun.
+HighestSpec_Political_Message_9,,Çevren seni kararlı bir <b>{0}</b> olarak tanıyor.
+HighestSpec_Political_Message_9_Apolitical,,Çevren seni gerçek bir <b>Apolitik</b> kişi olarak tanıyor.
+HighestSpec_Political_Message_10,,Kendini adamış bir <b>{0}</b> kadar siyasi ağırlık taşıyorsun.
+HighestSpec_Political_Message_10_Apolitical,,Kendini adamış bir <b>Apolitik</b> kişi kadar siyasi ağırlık taşıyorsun.
+HighestSpec_Political_Message_11,,<b>{0}</b> gündemi için yorulmadan kampanya yürütüyorsun.
+HighestSpec_Political_Message_11_Apolitical,,<b>Apolitik</b> gündem için yorulmadan kampanya yürütüyorsun.
+HighestSpec_Political_Message_12,,Her toplumsal meseleye {0} merceğinden bakıyorsun.
+HighestSpec_Political_Message_13,,Konuşuyorsun ve kitleler öncü bir <b>{0}</b> sesi duyuyor.
+HighestSpec_Political_Message_14,,"Deneyimli bir <b>{0}</b> gibi politikalar hazırlıyor, kararlar alıyorsun."
+HighestSpec_Political_Message_15,,<b>{0}</b> düşünürlerinin öne çıkan bir simgesi oldun.
+HighestSpec_Political_Message_16,,Başkalarına <b>{0}</b> hareketine katılmaları için ilham veriyorsun.
+HighestSpec_Political_Message_16_Apolitical,,Başkalarına <b>Apolitiklik</b> safına katılmaları için ilham veriyorsun.
+HighestSpec_Political_Message_17,,Kapsamlı <b>{0}</b> reformlarının öncülüğünü yapıyorsun.
+HighestSpec_Political_Message_17_Apolitical,,Kapsamlı <b>{0}</b> reformsuzlukların öncülüğünü yapıyorsun.
+HighestSpec_Political_Message_18,,Hayatını <b>{0}</b> ideolojisinin ilerlemesine adıyorsun.
+HighestSpec_Political_Message_18_Apolitical,,Hayatını tüm siyasi ideolojilerin gerilemesine adıyorsun. Ne de olsa o kadar <b>{0}</b> birisin.
+HighestSpec_Political_Message_19,,<b>{0}</b> olanların tartışmasız şampiyonusun.
+HighestSpec_Political_Message_19_Apolitical,,Harika derecede <b>Apolitik</b> olan her şeyin tartışmasız şampiyonusun.
+HighestSpec_Political_Message_20,,{0} olmanın ne demek olduğu konusunda nihai otoritesin.
+SessionNotes_Message_0,,"Yeni bir oturum zamanı! Ama bu mesajı görüyorsan, geçen oturumda olanlara dair hiçbir bilgiye ulaşamadım demek. Yani işler çok ters gitti. Ya bir yerde ben hata yaptım ya da sen kayıt dosyasıyla oynadın. Bunu görüyorsan ve kayıt dosyasına <i>dokunmadıysan</i>, bana haber vermekten çekinme! <i>-Chris</i>"
+SessionNotes_Message_1,,"Müthiş bir kampanya oldu. Alt Şehir'e girdin, Öte'ye daldın ve şimdi en tehlikeli, en zorlu görevinin başındasın:
+
+Seçimde oy kullanma zamanı. Bol şans. İhtiyacın olacak."
+SessionNotes_Message_2,,"Yolu olmayan bir adamın gölgesinde duruyorsun. Son karşılaşma. Son direniş. Kampanyanın sonu. Ya da, tabii, burada vereceğin kararlara bağlı. Ama bol şans ve ölmemeye çalış.
+
+Çünkü açık konuşayım, bu sefer seni gerçekten öldürmeye çalışıyorum."
+SessionNotes_Message_3,,"Neredeyse zamanı geldi. Sona yaklaşıyoruz. Geçen sefer bütün kampanya boyunca aradığın <i>kilit tanık</i> Meriadoc'u buldun. Sana 'Sütun'a girmiş' şu görünmez, sigara içen kişiden söz etti. Kulağa ne kadar çılgınca gelse de eminsin: peşinden gitmelisin.
+
+Jor Sütunu'na girmenin bir yolunu bulmalısın."
+SessionNotes_Message_4,,Geçen sefer pek ileri gidemedin. Benim hatam.
+SessionNotes_Message_4a,,"Daha açık söylemeliydim: Alt Şehir - yani <i>zindan</i> - daha çok <i>3. seviye ve üstü</i> bir alan.
+
+Bir de, şansını denemek istiyorsan... yine deneyebilirsin?"
+SessionNotes_Message_4b,,"Bir tur daha için hazır mısın?
+
+Bir ipucu istersen: büyüleri mabette hazırla, sonra kendini iyileştir. Birkaç da elma ye. Bu seni <i>ölüevi parkurundan</i> geçirmeli."
+SessionNotes_Message_5,,"Pekâlâ, geçen sefer bütün giriş bölümünü geçtin. Daha bir gün önce yerel bir çay dükkânı patladı ve nedenini bulmak senin işin. Nedense bir morgun dibinde uyandın. Harika bir başlangıç."
+SessionNotes_Message_5a,,Solgun yüzlü yerel morg görevlisi Visken'le küçük bir sohbet ettin.
+SessionNotes_Message_5b,,Sonra şehri keşfetmeye çıktın. Tolstad oldukça büyük bir yer ama odaklandığın küçücük parçada bile bir sürü insan var. Bakacak çok şey vardı. Şimdi hâlâ o goblin kabile reisini bulman gerek...
+SessionNotes_Message_5c,,Ve tabii Alt Şehir'e de göz attın; oraya daha sonra dönmen gerekecek.
+SessionNotes_Message_5d,,"Ama hâlâ Visken'in İni'ndesin. Yani- ölüevinde. Yani- yerel morgda. Neyse, şey, dışarı çık!"
+SessionNotes_Message_6,,"Bir morgda uyandın. Yerel bir çay dükkânının patlamasının ertesi günü ve nedenini bulmak senin işin. Şimdiye kadar şehri keşfettin ve huysuz bir goblin yardımcı edindin. Harika. Şimdi asıl iş zamanı: Güneş şehrin üzerine inerken <i>biliyorsun</i>: Sikke Lordu seni bekliyor.
+
+Kelimenin tam anlamıyla değil, o kimseyi bekleyecek tipte biri değil, ama onunla bir randevun var. Gece yarısından sonra, herhangi bir zamanda. Sadece onu şafağa kadar bekletme..."
+SessionNotes_Message_6a,,Ama Çay Dükkânı'na zaten girdiğine göre... o sana <i>o kadar</i> yardım etmeyecek.
+SessionNotes_Message_7,,"Tolstad'a vardın (bir morgda uyanarak), bir goblin yardımcı edindin ve şimdi... şimdi asıl işe odaklanman gerek. <i>Patlayan Çay Dükkânı</i>."
+SessionNotes_Message_7a,,"Öncelikle hâlâ içeri girmen gerek. Giriş, büyük, açık dış alanın ortasında. Takılırsan içeri girmenin başka yolları da olmalı..."
+SessionNotes_Message_7b,,"Zaten içeri girdin. Etrafı yokladın, <i>ipucu</i> aradın."
+SessionNotes_Message_7c,,Ama gözünden kaçan bir şey var.
+SessionNotes_Message_7d,,Ölü elfi Leydi Sageleaf'e bildirmelisin. Tabii bu işi tamamen atlamazsan.
+SessionNotes_Message_7e,,"Bunun dışında, sahibini de bulman gerek. Bu adam hakkında duyduklarına göre şehirden çoktan ayrılmış olabilir. Ama şanslıysan Suyolu'ndaki bir sonraki gemiye atlamadan onu yakalayabilirsin."
+SessionNotes_Message_7f,,"Bunun dışında, sahibini de buldun. O kuş <i>kendini kargo yapıp</i> Kıyı'nın karşısına göndermeye çalışıyordu. Neyse ki sandığı götürülmeden ona ulaştın."
+SessionNotes_Message_7g,,Ama şimdiye kadar hiçbir şey sana kesin bir kanıt vermedi.
+SessionNotes_Message_7h,,Bir de şu maskeli suikastçı var. Kimin senin peşinde olduğuna dair HİÇBİR FİKRİN yok.
+SessionNotes_Message_7i,,Bu işin her yanı <i>kokuyor</i>.
+SessionNotes_Message_7j,,"Ha, bir de unutma: çay dükkânının içinde hâlâ devrilecek o ağır masa var. Snell'i getir, yardım edebilir."
+SessionNotes_Message_8,,"Bir morgda uyandın. Bir goblin yardımcı edindin. Bu basit bir işti - yerel bir çay dükkânının neden patladığını bulmak. Şimdi buradasın, kafatasının arkasında bir görüntü takılı: <i>ölü bir elf</i>. <i>Canlı</i> bir elf görmek bile yeterince nadir."
+SessionNotes_Message_8a,,Bir de şu garip maskeli suikastçı var. Kimin senin peşinde olduğuna dair HİÇBİR FİKRİN yok. Ama biri var.
+SessionNotes_Message_8b,,"Bunun dışında, sahibini de bulman gerek. Bu adam hakkında duyduklarına göre şehirden çoktan ayrılmış olabilir. Ama şanslıysan Suyolu'ndaki bir sonraki gemiye atlamadan onu yakalayabilirsin."
+SessionNotes_Message_8c,,"Bunun dışında, sahibini de buldun. O kuş <i>kendini kargo yapıp</i> Kıyı'nın karşısına göndermeye çalışıyordu. Neyse ki sandığı götürülmeden ona ulaştın."
+SessionNotes_Message_8d,,"Şu an göründüğü kadarıyla bakılacak tek bir yer kaldı: <i>Alt Şehir</i>. Kilit tanığın, şu <i>Frank oğlu Frank</i>, o yöne gitmiş gibi görünüyor. Peşinden gitme, Aşağı'ya inme zamanı..."
+SessionNotes_Message_8e,,"Ve sonunda doğrudan Alt Şehir'e indin. Tuzaklarla dolu ezoterik koridorlar. Her köşede sırlar. Derinliklerden <i>sürünerek</i> çıkan canavarlar.
+
+Nedense biliyorsun: biri ya da <i>bir şey</i> gerçeği keşfetmeni engellemeye çalışıyor. Aramaya devam etmelisin. Her köşeyi ara. Her insanla konuş. Yukarıdaki siyasi boku ve aşağıdaki ezoterik çılgınlığı araştır. Eninde sonunda ilerlemenin bir yolunu bulacaksın..."
+SessionNotes_Message_8f,,"Ve sonunda doğrudan Alt Şehir'e indin. Tuzaklarla dolu ezoterik koridorlar. Her köşede sırlar. Derinliklerden <i>sürünerek</i> çıkan canavarlar.
+
+Biri ya da <i>bir şey</i> gerçeği keşfetmeni engellemeye çalışıyor. Ve şimdi onu buldun: Altkıyı'nın vahşi doğasına, çok ama çok aşağılara uzanan gizli bir geçit. Her köşeyi ara. Her insanla konuş. Yukarıdaki siyasi boku ve aşağıdaki ezoterik çılgınlığı araştır. Eninde sonunda ilerlemenin bir yolunu bulacaksın..."
+SessionNotes_Message_9,,"Görevdeki bir ruhban. Ezoterik bir görev; Patlayan Çay Dükkânı'nın gizemini çözmek. Bu sensin! Dışarı çıkma zamanı - şehrin sokaklarını, tünellerini ve kulelerini keşfet."
+PCBackground_PunchingBag_name,,Kum Torbası
+PCBackground_PunchingBag_desc,OBJ,Şehirde büyümüş bir çiftçi oğlusun. Dışlanman kaçınılmazdı tabii. Zaman aldı ama sonunda bununla başa çıkmayı öğrendin.
+PCBackground_PunchingBag_date,,"1 Chronus, 6 SSÇ"
+PCBackground_Trollkiller_name,,Trolkıran
+PCBackground_Trollkiller_desc,OBJ,Hatırlamıyorsun ama babanın nasıl öldüğünü iyi biliyorsun. Bazen bu seni motive etti. Bazen de ona layık olmak imkânsız geldi.
+PCBackground_Trollkiller_date,,"14 Felteni, 7 SSÇ"
+PCBackground_KioskKid_name,,Büfe Çocuğu
+PCBackground_KioskKid_desc,OBJ,"Annen pek ortalarda olmazdı, bu yüzden başını belaya sokmayasın diye seni okul sonrası bir işe girmeye zorladı. Gazete kokusundan hâlâ nefret ediyorsun."
+PCBackground_KioskKid_date,,"22 Gorgoni, 10 SSÇ"
+PCBackground_LoreEnthusiast_name,,Bilgi Meraklısı
+PCBackground_LoreEnthusiast_desc,OBJ,Şehirde yalnız vakit geçirirken kendini sık sık Darrow Kütüphanesi'nde bulurdun. Jor Diyarı'nın tuhaf tarihi sana hep yoldaşlık etti.
+PCBackground_LoreEnthusiast_date,,11 SSÇ
+PCBackground_CrowdPleaser_name,,Kalabalık Sevgilisi
+PCBackground_CrowdPleaser_desc,OBJ,Kaçınılmaz olarak yanlış insanlarla takılmaya başladın. Argoyu ve radikal terminolojiyi çabucak kaptın - gerçek dostlar edinmek için her şeyi yapıyordun.
+PCBackground_CrowdPleaser_date,,"11 SSÇ, 12 SSÇ, 13 SSÇ"
+PCBackground_LittleWeirdo_name,,Tuhaf Velet
+PCBackground_LittleWeirdo_desc,OBJ,Onlar için ilginç bir oyuncaktın. İlgilerini çekmek için her şeyi yapan ya da söyleyen çocuk. <i>Onaylarını almak için</i>. İki yıl kadar sonra bu işte epey ustalaştın.
+PCBackground_LittleWeirdo_date,,13 SSÇ
+PCBackground_AzgalistActivist_name,,Azgalcı Aktivist
+PCBackground_AzgalistActivist_desc,OBJ,'Dostların' çok geçmeden seni Norvik'in asi yeraltı dünyasıyla tanıştırdı. Gençliğinde yıllarca kaos yaydın - daha da kötüsü: <i>cüce propagandası</i>.
+PCBackground_AzgalistActivist_date,,"19 Chronus, 15 SSÇ"
+PCBackground_UrthguardRecruit_name,,Urth Muhafızı Acemisi
+PCBackground_UrthguardRecruit_desc,OBJ,Tutuklandıktan sonra itiraz edecek pek bir şey kalmamıştı. Üç yorucu yıl boyunca eğitim; şehir yasaları ve erdemler kafana kazındı. Ama dayandın.
+PCBackground_UrthguardRecruit_date,,"3 Ingarmi, 17 SSÇ"
+PCBackground_OneFriend_name,,Tek Dost
+PCBackground_OneFriend_desc,OBJ,O yalnız yıllarda aslında hep tek bir şey için dua ettin. Ama tanrılar cevap vermedi. Sen de her zamanki gibi idare etmeyi öğrendin.
+PCBackground_OneFriend_date,,18 SSÇ
+PCBackground_Acolyte_name,,Çömez
+PCBackground_Acolyte_desc,OBJ,Yazıya olan yatkınlığın sana ruhbanlık görevlerine terfi kazandırdı. Safların arasından seçildin ve kutsal şehrine derin bir bağlılık gösterdiğini çabucak kanıtladın.
+PCBackground_Acolyte_date,,"19 SSÇ, 20 SSÇ"
+PCBackground_TowerApprentice_name,,Kule Çırağı
+PCBackground_TowerApprentice_desc,OBJ,"Kuleler'e katılmak, çok az kişiye bahşedilen bir onurdur. Senin için bile korkunç bir sınavdır. Derslerin bu kadar yorucu olacağını kim düşünürdü?"
+PCBackground_TowerApprentice_date,,"21 Soumil, 21 SSÇ"
+PCBackground_ArcaneProdigy_name,,Arkan Dâhi
+PCBackground_ArcaneProdigy_desc,OBJ,Hayatında ilk kez bir şeye doğuştan yatkındın. Hep birkaç temel büyü bilirdin ama gerçek büyü bambaşkaydı. O <i>güçtü</i>.
+PCBackground_ArcaneProdigy_date,,22 SSÇ
+PCBackground_PalacePawn_name,,Saray Piyonu
+PCBackground_PalacePawn_desc,OBJ,"Yükselen bir yetenek olarak, tüm çabana rağmen kendini sık sık üstlerinin siyasi entrikalarının ortasında buldun. Bu senin için hiç iyi bitmedi."
+PCBackground_PalacePawn_date,,"9 Beltan, 22 SSÇ"
+PCBackground_FaithfulHarbinger_name,,Sadık Müjdeci
+PCBackground_FaithfulHarbinger_desc,OBJ,Bir şeyler yanlış. Fısıltıları hâlâ havada asılı duran... yavaşça sönen ölü bir tanrıya dua etmek. Akranlarının arasında yalnızsın.
+PCBackground_FaithfulHarbinger_date,,???
+PCBackground_EsotericExpert_name,,Ezoterik Uzman
+PCBackground_EsotericExpert_desc,OBJ,"Çoğu geceni ezoterik bir kavrayış peşinde geçirdin. Yalnız bir hayat. Bulgularını yetkililer istemedi, yine de durmadın. Asla."
+PCBackground_EsotericExpert_date,,"30 Eltre, 25 SSÇ"
+PCBackground_RevolutionaryScribe_name,,Devrimci Kâtip
+PCBackground_RevolutionaryScribe_desc,OBJ,Hayal kırıklığı. İdeallerine sadık kalmayan bir şehir. Bir gün taraf seçtin: doğmakta olan demokrasi. Gece gündüz yazdın. <i>Değişim ve şan</i> için.
+PCBackground_RevolutionaryScribe_date,,"3 Mart, 26 SSÇ"
+PCBackground_AbjectApostate_name,,Sefil Dönek
+PCBackground_AbjectApostate_desc,OBJ,Kimse seni sevmez. Görevi ihmalden rütbe indirildiğinde kimse sesini çıkarmadı. Ama sorun yok. İyi olacaksın. Ne de olsa alışkınsın.
+PCBackground_AbjectApostate_date,,"23 Chronus, 26 SSÇ"
+PCBackground_DeadCleric_name,,Ölü Ruhban
+PCBackground_DeadCleric_desc,OBJ,Yalnız büyümek. Başını belaya sokmak. Urth Muhafızları'yla eğitim. Hayatını adamak ve Ruhban olmak. Hep <i>Irmak'ta</i> mı bitecekti?
+PCBackground_DeadCleric_date,,"25 Mart, 27 SSÇ"
+AbilityScoreInfo_Strength_LoreQuote,STR,"<i>""Her çoban bilir o şarkıyı. Irmak boyunca yankılanır. Urth o daracık toprak şeridinde yaşar.""
+</i>
+-Torna'nın Ağıdı, halk duası"
+AbilityScoreInfo_Strength_LoreDesc,STR,"<b><color=#FF3959>GÜÇ</color></b>, doğal bedensel kudretini ve testosteronla beslenen zihniyetini ölçer. Bir erkek olarak bedenini ve yeteneklerini geliştirmen gayet yerinde. Ama neden?
+
+Anlam arayışı, yetkinliğe giden mücadele kadar hayatidir. Neyse ki davanı zaten biliyorsun. 
+
+<b>Masumları korumak</b>. Zayıflara önderlik etmek. Kemiklerinden başka bir şey kaldırıma çarpmayana dek fedakârlık etmek. Resmen <b>ölmek</b>."
+AbilityScoreInfo_Strength_LoreFootNote,STR,Bir <b>FANATİK</b> ol. Onurunu geri kazan. <b><size=33>İLAHİ GÖREVİNE</b> atıl.
+AbilityScoreInfo_Strength_LoreNotice,,Ruhbanın kendine özgü Güç yorumu.
+AbilityScoreInfo_Strength_RoleHigh_Title,,Yüksek Güçlü bir Ruhban...
+AbilityScoreInfo_Strength_RoleHigh_Point1,,Norvik Partisi'ne oy verir.
+AbilityScoreInfo_Strength_RoleHigh_Point2,,Ölü tanrısına dua eder.
+AbilityScoreInfo_Strength_RoleHigh_Point3,,Bulmacalarda kaba kuvvet kullanır.
+AbilityScoreInfo_Strength_RoleHigh_Point4,,Koca kötü adamların suratına yumruğu indirir.
+AbilityScoreInfo_Strength_RoleHigh_Point5,,Gerçek bir insan kahramanı olmak ister.
+AbilityScoreInfo_Strength_RoleHigh_Point6,,Görevlere bayılır.
+AbilityScoreInfo_Strength_RoleHigh_Point7,,Bu kadar basit.
+AbilityScoreInfo_Strength_RoleLow_Title,,Düşük Güçlü bir Ruhban...
+AbilityScoreInfo_Strength_RoleLow_Point1,,"Zayıf, sümsük bir sıçandır."
+AbilityScoreInfo_Strength_RoleLow_Point2,,Kendinden güçlü herkesin önünde eğilir.
+AbilityScoreInfo_Strength_RoleLow_Point3,,Laf sokuşturmaya dayanamaz.
+AbilityScoreInfo_Strength_RoleLow_Point4,,İşler zorlaşınca pes eder.
+AbilityScoreInfo_Strength_RoleLow_Point5,,Kadınlardan korkar.
+AbilityScoreInfo_Strength_RoleLow_Point6,,Görevler umurunda değil.
+AbilityScoreInfo_Strength_RoleNotice,,"Güç, Ruhbanı nasıl etkiler."
+AbilityScoreInfo_Strength_Uses1,,"<size=38>Daha Yüksek Güçle</size>
+kuşanabilirsin: 
+<size=45>EKSTRA EŞYA"
+AbilityScoreInfo_Strength_Uses2,,Şiddetli ve/veya erkeksi ol <size=33>Karşılaşmalarda İşe Yarar
+AbilityScoreInfo_Strength_Uses3,,Dinî Coşku & <size=63>Estetik <size=50>Milliyetçilik
+AbilityScoreInfo_Strength_Uses4,,"Artan
+Erkeklik"
+AbilityScoreInfo_Strength_UsesNotice,,Güç yeteneğinin mekanik faydaları
+AbilityScoreInfo_Wisdom_LoreQuote,WIS,"<i>""Büyükler kendi ağır gövdeleri altında ufalanır. Mistikler can alıcı noktada tökezler. Küçükler ise zamanı gelince yükselir.""</i>
+-Halfweed'in Şiiri"
+AbilityScoreInfo_Wisdom_LoreDesc,WIS,"<b><color=#63CD5E>BİLGELİK</color></b>, farkındalığını, sezgini ve etrafındaki dünyayı anlama yeteneğini ölçer. Onu hissetmeni. Nedenini bilmiyor olabilirsin ama bir başkasının bakışıyla karşılaşmak seni onunla, arzuları ve korkularıyla, hayalleri ve umutlarıyla empatik bir bağla bağlar. İnsanları iyisiyle kötüsüyle okuyabilir, başkalarının gözünden kaçacak ayrıntıları yakalayabilirsin."
+AbilityScoreInfo_Wisdom_LoreFootNote,WIS,"Bu, bütün insanların kalbine duyduğun <b>İNANÇ</b>. Sahip olduğunu vermek, paylaşmak ve baştan sona <b>ÖZVERİLİ</b> olmak. Kurtuluşa giden tek gerçek yol bu. Tanrılar bilir, ne kadar çabalıyorsun."
+AbilityScoreInfo_Wisdom_LoreNotice,,Ruhbanın kendine özgü Bilgelik yorumu.
+AbilityScoreInfo_Wisdom_RoleHigh_Title,,Yüksek Bilgelikli bir Ruhban...
+AbilityScoreInfo_Wisdom_RoleHigh_Point1,,Azgal İşçi Partisi'ne oy verir.
+AbilityScoreInfo_Wisdom_RoleHigh_Point2,,Hiçbir şeyden nefret etmez (hiyerarşiler hariç).
+AbilityScoreInfo_Wisdom_RoleHigh_Point3,,Kadınsı yanını kucaklar.
+AbilityScoreInfo_Wisdom_RoleHigh_Point4,,Kanayan yüreğinin peşinden gider.
+AbilityScoreInfo_Wisdom_RoleHigh_Point5,,İlksel büyüde ustalaşır.
+AbilityScoreInfo_Wisdom_RoleHigh_Point6,,Beden dilini su gibi okur.
+AbilityScoreInfo_Wisdom_RoleHigh_Point7,,TÜM ayrıntıları fark eder.
+AbilityScoreInfo_Wisdom_RoleLow_Title,,Düşük Bilgelikli bir Ruhban...
+AbilityScoreInfo_Wisdom_RoleLow_Point1,,Habersiz bir budaladır.
+AbilityScoreInfo_Wisdom_RoleLow_Point2,,İpuçlarını sürekli yanlış okur.
+AbilityScoreInfo_Wisdom_RoleLow_Point3,,Alt sınıfı hiç düşünmez.
+AbilityScoreInfo_Wisdom_RoleLow_Point4,,İnsanlardan 'anlamaz'.
+AbilityScoreInfo_Wisdom_RoleLow_Point5,,Tuzakları fark edemez.
+AbilityScoreInfo_Wisdom_RoleLow_Point6,,"Nerede olduğunun farkında değil mi? Yani, burada neler oluyor? Kafam çok karıştı, bir de"
+AbilityScoreInfo_Wisdom_RoleNotice,,"Bilgelik, Ruhbanı nasıl etkiler."
+AbilityScoreInfo_Wisdom_Uses1,,"Daha Yüksek Bilgelikle
+<size=65>Güçlendirirsin</size> 
+<size=42>Büyülerini"
+AbilityScoreInfo_Wisdom_Uses2,,"Nazik Ol, iyiyi gör <size=77>Herkeste"
+AbilityScoreInfo_Wisdom_Uses3,,Eşitlikçi Umut: <size=73>Azgal <size=43>İşçi Sınıfı
+AbilityScoreInfo_Wisdom_Uses4,,"Koca kötü 
+adamlar yok"
+AbilityScoreInfo_Wisdom_UsesNotice,,Bilgelik yeteneğinin mekanik faydaları
+AbilityScoreInfo_Intelligence_LoreQuote,INT,"<i>""Şanlı bir tasarım. Öğrenenler yönetsin. Yetenek liyakatiyle, başka hiçbir şeyle değil.""</i>
+-Lord Fillius Prax, Otobiyografi Prax"
+AbilityScoreInfo_Intelligence_LoreDesc,INT,"<b><color=#5782FD>ZEKÂ</color></b>, bilgiyi hatırlama, saklama ve işleme yeteneğini ölçer. Mantık hazneni ve hesap makinendir. Kafatasının içindeki bu zonklayan kütleyi geliştirmen gayet yerinde. Ama neden?"
+AbilityScoreInfo_Intelligence_LoreFootNote,INT,"Basit. Saf, katışıksız <b>EGO</b>. Bilgi dünyayı yönetir. Bir gün zayıfları sen de böyle yöneteceksin. Dehanı kitlelere ulaştır. Eğilmiyorlarsa seni hak etmiyorlardır. <b>GEÇMİŞ</b> hakkında her şeyi biliyorsun; dolayısıyla geleceği de gerçekten bilmen yalnızca mantıklı.
+
+<size=31><b>Cahil kitleleri aydınlat."
+AbilityScoreInfo_Intelligence_LoreNotice,,Ruhbanın kendine özgü Zekâ yorumu.
+AbilityScoreInfo_Intelligence_RoleHigh_Title,,Yüksek Zekâlı bir Ruhban...
+AbilityScoreInfo_Intelligence_RoleHigh_Point1,,En iyi Büyücüye (sana) oy verir.
+AbilityScoreInfo_Intelligence_RoleHigh_Point2,,"Tanrılardan nefret eder, onları kıskanır."
+AbilityScoreInfo_Intelligence_RoleHigh_Point3,,Her gizemi kolaylıkla çözer.
+AbilityScoreInfo_Intelligence_RoleHigh_Point4,,Arkan büyüde ustalaşır.
+AbilityScoreInfo_Intelligence_RoleHigh_Point5,,Saatlerce tarihî gerçekler sıralar.
+AbilityScoreInfo_Intelligence_RoleHigh_Point6,,Kendinden aşağı gördüklerini küçümser.
+AbilityScoreInfo_Intelligence_RoleHigh_Point7,,Her şeyi bilir.
+AbilityScoreInfo_Intelligence_RoleLow_Title,,Düşük Zekâlı bir Ruhban...
+AbilityScoreInfo_Intelligence_RoleLow_Point1,,Hiçbir şey bilmez.
+AbilityScoreInfo_Intelligence_RoleLow_Point2,,Hem cahil hem kendinden emindir. Eyvah.
+AbilityScoreInfo_Intelligence_RoleLow_Point3,,Akıllı görünmek için bilgi kırıntıları uydurur.
+AbilityScoreInfo_Intelligence_RoleLow_Point4,,Zar zor bilinçlidir.
+AbilityScoreInfo_Intelligence_RoleLow_Point5,,"Gizemleri, kasıtlı olarak, çözemez."
+AbilityScoreInfo_Intelligence_RoleLow_Point6,,"Aptalın tekidir. Hıh, tabii."
+AbilityScoreInfo_Intelligence_RoleNotice,,"Zekâ, Ruhbanı nasıl etkiler."
+AbilityScoreInfo_Intelligence_Uses1,,"Daha Yüksek Zekâyla
+<size=65>Daha Çok</size> 
+<size=42>Büyü Hazırlarsın"
+AbilityScoreInfo_Intelligence_Uses2,,"Düşün, Planla ve Uygula <size=42>Gerçek Bir Planı"
+AbilityScoreInfo_Intelligence_Uses3,,Magokratik Dönvşü Tamamla <size=35>Kendine Oy Ver
+AbilityScoreInfo_Intelligence_Uses4,,Eşsiz Bir Dâhi Ol
+AbilityScoreInfo_Intelligence_UsesNotice,,Zekâ yeteneğinin mekanik faydaları.
+AbilityScoreInfo_Dexterity_LoreQuote,DEX,"<i>""Bu insanlara seçme hakları olduğunu basitçe açıklamak elzemdir. İnsanın kendine inanması adildir. Zenginlik içeriden inşa edilir.""</i>
+-Meriadoc Moonwatch, Reeds'in Ötesindeki Manzaralar"
+AbilityScoreInfo_Dexterity_LoreDesc,DEX,"<b><color=#F8FF5D>ÇEVİKLİK</color></b>, doğal tepki hızını, dengeni ve duruşunu ölçer. Esprili bir laf patlatma ya da gergin bir bakışı fark etme hızındır. Ve tabii, eylemlerinin sonuçlarından zarafetle sıyrılma yeteneğin. Her şey risk ve ödül meselesi!"
+AbilityScoreInfo_Dexterity_LoreFootNote,DEX,Her şey etrafında çöküp giderken içini saran <b>KENDİNİ KORUMA</b> güdüsü bu. Kapış kapışken kapabildiğin kadarını kapmak. Kendi başının çaresine bakanlar gelişsin ve hayatta kalsın diye <b>ÖZGÜRLÜK</b> dolu yeni bir geleceğe doğru ilerlemek.
+AbilityScoreInfo_Dexterity_LoreNotice,,Ruhbanın kendine özgü Çeviklik yorumu.
+AbilityScoreInfo_Dexterity_RoleHigh_Title,,Yüksek Çeviklikli bir Ruhban...
+AbilityScoreInfo_Dexterity_RoleHigh_Point1,,Devrimci Hürgezerler'e oy verir.
+AbilityScoreInfo_Dexterity_RoleHigh_Point2,,Parlak sikke yığınları biriktirir.
+AbilityScoreInfo_Dexterity_RoleHigh_Point3,,Her Karşılaşmada ilk hareket eder.
+AbilityScoreInfo_Dexterity_RoleHigh_Point4,,Belayı daha kopmadan savuşturur.
+AbilityScoreInfo_Dexterity_RoleHigh_Point5,,Her lafa bir cevabı vardır.
+AbilityScoreInfo_Dexterity_RoleHigh_Point6,,Kendi çıkarını kollar.
+AbilityScoreInfo_Dexterity_RoleHigh_Point7,,Büyük riskler alır ve her seferinde kazanır.
+AbilityScoreInfo_Dexterity_RoleLow_Title,,Düşük Çeviklikli bir Ruhban...
+AbilityScoreInfo_Dexterity_RoleLow_Point1,,Büyük riskler alır ve her seferinde kaybeder.
+AbilityScoreInfo_Dexterity_RoleLow_Point2,,Hiçbir şeyi zamanında fark etmez.
+AbilityScoreInfo_Dexterity_RoleLow_Point3,,Kendi ayağına dolanır.
+AbilityScoreInfo_Dexterity_RoleLow_Point4,,Topu kaçırır. Hem mecazen hem gerçekten.
+AbilityScoreInfo_Dexterity_RoleLow_Point5,,Yavaştır. Hem zihnen hem bedenen.
+AbilityScoreInfo_Dexterity_RoleLow_Point6,,Beş parasızdır. Çok utanç verici.
+AbilityScoreInfo_Dexterity_RoleNotice,,"Çeviklik, Ruhbanı nasıl etkiler."
+AbilityScoreInfo_Dexterity_Uses1,,"Yeterince Çeviklikle 
+<size=33>HER ŞEYİ ÇALABİLİRSİN."
+AbilityScoreInfo_Dexterity_Uses2,,"Kilit Aç & Sinsice Gez & Tuzaklardan Sıyrıl & İnisiyatif Zarı At & Çabuk Tepki Ver 
+<size=35> Gösterişli Bir Düzenbaz Olarak"
+AbilityScoreInfo_Dexterity_Uses3,,Zenginleşen bir <size=55>Cumhuriyetçi <size=41>Devrimci Ol
+AbilityScoreInfo_Dexterity_Uses4,,"Sadece Kaç, Aptal"
+AbilityScoreInfo_Dexterity_UsesNotice,,Çeviklik yeteneğinin mekanik faydaları
+AbilityScoreInfo_Constitution_LoreQuote,CON,"<i>""Aç mideni her zaman dinle.""
+</i>
+-Hedonistler, Kör Bir Manifesto"
+AbilityScoreInfo_Constitution_LoreDesc,CON,"<b><color=#C3863F>DAYANIKLILIK</color></b>, hem zihinsel hem fiziksel doğal dayanma gücünü ölçer. Yere serilmeden önce ne kadarına katlanabileceğindir. Dünya sert ve acımasızdır. Seni sözlerle ve sopalarla pestile çevirecek."
+AbilityScoreInfo_Constitution_LoreFootNote,CON,"Öyleyse iç sesini dinle - çukurun başında dururken devreye giren o içgüdüyü. <b>BEDENSEL GERÇEKTEN</b> başka bir şey söylemeyen ses odur. Verdiğin her karar, biriktirdiğin her duygu, o midenin alt yarısına kadar izlenebilir.
+
+Onu izle. Et ve kemik mantığının <b>ÖLÜMLÜLÜĞÜNÜ</b> koru. Basit. Kolay. <b>DOĞRU</b>."
+AbilityScoreInfo_Constitution_LoreNotice,,Ruhbanın kendine özgü Dayanıklılık yorumu.
+AbilityScoreInfo_Constitution_RoleHigh_Title,,Yüksek Dayanıklılıklı bir Ruhban...
+AbilityScoreInfo_Constitution_RoleHigh_Point1,,Seçim olduğunu hep unutur.
+AbilityScoreInfo_Constitution_RoleHigh_Point2,,Hayatın güzel yanlarına odaklanır.
+AbilityScoreInfo_Constitution_RoleHigh_Point3,,Entropiden bile dayanıklıdır.
+AbilityScoreInfo_Constitution_RoleHigh_Point4,,Nevrozunu kontrol altında tutar.
+AbilityScoreInfo_Constitution_RoleHigh_Point5,,Duvarlardaki ruhlarla konuşur.
+AbilityScoreInfo_Constitution_RoleHigh_Point6,,İç sesini dinler.
+AbilityScoreInfo_Constitution_RoleHigh_Point7,,Zaten ölüdür.
+AbilityScoreInfo_Constitution_RoleLow_Title,,Düşük Dayanıklılıklı bir Ruhban...
+AbilityScoreInfo_Constitution_RoleLow_Point1,,Ölecek.
+AbilityScoreInfo_Constitution_RoleLow_Point2,,Her şeye panik yapar.
+AbilityScoreInfo_Constitution_RoleLow_Point3,,İç sesini dinler ve yanılır.
+AbilityScoreInfo_Constitution_RoleLow_Point4,,Bedensel işlevleri üzerinde hiç kontrolü yoktur.
+AbilityScoreInfo_Constitution_RoleLow_Point5,,Acıya dayanamaz.
+AbilityScoreInfo_Constitution_RoleLow_Point6,,Duvarlarla <b>HİÇBİR</b> özel bağı yoktur.
+AbilityScoreInfo_Constitution_RoleNotice,,"Dayanıklılık, Ruhbanı nasıl etkiler."
+AbilityScoreInfo_Constitution_Uses1,,"Dayanıklılık
+şunun için gerekli:
+<size=52> Can Puanı"
+AbilityScoreInfo_Constitution_Uses2,,Bedenini ve <size=33>Ezoterik Bağını Kontrol Et
+AbilityScoreInfo_Constitution_Uses3,,"Siyasi partin geçen hafta anketlerde %2 aldı ve
+<size=43>Umurunda değil"
+AbilityScoreInfo_Constitution_Uses4,,Acı sana iyi gelir
+AbilityScoreInfo_Constitution_UsesNotice,,Dayanıklılık yeteneğinin mekanik faydaları
+AbilityScoreInfo_Charisma_LoreQuote,CHA,"<i>""Demokrasiye inananların insanlara dair harika bir görüşü var - onları kişisel önyargıdan ve duygusal davranıştan arınmış, mantıklı ve bilgili kararlar verebilecek kişiler sanıyorlar. Bu, açıkçası, ilham verici.""
+</i>
+-Nicholas Darrow, Bir Devlet Adamının Anıları"
+AbilityScoreInfo_Charisma_LoreDesc,CHA,"<b><color=#CF5DCB>KARİZMA</color></b>, belagatini, özgüvenini ve her türlü sosyal durumda yolunu bulma yeteneğini ölçer. Kısacası, pasaklı kişiliğinin gücüdür. Ama bunu onların bilmesine gerek yok."
+AbilityScoreInfo_Charisma_LoreFootNote,CHA,Tatlı dilinle istediğin her mevkiye sız. Bilinen herhangi bir hizbe ya da düşünceye bağlı olabilirsin. Gerçeklik iradene göre şekillenir. Bukalemun gibi bir <b>SOSYAL OPERATÖR</b> ol. Herkesin sonunda seni <b>SEVMESİ</b> için neye ihtiyacın varsa o ol.
+AbilityScoreInfo_Charisma_LoreNotice,,Ruhbanın kendine özgü Karizma yorumu.
+AbilityScoreInfo_Charisma_RoleHigh_Title,,Yüksek Karizmalı bir Ruhban...
+AbilityScoreInfo_Charisma_RoleHigh_Point1,,Kendisini popüler yapan her şeye oy verir.
+AbilityScoreInfo_Charisma_RoleHigh_Point2,,Çocukken sosyalleştirildi.
+AbilityScoreInfo_Charisma_RoleHigh_Point3,,Kendini sevdirmek için ne diyeceğini bilir.
+AbilityScoreInfo_Charisma_RoleHigh_Point4,,Bazı kötülerle cidden flört edebilir.
+AbilityScoreInfo_Charisma_RoleHigh_Point5,,İnsanların zihnini kontrol etmeyi sever.
+AbilityScoreInfo_Charisma_RoleHigh_Point6,,Gerçeği bir öneri sayar.
+AbilityScoreInfo_Charisma_RoleHigh_Point7,,Ruhu yoktur.
+AbilityScoreInfo_Charisma_RoleLow_Title,,Düşük Karizmalı bir Ruhban...
+AbilityScoreInfo_Charisma_RoleLow_Point1,,Pek sevilmez.
+AbilityScoreInfo_Charisma_RoleLow_Point2,,İnsanların yanında nasıl davranacağını bilmez.
+AbilityScoreInfo_Charisma_RoleLow_Point3,,Kötülerin karşısında eli ayağına dolanır.
+AbilityScoreInfo_Charisma_RoleLow_Point4,,Sohbetten korkar.
+AbilityScoreInfo_Charisma_RoleLow_Point5,,"Hani, usta bir hatibin tam tersidir."
+AbilityScoreInfo_Charisma_RoleLow_Point6,,Hiç tarzı yoktur.
+AbilityScoreInfo_Charisma_RoleNotice,,"Karizma, Ruhbanı nasıl etkiler."
+AbilityScoreInfo_Charisma_Uses1,,"<size=30>Yüksek Karizmayla</size>
+otomatik
+<size=56>İNDİRİM</size>
+<size=24>yakınındaki seçili mağazalarda"
+AbilityScoreInfo_Charisma_Uses2,,"Her konuşmayı kazan
+<size=22>Hep <size=40>Doğru Şeyi Söyle"
+AbilityScoreInfo_Charisma_Uses3,,"İnsanlar seni sevsin diye ne gerekirse söyle ve <size=63>Apolitik</size>
+<size=40>Bir Doğa Gücü ol"
+AbilityScoreInfo_Charisma_Uses4,,Sosyopat Denebilecek Biri Ol
+AbilityScoreInfo_Charisma_UsesNotice,,Karizma yeteneğinin mekanik faydaları.
+Death_SavingThrows,,Ölüm Kurtulma Zarları
+Death_ReturnToMenu,,Menüye Dön
+BadEnding_Normal_1,,O Ruhban Öldü
+BadEnding_Normal_2,,Tel Kesildi
+BadEnding_Genocide_1,,<color=#e93c3c>Kızıl</color> Ruhban
+BadEnding_Genocide_2,,"Efsane Kıyı boyunca hızla yayıldı. Kızıl bir peçeyle örtülmüş bir şehir- kan ve dehşet sisleri. Ezoterik ateşle biçimlenmiş Kızıl Ruhban, GEÇİDİ açılmaya çağırıyor.  
+
+<i>Oy Günü'nde sadık ölüm</i>.
+
+Bu dal pek çok hikâye barındırıyor. Bir Norvik dehşeti. Urth'un dönüşü. Yürüyen Tanrıların erken bir Savaşı... yine de şansımıza hiçbir faydası yok. Başka bir yere bak, Cahil Alevim. Zamanla ödüllendirileceksin."
+BadEnding_Snell_1,,Bir dost ne yapardı?
+BadEnding_Snell_2,,...
+BadEnding_Donjon_1,,Hapis
+BadEnding_Donjon_2,,"Dünya genç. Yalnızca beş bin yıl sonra, geri kalanını yalnızca O Ruhban yaşayacak. Bu dal onu, insanların durup yeniden başladığı kırık toprakların savaş alanlarına götürecek. Son Çağ'ı görecek olan o olacak. Bir lanet. Bir efsane. Jor'un Son İnsanı.
+
+Vah, çok ileri. Geri dön."
+BadEnding_Death_1,,Ölümü Kabullenen
+BadEnding_Death_2,,"Sakin. Soğuk. Hiçbir şey.
+
+Hayır. O Ruhban, barış vaadine rağmen bu dalı sevmiyor. Bir sonraki sefer ne izlersen izle, kesinlikle daha iyi seçimler yapacak."
+BadEnding_Lose_1,,Kadere Meydan Okuyup Kaybetmek
+BadEnding_Lose_2,,"Şeylerin doğal akışı bu. Hiçbir şeyin durumu hakkında bir şey bildiğini varsayacak kadar gururlanma, çünkü dünya bu Telin göstereceğinden çok daha engin.
+
+Gerçi O Ruhban, kötü son seçiminden ötürü hafif bir küskünlükten başka bir şey hissetmiyor."
+BadEnding_Gel_1,,Yalnız.
+BadEnding_Gel_2,,"Ne talihsiz bir şeydir bu yalnız hayat. Çoğumuz yeteneğin ve çok <i>büyük doğal gücün</i> yükünü taşısak da, kışın soğuğu çöktüğünde ve patika daha da engebeli bir hâl aldığında, ilkbahara ulaşan yalnızca sürünün hayvanıdır.
+
+Kardeşsiz bir adam yolda bir yığın kemikten başka bir şey değildir."
+BadEnding_Finger_1,,Köle Olarak Dirildi
+BadEnding_Finger_2,,İş iştir. Emek hayatı ne umursar?
+BadEnding_Books_1,,Tarih Ol
+BadEnding_Books_2,,"Bu eşit bir takas değil. Ancak onun toplu bilinci, bu ebedi ve ölümsüz kütüphanenin bir çakıl taşı kadar büyümesine yetebilir. Sonuçta, kafatasının içindekiler efsanevi küle dönerken O Ruhban'ın merak ettiği de bu."
+BadEnding_Roper_1,,Roper'a Yem Oldu
+BadEnding_Roper_2,,"Bir bakıma bu doğal bir şey. Keşke bir aberasyon olmasaydı, belki o zaman <i>yemek</i> olmak bu kadar iğrenç gelmezdi. 
+
+Binlerce diş cesedine kapanırken O Ruhbanın son düşünceleri babasınadır. O da bedeni bir Askanii canavarının ağırlığı altında ezilirken böyle mi hissetti?"
+BadEnding_Gorm_1,,Anında Kafa Kesilmesi
+BadEnding_Gorm_2,,"Son anlarında O Ruhban, izleyebileceği diğer tüm yolları düşünmüş olmalı. Daha sert savaşsaydı, daha bilgece adımlar atsaydı...
+
+Daha çok dost bulsaydı."
+BadEnding_Skeleton_1,,İskelet Yüzünden Ölüm
+BadEnding_Skeleton_2,,"O Ruhban, gerçek bir Ruhbanın ölmesi gerektiği gibi öldü- ölümsüzlerle savaşırken. Belki bir gün o da onlara katılır..."
+BadEnding_Tinn_1,,Bir Duman Mephiti Zırhının İçine Sürünüp Seni İçeriden Yakıyor.
+BadEnding_Tinn_2,,"Tel koptuğunda, O Ruhban'ın ölümünün o çok gösterişli halının altına süpürüleceğine dair belirgin bir his uyanıyor."
+BadEnding_Well_1,,O Ruhban düştü.
+BadEnding_Well_2,,Kuyunun Dibine
+BadEnding_Well_3,,(20d6 düşme hasarı)
+BadEnding_Assassin_1,,Efsuncu büyüsü organlarını sıkıp ince bir sise çeviriyor.
+BadEnding_Assassin_2,,Savaşta bu kadar derine düşmek ne iğrenç. O kadar çok çarpıştı ama bu dal böylesine acınası bitiyor. Ne korkunç.
+BadEnding_IOM_1,,Bedenini kadim bir lanet yiyip bitiriyor.
+BadEnding_IOM_2,,"Yerçekimi Dönümü'ne daha çarpmadan ölüyorsun.
+
+<i>Lugal-me-en.</i>"
+BadEnding_Gourgalash_1,,Büyük Lider Gourgalash kafanı ısırıp koparıyor.
+BadEnding_Gourgalash_2,,"Farklı bir Çağ'dan bir yaratık. Bu trolü yenmek için O Ruhbanın çok daha fazla güce ihtiyacı olurdu. Ya da yardıma.
+
+Ya da belki sadece çok daha fazla şansa."
+BadEnding_Filuur_1,,O Ruhban yanlış birine bulaştı: <size=200>GARGOYL
+BadEnding_Filuur_2,,"Kötü şans mıydı, yoksa fazla mı zorladı?"
+BadEnding_SoloAss_1,,O Ruhban o misk kokulu geçitte öldü. Kanı yosuna sızıyordu.
+BadEnding_SoloAss_2,,"O kadar derine inmemeliydi - yalnız başına.
+Belki bir gün duası yanıt bulur."
+BadEnding_Exhaustion_1,,"Bitkinlik O Ruhbana yetişiyor. O da, zamanla her şey gibi, düşüyor."
+BadEnding_Exhaustion_2,,Muhtemelen biraz daha erken yatmalı. Saat 06:00'dan sonra ayakta kalmak sağlık için tehlikeli.
+LevelUp_LevelReached,,Yeni seviye: {0}
+LevelUp_HitPoints,,Can Puanı {0}
+LevelUp_HitDice,,Can Zarı +1
+LevelUp_FirstSpellSlots,,1. seviye Büyü Yuvaları +{0}
+LevelUp_SecondSpellSlots,,2. seviye Büyü Yuvaları +{0}
+LevelUp_ThirdSpellSlots,,3. seviye Büyü Yuvaları +{0}
+LevelUp_AbilityScore,,Yetenek Puanı +1
+PreBuild_PrimalCleric_Title,,İlksel Ruhban
+PreBuild_TricksterCleric_Title,,Hilekâr Ruhban
+PreBuild_ScholarCleric_Title,,Bilgin Ruhban
+PreBuild_BeefyCleric_Title,,Kaslı Ruhban
+PreBuild_UnstableCleric_Title,,Dengesiz Ruhban
+PreBuild_PrimalCleric_Desc,,Bir erkeğin doğası nedir?
+PreBuild_TricksterCleric_Desc,,Parmaklarını kendine saklama.
+PreBuild_ScholarCleric_Desc,,"Bir yalnız, bir düşünür, bir fikir adamı."
+PreBuild_BeefyCleric_Desc,,"Evet. Daha çok elma, Elmaoğlan."
+PreBuild_UnstableCleric_Desc,,Senin EGO'nun önünde eğilmeliler.
