@@ -16,7 +16,7 @@ Esoteric Ebb için **ücretsiz ve resmî olmayan** Türkçe hayran çevirisi. Di
 | | |
 |---|---|
 | Uyumlu oyun sürümü | Steam, **1.3 "localization" beta dalı** (test edilen yapı: 25937589) |
-| Kapsam | ~82.000 metin girdisi; oyuncuya dönük girdilerin %98'inden fazlası Türkçe |
+| Kapsam | Oyunun tamamı (~82.000 metin girdisi); yalnızca özel adlar ve kaynakta zaten yabancı dilde olan satırlar özgün bırakıldı |
 | Steam Deck | Test edildi, sorunsuz çalışıyor |
 | Normal sürüm / 1.2.x | Çalışmaz |
 
