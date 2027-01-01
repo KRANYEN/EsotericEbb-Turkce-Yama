@@ -51,4 +51,4 @@ body:
     id: surum
     attributes:
       label: Yama sürümü
-      placeholder: "v1.0"
+      placeholder: "v1.1"
