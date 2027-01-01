@@ -6,7 +6,7 @@ Esoteric Ebb için **ücretsiz ve resmî olmayan** Türkçe hayran çevirisi. Di
 
 > Unofficial, free Turkish fan translation for Esoteric Ebb (1.3 localization beta). English summary at the bottom.
 
-**Güncel sürüm:** v1.0 · [İndir (Releases)](../../releases/latest)
+**Güncel sürüm:** v1.1 · [İndir (Releases)](../../releases/latest)
 
 <p align="center">
   <img src="docs/gorseller/04-Bayan-Nearly-Siir.jpg" width="49%" alt="Bayan Nearly'nin şiiri">
@@ -15,7 +15,7 @@ Esoteric Ebb için **ücretsiz ve resmî olmayan** Türkçe hayran çevirisi. Di
 
 | | |
 |---|---|
-| Uyumlu oyun sürümü | Steam, **1.3 "localization" beta dalı** (test edilen yapı: 25937589) |
+| Uyumlu oyun sürümü | Steam, **1.3 "localization" beta dalı** (v1.3.8l, yapı: 27816357) |
 | Kapsam | Oyunun tamamı (~82.000 metin girdisi); yalnızca özel adlar ve kaynakta zaten yabancı dilde olan satırlar özgün bırakıldı |
 | Steam Deck | Test edildi, sorunsuz çalışıyor |
 | Normal sürüm / 1.2.x | Çalışmaz |
@@ -23,7 +23,7 @@ Esoteric Ebb için **ücretsiz ve resmî olmayan** Türkçe hayran çevirisi. Di
 ## Kurulum
 
 1. **Beta dalını seçin:** Steam Kütüphanesi → Esoteric Ebb'e sağ tık → Özellikler → Beta Sürümleri → `localization`.
-2. [Releases](../../releases/latest) sayfasından `EsotericEbb-Turkce-Yama-v1.0.zip` dosyasını indirin.
+2. [Releases](../../releases/latest) sayfasından `EsotericEbb-Turkce-Yama-v1.1.zip` dosyasını indirin.
 3. Arşivdeki `Turkish` klasörünü şuraya kopyalayın:
    ```
    ...\Steam\steamapps\common\Esoteric Ebb\Esoteric Ebb_Data\StreamingAssets\Localization\
@@ -88,6 +88,6 @@ Esoteric Ebb ve tüm içeriği geliştiricisine aittir. Bu proje resmî değildi
 
 ### English summary
 
-Unofficial, free Turkish fan translation for **Esoteric Ebb**, built for the 1.3 **localization beta** (Steam beta branch `localization`, tested on build 25937589). Copy the `Turkish` folder into `Esoteric Ebb_Data/StreamingAssets/Localization/` and select *Türkçe* in Settings → Language. No game files are modified or included. Tested on Windows and Steam Deck.
+Unofficial, free Turkish fan translation for **Esoteric Ebb**, built for the 1.3 **localization beta** (Steam beta branch `localization`, v1.3.8l, build 27816357). Copy the `Turkish` folder into `Esoteric Ebb_Data/StreamingAssets/Localization/` and select *Türkçe* in Settings → Language. No game files are modified or included. Tested on Windows and Steam Deck.
 
 Translated with AI assistance, followed by a full line-by-line literary edit against the English source, independent review of every dialogue edit, and automated checks for tags, variables, numbers and terminology. Not playtested end to end — bug reports are welcome via Issues.

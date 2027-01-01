@@ -1,4 +1,4 @@
-ESOTERIC EBB - TÜRKÇE YAMA (topluluk çevirisi) - Sürüm 1.0
+ESOTERIC EBB - TÜRKÇE YAMA (topluluk çevirisi) - Sürüm 1.1
 =============================================================
 
 Resmî olmayan, hayran yapımı bir Türkçe yerelleştirmedir. Oyunun geliştiricisiyle bağlantılı değildir.
@@ -8,7 +8,7 @@ Oyunun hiçbir dosyasını değiştirmez; yalnızca oyunun topluluk çevirileri 
 UYUMLU OYUN SÜRÜMÜ
 ------------------
 - Esoteric Ebb (Steam), 1.3 "Localization" beta dalı (açık beta).
-- Test edilen yapı: Steam build 25937589 (Kasım 2026).
+- Hedef yapı: v1.3.8l, Steam build 27816357 (Ocak 2027).
 - Oyunun normal (beta olmayan) sürümüyle ve eski 1.2.x sürümleriyle ÇALIŞMAZ.
 
 
