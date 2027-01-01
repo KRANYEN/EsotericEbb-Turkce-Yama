@@ -92,6 +92,11 @@ SORUN GİDERME
   yazı boyutu / yazı tipi önerileri) İngilizce görünüyor: Bu satırlar yamada Türkçe olarak var; oyun
   bu kutuları mod değişince İngilizce yeniden çiziyor (oyunun kendi davranışı). Seçenekler menüsünü
   kapatıp yeniden açmak ya da oyunu yeniden başlatmak Türkçeye döndürür.
+- Steam Deck'te açılış yazısı noktasız ("HERHANGI BIR DÜĞMEYE BAS"): Oyun büyük harfe çevirirken
+  sistemin bölge ayarını kullanır; SteamOS'un dili ise genellikle İngilizcedir. Steam > Esoteric Ebb >
+  Özellikler > Genel > Başlatma Seçenekleri'ne şunu yazın:
+  HOST_LC_ALL=tr_TR.UTF-8 %command%
+  Geri almak için satırı silin.
 - Kayıt dosyaları: Yama kayıtlarınıza dokunmaz. Yine de beta dalına geçmeden önce kayıtlarınızı
   yedeklemeniz önerilir:
   %USERPROFILE%\AppData\LocalLow\Christoffer Bodegard\Esoteric Ebb\SaveFiles
