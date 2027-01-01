@@ -61,6 +61,13 @@ Steam Deck'te test edildi ve sorunsuz çalışıyor.
 5. Oyun Modu'na dönün, oyunu başlatın: Seçenekler > Dil > Türkçe.
    (İlk açılışta menü İngilizcedir: Options > Language)
    (Steam Deck'te V / B klavye kısayolları yerine Seçenekler menüsünü kullanın.)
+6. Büyük harfli yazılar noktasızsa ("HERHANGI BIR DÜĞMEYE BAS", "DIL", "METIN"):
+   Steam > Esoteric Ebb > Özellikler > Genel > Başlatma Seçenekleri'ne şunu yazın:
+
+   HOST_LC_ALL=tr_TR.UTF-8 %command%
+
+   Neden: Oyun büyük harfe çevirirken sistemin bölge ayarını kullanır; SteamOS'un dili ise
+   genellikle İngilizcedir. Geri almak için satırı silin.
 
 Kaldırma Steam Deck'te de aynıdır: "Turkish" klasörünü silin.
 Steam Cloud kayıtları yamadan etkilenmez.
@@ -93,11 +100,6 @@ SORUN GİDERME
   yazı boyutu / yazı tipi önerileri) İngilizce görünüyor: Bu satırlar yamada Türkçe olarak var; oyun
   bu kutuları mod değişince İngilizce yeniden çiziyor (oyunun kendi davranışı). Seçenekler menüsünü
   kapatıp yeniden açmak ya da oyunu yeniden başlatmak Türkçeye döndürür.
-- Steam Deck'te büyük harfli yazılar noktasız ("HERHANGI BIR DÜĞMEYE BAS", "DIL", "METIN"): Oyun büyük harfe çevirirken
-  sistemin bölge ayarını kullanır; SteamOS'un dili ise genellikle İngilizcedir. Steam > Esoteric Ebb >
-  Özellikler > Genel > Başlatma Seçenekleri'ne şunu yazın:
-  HOST_LC_ALL=tr_TR.UTF-8 %command%
-  Geri almak için satırı silin.
 - Kayıt dosyaları: Yama kayıtlarınıza dokunmaz. Yine de beta dalına geçmeden önce kayıtlarınızı
   yedeklemeniz önerilir:
   %USERPROFILE%\AppData\LocalLow\Christoffer Bodegard\Esoteric Ebb\SaveFiles
