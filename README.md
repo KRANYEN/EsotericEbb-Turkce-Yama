@@ -30,13 +30,13 @@ Esoteric Ebb için **ücretsiz ve resmî olmayan** Türkçe hayran çevirisi. Di
    ```
    Klasörü bulmak için: Steam → Esoteric Ebb'e sağ tık → Yönet → Yerel dosyalara göz at.
    `Turkish` klasörü `Official` ve `Template` klasörlerinin **yanında** durmalı.
-4. Oyunda: **Seçenekler → Dil → Türkçe** (V / B tuşlarıyla da değiştirilebilir).
+4. Oyunda: **Seçenekler → Dil → Türkçe** (ilk açılışta menü İngilizcedir: **Options → Language**; V / B tuşlarıyla da değiştirilebilir).
 
 **Steam Deck:** Masaüstü Modu'nda aynı klasöre kopyalayın. Dahili depolamada yol şudur:
 `/home/deck/.local/share/Steam/steamapps/common/Esoteric Ebb/Esoteric Ebb_Data/StreamingAssets/Localization/`
 `.local` gizli bir klasördür; Dolphin'de Ctrl+H ile görünür. Klasör adı tam olarak `Turkish` olmalı. Ayrıntılar arşivdeki `BENIOKU.txt` dosyasında.
 
-**Steam Deck'te açılış yazısı noktasızsa ("HERHANGI BIR DÜĞMEYE BAS"):** Oyun büyük harfe çevirirken sistemin bölge ayarını kullanır; SteamOS'un dili ise genellikle İngilizcedir. Steam → Esoteric Ebb → Özellikler → Genel → Başlatma Seçenekleri'ne şunu yazın:
+**Steam Deck'te büyük harfli yazılar noktasızsa ("HERHANGI BIR DÜĞMEYE BAS", "DIL", "METIN"):** Oyun büyük harfe çevirirken sistemin bölge ayarını kullanır; SteamOS'un dili ise genellikle İngilizcedir. Steam → Esoteric Ebb → Özellikler → Genel → Başlatma Seçenekleri'ne şunu yazın:
 
 ```
 HOST_LC_ALL=tr_TR.UTF-8 %command%
@@ -96,6 +96,6 @@ Esoteric Ebb ve tüm içeriği geliştiricisine aittir. Bu proje resmî değildi
 
 ### English summary
 
-Unofficial, free Turkish fan translation for **Esoteric Ebb**, built for the 1.3 **localization beta** (Steam beta branch `localization`, v1.3.8l, build 27816357). Copy the `Turkish` folder into `Esoteric Ebb_Data/StreamingAssets/Localization/` and select *Türkçe* in Settings → Language. No game files are modified or included. Tested on Windows and Steam Deck.
+Unofficial, free Turkish fan translation for **Esoteric Ebb**, built for the 1.3 **localization beta** (Steam beta branch `localization`, v1.3.8l, build 27816357). Copy the `Turkish` folder into `Esoteric Ebb_Data/StreamingAssets/Localization/` and select *Türkçe* in Options → Language. No game files are modified or included. Tested on Windows and Steam Deck.
 
 Translated with AI assistance, followed by a full line-by-line literary edit against the English source, independent review of every dialogue edit, and automated checks for tags, variables, numbers and terminology. Not playtested end to end — bug reports are welcome via Issues.

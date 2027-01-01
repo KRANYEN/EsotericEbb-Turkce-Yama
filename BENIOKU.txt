@@ -35,7 +35,7 @@ UYUMLU OYUN SÜRÜMÜ
    "Turkish" klasörü, "Official" ve "Template" klasörlerinin YANINDA durmalıdır, içlerinde değil.
    "Official" klasöründeki dosyaları silmeyin ya da değiştirmeyin.
 
-2. Oyunu başlatın: Seçenekler > Dil > Türkçe.
+2. Oyunu başlatın: Seçenekler > Dil > Türkçe. (İlk açılışta menü İngilizcedir: Options > Language)
    Oyun içinde V / B tuşlarıyla da diller arasında geçiş yapabilirsiniz.
 
 
@@ -59,6 +59,7 @@ Steam Deck'te test edildi ve sorunsuz çalışıyor.
 4. ZIP arşivine sağ tıklayıp "Extract" (Ark) ile açın ve "Turkish" klasörünü "Localization" klasörüne
    kopyalayın. Klasör adı büyük/küçük harfiyle tam olarak "Turkish" olmalıdır (Linux harf duyarlıdır).
 5. Oyun Modu'na dönün, oyunu başlatın: Seçenekler > Dil > Türkçe.
+   (İlk açılışta menü İngilizcedir: Options > Language)
    (Steam Deck'te V / B klavye kısayolları yerine Seçenekler menüsünü kullanın.)
 
 Kaldırma Steam Deck'te de aynıdır: "Turkish" klasörünü silin.
@@ -92,7 +93,7 @@ SORUN GİDERME
   yazı boyutu / yazı tipi önerileri) İngilizce görünüyor: Bu satırlar yamada Türkçe olarak var; oyun
   bu kutuları mod değişince İngilizce yeniden çiziyor (oyunun kendi davranışı). Seçenekler menüsünü
   kapatıp yeniden açmak ya da oyunu yeniden başlatmak Türkçeye döndürür.
-- Steam Deck'te açılış yazısı noktasız ("HERHANGI BIR DÜĞMEYE BAS"): Oyun büyük harfe çevirirken
+- Steam Deck'te büyük harfli yazılar noktasız ("HERHANGI BIR DÜĞMEYE BAS", "DIL", "METIN"): Oyun büyük harfe çevirirken
   sistemin bölge ayarını kullanır; SteamOS'un dili ise genellikle İngilizcedir. Steam > Esoteric Ebb >
   Özellikler > Genel > Başlatma Seçenekleri'ne şunu yazın:
   HOST_LC_ALL=tr_TR.UTF-8 %command%
