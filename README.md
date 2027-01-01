@@ -47,6 +47,7 @@ Esoteric Ebb için **ücretsiz ve resmî olmayan** Türkçe hayran çevirisi. Di
 - Karakter ve yer adları, kaynakta zaten başka dilde olan satırlar ve bazı kısa ünlemler bilinçli olarak özgün bırakıldı.
 - Eski (1.2) kayıtlarda görev ekranındaki tarih İngilizce görünebilir ("1st Day, 8h…"). Bu metin kayıt dosyasında saklı olduğu için yama değiştiremez. 1.3'te oluşan görev güncellemeleri Türkçe görünür ("1. Gün, 11:26").
 - Seçenekler'de "Aydınlık Mod" açılıp kapatıldığında sağdaki örnek kutular İngilizce görünebilir. Bu, oyunun kendi davranışıdır; menüyü kapatıp açmak düzeltir.
+- Steam Deck'te açılış yazısı "HERHANGI BIR DÜĞMEYE BAS" diye noktasız görünebilir. Oyun büyük harfe çevirirken sistemin bölge ayarını kullanır, SteamOS'un dili ise genellikle İngilizcedir. Düzeltmek için Steam → Esoteric Ebb → Özellikler → Genel → Başlatma Seçenekleri'ne şunu yazın: `HOST_LC_ALL=tr_TR.UTF-8 %command%`
 
 ## Çeviri süreci (şeffaflık notu)
 
