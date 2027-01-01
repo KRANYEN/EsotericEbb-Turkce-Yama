@@ -9,7 +9,7 @@ Credit_SoundDesignBy,Ses Tasarımı
 Credit_EditingBy,Kurgu
 Credit_ProductionAssistant,Yapım Asistanı
 Credit_DesignNSupport,Tasarım ve Destek
-Credit_AdditionalCollaborators,Ek Katkıda Bulunanlar
+Credit_AdditionalCollaborators,Diğer Katkıda Bulunanlar
 Credit_SoundtrackMasteredBy,"""Esoteric Ebb OST, Vol. I"" ve ""Vol. II"" albümlerinin masteringi:"
 Credit_ReleasedOnVinylAndStreaming,Plak ve yayın platformlarında çıkaran:
 Credit_PublishedBy,Yayıncı:
@@ -21,7 +21,7 @@ Credit_CompanyManagement,Şirket Yönetimi
 Credit_Finance,Finans
 Credit_VoiceOvers,Seslendirmeler
 Credit_SpecialThanks,Özel Teşekkürler
-Credit_ClosingMessage,"Bu saçma oyunumu satın alan ve oynayan (yasal ya da değil) her bir kişiye KOCAMAN ve İÇTEN bir teşekkür. Son iki yıldır pek çok harika insanla çalışma ayrıcalığına sahip olsam da Esoteric Ebb benim için yalnız bir yolculuk oldu - kimi zaman yorucu, kimi zaman neşeli - ama yalnız. Sekiz yıllık deneme yanılma, eriyen birikimler, kulak asılmayan iyi tavsiyeler ve bir şeyler yerine oturana kadar çaresizce klavyeye vurulan parmaklar. Buna rağmen tüm bunlar, o karanlık odada benimle olmayan herkesin desteği sayesinde mümkün oldu: dostlarım ve oyuncularım, ailem ve meslektaşlarım. İnternette ve gerçek hayatta oyuna, inanmaya değdiğinde ve hele değmediğinde bile inanan herkese: Anlamlı bir şeye doğru didinmeme yardım ettiğiniz için teşekkürler. Umalım ki bir sonraki daha da iyi olsun."
+Credit_ClosingMessage,"Bu saçma oyunumu satın alıp oynayan (yasal yoldan ya da değil) herkese KOCAMAN ve İÇTEN bir teşekkür. Son iki yıldır pek çok harika insanla çalışma ayrıcalığına erişsem de Esoteric Ebb benim için yalnız bir yolculuk oldu - kimi zaman yorucu, kimi zaman neşeli - ama yalnız. Sekiz yıllık deneme yanılma, eriyen birikimler, kulak asılmayan iyi tavsiyeler ve bir şeyler yerine oturana kadar çaresizce klavyeye vurulan parmaklar. Buna rağmen tüm bunlar, o karanlık odada yanımda olmayan herkesin desteği sayesinde mümkün oldu: dostlarım ve oyuncularım, ailem ve meslektaşlarım. İnternette ve gerçek hayatta, oyuna inanmaya değerken inanan, hele değmezken bile inanmayı sürdüren herkese: Anlamlı bir şeye doğru didinmeme yardım ettiğiniz için teşekkürler. Umalım ki bir sonraki daha da iyi olsun."
 Credit_toTheDevelopersOf,şunun geliştiricilerine:
 Credit_Featuring,Rollerde
 Credit_WritingProgrammingDesignBy,"Yazım, Programlama ve Tasarım:"
@@ -33,7 +33,7 @@ Credit_DirectorOfQualityAssurance,Kalite Güvence Direktörü
 Credit_QAOperationsManager,Kalite Güvence Operasyon Müdürü
 Credit_LeadQAProjectManager,Baş Kalite Güvence Proje Yöneticisi
 Credit_QAProjectManager,Kalite Güvence Proje Yöneticisi
-Credit_SeniorCQAAndLnDManager,Kıdemli CQA ve Öğrenme ve Gelişim Müdürü
+Credit_SeniorCQAAndLnDManager,Kıdemli CQA ile Öğrenme ve Gelişim Müdürü
 Credit_QALabManagers,Kalite Güvence Laboratuvar Yöneticileri
 Credit_LearningAndDevelopmentCoordinator,Öğrenme ve Gelişim Koordinatörü
 Credit_LearningAndDevelopmentSpecialists,Öğrenme ve Gelişim Uzmanları
@@ -47,40 +47,42 @@ Setting_Language_Info,"Oyun aslen İngilizce oynanmak üzere yazıldı ve tasarl
 
 <i>İngilizce metni Christoffer Bodegård yazdı.</i>"
 Settings_TwitchIntegration_Title,Twitch Entegrasyonu
-Settings_TwitchIntegration_Info,"Bunu aç, sonra Twitch hesabına bağlan. Böylece diyaloglarda bir sonraki seçimini insanların oylamasına bırakma gibi inanılmaz bir yeteneğe kavuşursun! Yine de onların oyladığını seçmeye asla zorlanmazsın. Demokrasi harika değil mi?"
+Settings_TwitchIntegration_Info,"Bunu aç, sonra Twitch hesabına bağlan. Böylece diyaloglarda bir sonraki seçimini insanların oyuna sunmak gibi inanılmaz bir yeteneğe kavuşursun! Yine de oy verdikleri seçeneği seçmek zorunda değilsin. Demokrasi harika, değil mi?"
 Settings_VoiceOverMode_Title,Seslendirme Modu
-Settings_VoiceOverMode_Info,"Her Şey Seslendirilmiş: Tüm replikleri seslendirme sanatçıları okur.
-Girişler Seslendirilmiş: Her diyaloğun yalnızca ilk kısmı seslendirilir.
-Karakterler Seslendirilmiş: Tüm Çınlamalar sessiz kalır.
-Çınlamalar Seslendirilmiş: Tüm Karakterler sessiz kalır.
-Homurtular (Klasik): Diyaloglara başladığında karakterler bir ses çıkarır. Eski güzel günlerdeki gibi.
+Settings_VoiceOverMode_Info,"Her Şey Seslendirmeli: Tüm replikleri seslendirme sanatçıları okur.
+Girişler Seslendirmeli: Her diyaloğun yalnızca ilk kısmı seslendirilir.
+Karakterler Seslendirmeli: Tüm Çınlamalar sessiz kalır.
+Çınlamalar Seslendirmeli: Tüm Karakterler sessiz kalır.
+Homurtular (Klasik): Diyalog başlattığında karakterler bir ses çıkarır. Eski güzel günlerdeki gibi.
 Seslendirme Yok: Tatlı sessizlik."
 Settings_DmWantsToKillMe_Title,DM Beni Öldürmek İstiyor
 Settings_DmWantsToKillMe_Info,"Bu modu açarsan şu değişiklikler yapılır:
-- DM tüm hasar zarlarını daha yüksek çıkacak şekilde çarpıtır.
+- DM tüm hasar zarlarıyla oynayıp sonuçları yükseltir.
 - Mevcut HP'n ile azami HP'nin toplamından fazla hasar alırsan anında ölürsün.
-- DM tüm zar atışlarını biraz daha boktan olacak şekilde çarpıtır.
-- Özellik artıran iksirler yalnızca bir sonraki Uzun Dinlenmene kadar sürer.
+- DM tüm zar atışlarınla oynayıp sonuçları biraz daha boktan hâle getirir.
+- Özellik artıran iksirler yalnızca bir sonraki Uzun Dinlenmene kadar etki eder.
 - Kilitli zar sınamaları artık Kısa Dinlenmelerde sıfırlanmaz, yalnızca Uzun Dinlenmelerde.
-- Tüm atışların DC değeri Uzmanlık bonusun kadar artar. Yani 2 ya da 3 gibi.
-- Para aldığında ezoterik olarak %50 vergiye tabi tutulursun.
+- Tüm atışların DC değeri Uzmanlık bonusun kadar artar. Yani 2 ya da 3 falan.
+- Eline her para geçtiğinde %50 ezoterik vergi kesilir.
 - Tüm XP %25 azaltılır.
-- DM'in muhtemelen - <i>belki de</i> - kötü bir piç olabileceğine dair uğursuz bir his taşırsın. Sonuna kadar dayanırsan açıkça çok <color=red>saygı</color> kazanırsın."
+- İçine, DM'in muhtemelen - <i>belki de</i> - kötü kalpli bir piç olduğuna dair uğursuz bir his çöker. Sonuna kadar dayanırsan elbette büyük <color=red>saygı</color> kazanırsın."
 Settings_NoSavescumming_Title,Kaydet-Yükle Hilesi Yok
-Settings_NoSavescumming_Info,"Bu modu açarsan tüm zar atışların önceden belirlenir. Yani yeni bir sonuç alabilmek için önce bir atışta başarısız olman gerekir - kaydı yeniden yüklemek işe yaramaz. Elbette istediğin zaman bunu kapatabilirsin. Ayrıca kaydet-yükle hilesi yapmamayı da seçebilirsin. Kaydet-yükle hilesine karşı olduğumdan değil, istediğin gibi oyna! Pasif-agresif değilim! Öyle bakmayı kes!"
+Settings_NoSavescumming_Info,"Bu modu açarsan tüm zar atışların önceden belirlenir. Yani yeni bir sonuç alabilmek için önce bir atışta başarısız olman gerekir - kaydı yeniden yüklemek işe yaramaz. Elbette istediğin zaman bunu kapatabilirsin. Ayrıca kaydet-yükle hilesi yapmamayı da seçebilirsin. Kaydet-yükle hilesine karşı olduğumdan değil, istediğin gibi oyna! Pasif-agresif değilim! Bana öyle bakıp durma!"
 Settings_BalancedDice_Title,Dengeli Zarlar
 Settings_BalancedDice_Info,"Bu mod, arka arkaya birkaç doğal 1 ya da doğal 20 atma ihtimalini azaltır."
 Settings_NoStressMode_Title,Stres Yok Modu
-Settings_NoStressMode_Info,"Ezoterik Cezir'de zaman, seçim gününden önce yapman gereken her şeyi yapabilmen için dengelenmiştir. Ancak yalnızca belirli günlerde ve zaman dilimlerinde tamamlanabilen birkaç görev ve olay vardır. Bu modu açarsan zaman biraz daha yavaş akar. Olur da saat yüzünden strese giren oyunculardansan diye."
+Settings_NoStressMode_Info,"Esoteric Ebb'de zaman, seçim gününden önce yapman gereken her şeyi yapabileceğin şekilde dengelenmiştir. Ancak yalnızca belirli günlerde ve saat aralıklarında tamamlanabilen birkaç görev ve olay vardır. Bu modu açarsan zaman biraz daha yavaş akar. Olur da saat yüzünden strese giren oyunculardansındır diye."
 Settings_NoAnimations_Title,Anında Metin
 Settings_NoAnimations_Info,Diyalog arayüzündeki tüm animasyonları ve otomatik kaydırmayı kaldırır.
 Settings_Limit_Unlimited,Sınırsız
 Settings_QuickSaveLimit_Title,Hızlı Kayıt Sınırı
-Settings_QuickSaveLimit_Info,Tutabileceğin Hızlı Kayıt sayısına bir sınır koy. Bunlar F5 tuşuyla oluşturulur. Hızlı yükleme F9 ile.
+Settings_QuickSaveLimit_Info,Tutabileceğin Hızlı Kayıt sayısına bir sınır koy. Bunlar F5 tuşuyla oluşturulur. Hızlı yüklemek için F9'a bas.
 Settings_AutoSaveLimit_Title,Otomatik Kayıt Sınırı
 Settings_AutoSaveLimit_Info,Tutabileceğin Otomatik Kayıt sayısına bir sınır koy. Bunlar bir diyalogdan çıktığında ya da yeni bir alana girdiğinde oluşturulur.
+Settings_DisplayBorder_Title,Ekran Kenar Payı
+Settings_DisplayBorder_Info,"Ekranın kenarında görünmeyen bir şey varsa arayüzü ölçeklemek için bunu değiştir. Kısacası, köşelerdeki ögelerin ekranın kenarına değdiğinden emin ol. Çoğu durumda en yüksek değerde bırakman yeterli."
 Settings_Lightmode_Title,Aydınlık Mod
-Settings_Lightmode_Info,Parlak bir arka plan ve koyu metin tercih ediyorsan diyalog arayüzünün rengini ters çevirmek için bunu aç.
+Settings_Lightmode_Info,Açık renk arka plan ve koyu metin tercih ediyorsan diyalog arayüzünün renklerini ters çevirmek için bunu aç.
 Settings_UISize_Title,Arayüz Boyutu
 Settings_UISize_Info,Arayüzdeki küçük metinleri okumakta zorlanıyorsan büyük ya da çok büyük olarak ayarla.
 Settings_ColorblindMode_Title,Renk Körü Modu
@@ -95,19 +97,19 @@ Settings_Resolutions_Info,Monitörüne göre bir çözünürlük seç.
 Settings_RefreshRate_Title,Yenileme Hızı
 Settings_RefreshRate_Info,Bir yenileme hızı seç.
 Settings_AudioInBackground_Title,Arka Planda Ses
-Settings_AudioInBackground_Info,"Başka pencereye geçtiğinde falan, sesin burada çalıp çalmayacağını seç falan."
+Settings_AudioInBackground_Info,"Başka pencereye falan geçtiğinde ses çalmaya devam etsin mi etmesin mi, onu seç falan."
 Settings_MasterVolumeSlider_Title,Ana Ses Düzeyi
-Settings_MasterVolumeSlider_Info,Oyundaki tüm seslerin çıkışını denetler.
+Settings_MasterVolumeSlider_Info,Oyundaki tüm seslerin düzeyini ayarlar.
 Settings_MusicVolumeSlider_Title,Müzik Ses Düzeyi
-Settings_MusicVolumeSlider_Info,Oyundaki tüm müziğin çıkışını denetler.
+Settings_MusicVolumeSlider_Info,Oyundaki tüm müziklerin ses düzeyini ayarlar.
 Settings_AmbientVolumeSlider_Title,Ortam Ses Düzeyi
-Settings_AmbientVolumeSlider_Info,Genel arka plan seslerinin çıkışını denetler.
+Settings_AmbientVolumeSlider_Info,Genel arka plan seslerinin düzeyini ayarlar.
 Settings_EnvironmentVolumeSlider_Title,Dünya Ses Düzeyi
-Settings_EnvironmentVolumeSlider_Info,Konuma özgü seslerin çıkışını denetler.
+Settings_EnvironmentVolumeSlider_Info,Konuma özgü seslerin düzeyini ayarlar.
 Settings_VoiceVolumeSlider_Title,Seslendirme Ses Düzeyi
-Settings_VoiceVolumeSlider_Info,Oyundaki seslendirmelerin çıkışını denetler.
+Settings_VoiceVolumeSlider_Info,Oyundaki seslendirmelerin ses düzeyini ayarlar.
 Settings_UIVolumeSlider_Title,Arayüz Ses Düzeyi
-Settings_UIVolumeSlider_Info,"Düğme, envanter ve diğer arayüz seslerinin çıkışını denetler."
+Settings_UIVolumeSlider_Info,"Düğme, envanter ve diğer arayüz seslerinin düzeyini ayarlar."
 Keybind_ConfirmDelete,Bu tuş ataması kaldırılsın mı?
 Keybind_DuplicateWarning,Zaten başka bir eyleme atanmış.
 Settings_Keybinding_Title,Tuş Atamaları
@@ -116,9 +118,9 @@ Settings_Keybinding_Primary,Birincil
 Settings_Keybinding_Alternate,Alternatif
 Settings_Keybinding_Controller,Kumanda
 Settings_ResetKeybindings_Title,Tuş Atamalarını Sıfırla
-KeybindInfo_Primary,Birincil için bir giriş seç.
-KeybindInfo_Alternate,Alternatif için bir giriş seç.
-KeybindInfo_Controller,Kumanda için bir giriş seç.
+KeybindInfo_Primary,Birincil atama için bir tuş seç.
+KeybindInfo_Alternate,Alternatif atama için bir tuş seç.
+KeybindInfo_Controller,Kumanda için bir tuş seç.
 Keybind_Move,Hareket
 Keybind_Move_Up,Yukarı Git
 Keybind_Move_Down,Aşağı Git
@@ -171,21 +173,21 @@ Settings_DialogFonts_Title,Diyalog Yazı Tipleri
 Settings_ResetKeybindingsPopup_Header,"Tuş Atamaları Sıfırlansın mı?
 "
 Settings_ResetPopup_Header,Ayarlar Sıfırlansın mı?
-Settings_Examples_TinyText,Bu kadar KÜÇÜK yazıyı nasıl okuyabiliyorsun?
-Settings_Examples_OstDialog,"Küçük pençeli ayaklarını kıpırdatan kobold, soğuk, ürkmeyen sarı gözleriyle her hareketini izliyor."
-Settings_Examples_RecommendedTextSize,"""Cezir'i oynarken metin boyutunu 24 yapıyorum. Ama sana en rahat gelen boyutu seçmeni öneririm."""
+Settings_Examples_TinyText,Bu kadar KÜÇÜCÜK yazıyı nasıl okuyabiliyorsun ki?
+Settings_Examples_OstDialog,"Kobold küçük pençeli ayaklarını kıpırdatırken soğuk, kırpılmayan sarı gözleriyle her hareketini izliyor."
+Settings_Examples_RecommendedTextSize,"""Ebb'i oynarken metin boyutunu 24 yapıyorum. Ama sana en rahat gelen boyutu seçmeni öneririm."""
 Settings_Examples_RecFont_Question,"""Hangi yazı tipini seçmeliyim?"""
-Settings_Examples_RecFont_Info,"""Önerilen yazı tipi <i>Averia Serif</i>. Oyun içinde yazı tiplerini klavyede <b>N veya M</b> tuşuna basarak ya da oyun kolunda <b>Sol/Sağ Çubuğa</b> basarak değiştirebilirsin."""
+Settings_Examples_RecFont_Info,"""Önerilen yazı tipi <i>Ebberia</i>. Oyun içinde yazı tiplerini klavyede <b>N veya M</b> tuşuna basarak ya da oyun kolunda <b>Sol/Sağ Çubuğa</b> basarak değiştirebilirsin."""
 Settings_Examples_RecFont_Choice1,"""Bana ne yapacağımı söyleyemezsin."""
 Settings_Examples_RecFont_Choice2,"""36 yazı boyutuyla oynarım, yüzümü de ekrandan yaklaşık 3 inç uzakta tutarım."""
-Settings_Examples_RecFont_Choice3,"""Averia iyi iş görür herhalde."""
+Settings_Examples_RecFont_Choice3,"""Ebberia iyi iş görür herhalde."""
 Settings_Examples_RecFont_Choice4,"""Tamam."" (Ayrıl.)"
 Settings_RefreshRate_Unlimited,SINIRSIZ
 Settings_RefreshRate_VSync,VSYNC
-Settings_VoiceOverMode_Option1,Her Şey Seslendirilmiş
-Settings_VoiceOverMode_Option2,Girişler Seslendirilmiş
-Settings_VoiceOverMode_Option3,Karakterler Seslendirilmiş
-Settings_VoiceOverMode_Option4,Çınlamalar Seslendirilmiş
+Settings_VoiceOverMode_Option1,Her Şey Seslendirmeli
+Settings_VoiceOverMode_Option2,Girişler Seslendirmeli
+Settings_VoiceOverMode_Option3,Karakterler Seslendirmeli
+Settings_VoiceOverMode_Option4,Çınlamalar Seslendirmeli
 Settings_VoiceOverMode_Option5,Homurtular (Klasik)
 Settings_VoiceOverMode_Option6,Seslendirme Yok
 Settings_FontSize_Option1,Normal
@@ -233,7 +235,7 @@ Menu_QuestTree_ChooseFeat,Hüner Seç
 Menu_QuestTree_ForgoFeat,Hünerden Vazgeç
 Menu_QuestTree_QP_Show,- Görev Dalını Göster -
 Menu_QuestTree_QP_Hide,- Açılan Hüneri Göster -
-Menu_QuestTree_TakeRoot,Kök Salmak
+Menu_QuestTree_TakeRoot,Kök Sal
 Menu_QuestTree_Completed,TAMAMLANDI
 Menu_CharacterCreation_Lore,Bilgi
 Menu_CharacterCreation_Uses,Kullanım
@@ -255,27 +257,27 @@ Loading_Desc_DiceChecks,"d20 at. DC'ye (Zorluk Derecesi) eşit veya daha yüksek
 
 Başarısızlık çoğu zaman başarıdan daha ilginç olabilir. Zardan korkma."
 Loading_Title_LockedChecks,Kilitli Sınamalar
-Loading_Desc_LockedChecks,"Bazı Zar Sınamaları birden fazla kez denenebilir, ancak Kısa Dinlenme ya da Uzun Dinlenme başına yalnızca bir kez deneyebilirsin.
+Loading_Desc_LockedChecks,"Bazı Zar Sınamaları birden fazla kez denenebilir, ancak Kısa Dinlenme ya da Uzun Dinlenme başına yalnızca bir deneme hakkın vardır.
 
-Jor Kırığı ile kilidini açmadıkça."
+Tabii kilidini bir Jor Kırığı ile açmazsan."
 Loading_Title_AbilityScore,Yetenek Puanları
 Loading_Desc_AbilityScore,"Yetenek Puanları becerilerini temsil eder. 
 
 Ortalama 10'dur.
 
-15'in üzeri olağanüstüdür. 20'nin üzeri yarı tanrıların alanıdır.
+15'in üzeri olağanüstüdür. 20'nin üzeri yarı tanrılara özgüdür.
 
 5'in altı, temel işleri bile yapamamak demektir. Herhangi bir Yetenek Puanı 0'a düşerse anında ölürsün.
 
-Ancak ekipmanının getirdiği değiştiriciler bu becerilere sayılmaz. Bunun ne anlama geldiğini hayal etmek sana kalmış."
+Ancak ekipmanından gelen değiştiriciler bu becerilere dahil değildir. Bunun ne anlama geldiğini hayal etmek sana kalmış."
 Loading_Title_Chimes,Çınlamalar
-Loading_Desc_Chimes,"Yetenek Puanların diyaloglar sırasında seninle konuşur. Bunlara Çınlamalar denir.
+Loading_Desc_Chimes,"Yetenek Puanların diyaloglar sırasında seninle konuşur. Bunlara Çınlama denir.
 
 DC şartı olan Çınlamalar yalnızca Yetenek Puanın DC'ye eşit ya da ondan yüksekse görünür.
 
 FC şartı olan Çınlamalar ise puanın daha düşükse görünür."
 Loading_Title_AbilityScoreMod,Yetenek Puanı Değiştiricileri
-Loading_Desc_AbilityScoreMod,"Zar attığında, yetenek puanlarına dayalı bir değiştirici her zaman eklenir.
+Loading_Desc_AbilityScoreMod,"Zar attığında sonuca her zaman yetenek puanlarına bağlı bir değiştirici eklenir.
 
 "
 Loading_Title_DifficultyClass,Zorluk Dereceleri
@@ -289,9 +291,9 @@ Loading_Desc_DialogChoices,"Üç tür diyalog seçeneği vardır.
 
 3. (Gerçekleştirilen eylemler.)</color>
 
-Bazı seçenekler bunların bir kısmını ya da tamamını birleştirir."
+Bazı seçeneklerde bunların birkaçı ya da tümü bir arada bulunur."
 Loading_Title_HiddenDialogChoices,Gizli Diyalog Seçenekleri
-Loading_Desc_HiddenDialogChoices,Şartları karşılamıyorsan bazı diyalog seçenekleri gizlenir. Ama endişelenme. EBB'de tüm yollara aynı anda erişmen hiçbir zaman beklenmez.
+Loading_Desc_HiddenDialogChoices,Şartları karşılamıyorsan bazı diyalog seçenekleri gizlenir. Ama endişelenme. EBB'de tüm yollara tek seferde erişmen zaten beklenmiyor.
 Loading_Title_SpellCasting,Büyü Yapma
 Loading_Desc_SpellCasting,"İlahi güce kanal olduğun için Ruhban büyüleri yapabilirsin.
 
@@ -301,35 +303,35 @@ Bazı büyülerin sonuçları olabilir. Bazıları zar atışı gerektirir. Büy
 Loading_Title_SituationalSpells,Duruma Bağlı Büyüler
 Loading_Desc_SituationalSpells,"Bazı büyüler yalnızca belirli durumlarda yapılabilir. Duruma bağlı büyüler önüne çıktığında, güçlü ve bazen riskli alternatif yollar sunabilirler."
 Loading_Title_SpellConcentration,Büyü Konsantrasyonu
-Loading_Desc_SpellConcentration,"Bazı büyüler Konsantrasyon sürdürmeni gerektirir. Aynı anda yalnızca tek bir büyüye konsantre olabilirsin.
+Loading_Desc_SpellConcentration,"Bazı büyüler Konsantrasyonunu korumanı gerektirir. Aynı anda yalnızca tek bir büyüye konsantre olabilirsin.
 
-Yeterince hasar alırsan, normalde konsantrasyonunu korumak için bir Dayanıklılık Sınaması geçmen gerekir. Senin içinse bu pek sorun gibi görünmüyor.
+Yeterince hasar alırsan, normalde konsantrasyonunu korumak için bir Dayanıklılık Sınamasını geçmen gerekir. Ama görünüşe bakılırsa senin böyle bir derdin yok.
 
 Bir büyünün süresi dolduğunda ya da konsantrasyonunu kaybettiğinde büyü sona erer."
 Loading_Title_SpellScrolls,Büyü Parşömenleri
-Loading_Desc_SpellScrolls,"Normalde büyü kullananlar, büyülerin tek kullanımlık hâllerini yapmak için büyü parşömenlerini tüketir.
+Loading_Desc_SpellScrolls,"Normalde büyü kullananlar, bir büyüyü tek seferliğine yapmak için büyü parşömeni tüketir.
 
-Sen ise büyü parşömenlerini her türlü büyüyü ezberlemek için kullanırsın. Saniyeler içinde. O kadar iyisin."
+Sen ise büyü parşömenlerini her türlü büyüyü ezberlemek için kullanırsın. Saniyeler içinde. İşte o kadar iyisin."
 Loading_Title_PreparingSpells,Büyüleri Hazırlama
 Loading_Desc_PreparingSpells,"Büyü yapabilmek için önce onları hazırlaman gerekir.
 
 Arkan Ruhban olarak büyü hazırlamak için bir MABET'e gitmelisin.
 
-<i>Hazırlanan büyü sayın için formül.</i>
+<i>Hazırlayabileceğin büyü sayısının formülü:</i>
 <b>2 + seviyen + Zekâ değiştiricin.</b>"
 Loading_Title_SpellLevels,Büyü Seviyeleri
-Loading_Desc_SpellLevels,"Büyülerin gücü seviyeyle ölçülür. 3. seviyenin üzerindeki büyüler bu günlerde giderek nadirleşiyor.
+Loading_Desc_SpellLevels,"Büyülerin gücü seviyeyle ölçülür. 3. seviyenin üzerindeki büyüler bugünlerde giderek nadirleşiyor.
 
-Tarihte ölümlü eller 9. seviyeye kadar büyüleri yapabilmiştir."
+Tarih boyunca ölümlüler 9. seviyeye kadar olan büyüleri yapabilmiştir."
 Loading_Title_SpellSlots,Büyü Yuvaları
-Loading_Desc_SpellSlots,"Ruhban seviyene bağlı olarak, büyü yapmaya ancak belli sayıda gücün yeter.
+Loading_Desc_SpellSlots,"Gücün, Ruhban seviyene bağlı olarak yalnızca belli sayıda büyü yapmaya yeter.
 
 Bu, Büyü Yuvası sayısıyla ölçülür.
 
 Harcadığın Büyü Yuvalarını Uzun Dinlenme yaparak ya da belli maddeler tüketerek geri kazanırsın."
-Loading_Desc_Cantrips,"Temel büyüler Büyü Yuvası harcamayan küçük büyülerdir. Bu yüzden istediğin zaman, dilediğin gibi serbestçe yapılabilirler.
+Loading_Desc_Cantrips,"Temel büyüler Büyü Yuvası harcamayan küçük büyülerdir. Bu yüzden onları istediğin zaman, dilediğin kadar yapabilirsin.
 
-Birçok kişi, normalde büyü yapan sayılmayanlar bile, gündelik hayatta temel büyüler kullanır."
+Birçok kişi, normalde büyü kullanan sayılmayanlar bile, gündelik hayatta temel büyülerden yararlanır."
 Loading_Title_DeathSaving,Ölüm Kurtulma Zarları
 Loading_Desc_DeathSaving,"HP'n 0'a düştüğünde Ölüm Kurtulma Zarı atmaya başlarsın.
 
@@ -341,30 +343,30 @@ Loading_Desc_DeathSaving,"HP'n 0'a düştüğünde Ölüm Kurtulma Zarı atmaya 
 
 "
 Loading_Title_LevelUp,Seviye Atla
-Loading_Desc_LevelUp_Above,Belirli deneyim eşiklerine ulaştıkça seviye atlayabilirsin. Seviye atlayarak şunları kazanırsın:
+Loading_Desc_LevelUp_Above,Belirli deneyim eşiklerine ulaştıkça seviye atlayabilirsin. Seviye atladığında şunları kazanırsın:
 Loading_Desc_LevelUp_Below,Her iki seviyede bir ayrıca 1 ek İlahi Kanal hakkı kazanırsın.
 Loading_Desc_LevelUp_Gain_1,1 Yetenek Puanı artışı
 Loading_Desc_LevelUp_Gain_2,Dayanıklılık değiştiricine göre artan Can Puanı
 Loading_Desc_LevelUp_Gain_3,Artan Büyü Yuvası sayısı.
 Loading_Desc_LevelUp_Gain_4,Artan Uzmanlık bonusu
 Loading_Desc_LevelUp_Gain_5,Artan Can Zarı
-Loading_Desc_Experience,"Görevleri tamamlayarak, karşılaşmalar başlatarak, yankesicilik yaparak ve şehirdeki insanlarla sadece konuşarak deneyim kazanırsın.
+Loading_Desc_Experience,"Görevleri tamamlayarak, karşılaşmalar başlatarak, yankesicilik yaparak, hatta yalnızca şehirdeki insanlarla konuşarak deneyim kazanırsın.
 
 
 
 "
 Loading_Title_ClericSubclass,Ruhban Alt Sınıfı
-Loading_Desc_ClericSubclass,"Arkan Ruhban olarak oynuyorsun. Bu, normalde yalnızca Büyücülere, Druidlere ve benzerlerine açık olan her okuldan ya da türden büyüyü öğrenmeni sağlar.
+Loading_Desc_ClericSubclass,"Arkan Ruhban olarak oynuyorsun. Bu sayede normalde yalnızca Büyücülere, Druidlere ve benzerlerine açık olan her okuldan ve türden büyüyü öğrenebilirsin.
 
 Tamamen dışlanmamanın tek nedeni bu yeteneğin."
 Loading_Title_Proficiency,Uzmanlık
-Loading_Desc_Proficiency,"İki yetenek puanında uzmansın. Bu, o yetenek puanlarını kullanan tüm Zar Sınamalarına Uzmanlık bonusunu eklemeni sağlar.
+Loading_Desc_Proficiency,"İki yetenek puanında uzmansın. Bu sayede o yetenek puanlarını kullanan tüm Zar Sınamalarına Uzmanlık bonusunu eklersin.
 
-Uzmanlık bonusun, Ruhban seviyenle aynıdır."
+Uzmanlık bonusun Ruhban seviyene eşittir."
 Loading_Title_Accessories,Aksesuarlar
-Loading_Desc_Accessories,"Aksesuar olarak üç rastgele ıvır zıvır kuşanabilirsin. Bazen büyülüdürler, bazen değil.
+Loading_Desc_Accessories,"Aksesuar olarak üç parça ıvır zıvır kuşanabilirsin. Bunlar bazen büyülüdür, bazen değildir.
 
-Bunlar yetenek puanlarını artırabilir ya da azaltabilir. Diyaloglarda benzersiz etkiler de verebilir ve senin için alternatif yolların kilidini açabilirler."
+Yetenek puanlarını artırabilir ya da azaltabilirler. Ayrıca diyaloglarda benzersiz etkiler sağlayabilir ve sana alternatif yollar açabilirler."
 Loading_Title_Weapons,Silahlar
 Loading_Desc_Weapons,"Bir silah kuşanabilirsin. Karşılaşmalarda kullanılamasalar da sana özgüven verebilir, Yetenek Puanlarını değiştirebilir ve şık bir görünüm kazandırabilirler."
 Loading_Title_Spellbooks,Büyü Kitapları
@@ -376,7 +378,7 @@ Loading_Desc_Helmets,Miğferini çıkaramazsın. Ancak onu başka şık ve güç
 Loading_Title_DivineIntervention,İlahi Müdahale
 Loading_Desc_DivineIntervention,"Bir Ruhban olarak İlahi Müdahale denen efsanevi olayı çok iyi bilirsin. Tanrılarıyla yeterince güçlü bağ kurabilen Ruhbanların, ihtiyaç anında tanrılarını çağırabildiği söylenir.
 
-Tabii sen böyle bir şeyi hayal edemeyecek kadar zayıfsın."
+Tabii sen böyle bir şeyin hayalini bile kuramayacak kadar zayıfsın."
 Loading_Title_EsotericEvents,Ezoterik Olaylar
 Loading_Desc_EsotericEvents,"Jor'un Telleri kaotiktir ve çoğu zaman tuhaf biçimlerde çözülür. İç Yön'e doğru ilerledikçe Ezoterik Olaylar'a - gerçekliğin çöktüğü tuhaf olaylara - ve varoluş yasalarının yeniden yazıldığı koca bölgeler olan Ezoterik Ceplere daha sık tanık olursun.
 
@@ -386,7 +388,7 @@ Loading_Desc_QuestingTree,"Görev Ağacı, yolculuğun boyunca tamamlayabileceğ
 
 Her büyük görevi tamamladığında, kendinle tartışarak benzersiz bir hüner açabilirsin. Ama dikkat: hangi hüneri alacağını hem görevdeki hem de o tartışmadaki seçimlerin belirler."
 Loading_Title_Feats,Hünerler
-Loading_Desc_Feats,"Büyük bir görevi tamamlamak bir Hüner açar. Görev sırasında yaptığın seçimler hangi Hüneri alacağını belirler.
+Loading_Desc_Feats,"Büyük bir görevi tamamladığında bir Hüner açılır. Görev sırasında yaptığın seçimler hangi Hüneri alacağını belirler.
 
 Aynı anda 4 Hüner etkin tutabilirsin. Hünerlerini istediğin zaman değiştirebilirsin."
 Loading_Title_Journal,Günlük
@@ -394,31 +396,31 @@ Loading_Desc_Journal,"Günlüğünde Ruhbanın çizdiği bir harita görebilirsi
 
 Diyaloglardaki bağlantılara tıklayarak yolculuğun boyunca topladığın Sözlük Girdilerinin listesini de burada bulabilirsin."
 Loading_Title_Exhaustion,Bitkinlik
-Loading_Desc_Exhaustion,"Bir Ölüm Kurtulma Zarı çekişmesini kazanırsan bir seviye Bitkinlik kazanırsın.
+Loading_Desc_Exhaustion,"Bir Ölüm Kurtulma Zarı mücadelesini kazanırsan bir seviye Bitkinlik alırsın.
 
-Her Bitkinlik seviyesi tüm Zar Sınamalarına -1 verir. 10 Bitkinlik seviyesine ulaşırsan ölürsün.
+Her Bitkinlik seviyesi tüm Zar Sınamalarına -1 olarak yansır. Bitkinliğin 10. seviyeye ulaşırsa ölürsün.
 
-Başarılı bir Uzun Dinlenme yaparsan Bitkinlikler silinir. Şafaktan önce Uzun Dinlenme yapmazsan 6 seviye Bitkinlik alırsın."
+Başarılı bir Uzun Dinlenme yaparsan Bitkinliğin silinir. Şafaktan önce Uzun Dinlenme yapmazsan 6 seviye Bitkinlik alırsın."
 Loading_Title_Pickpocket,Yankesicilik
-Loading_Desc_Pickpocket,"Bazı eşyalar korunuyor. Onları yağmalamak için bir yetenek sınamasını geçmen gerekir.
+Loading_Desc_Pickpocket,"Bazı eşyaların başında bekleyen vardır. Onları yürütmek için bir yetenek sınamasını geçmen gerekir.
 
-Başarısız olursan yakalanabilirsin. Yakalanırsan kendini açıklamaya hazırlan. Hiç hoş olmayacak."
+Başarısız olursan yakalanabilirsin. Yakalanırsan hesap vermeye hazır ol. Hiç hoş olmayacak."
 Loading_AbilityScore_Mod,DEĞ
 Loading_AbilityScore_Short,PUAN
 Intro_Message_1,Tarihteki ilk seçime beş gün var.
 Intro_Message_2,"Şehrin göbeğinde bir patlama oluyor.
 Kimse uğraşmak istemiyor. O yüzden <i>seni</i> gönderiyorlar."
 Intro_Message_Comment_1,Hayal edilebilecek en APTAL Ruhban.
-Intro_Message_Comment_2,Sırf kas - tam da bu şehrin ihtiyacı olan.
+Intro_Message_Comment_2,Sırf kas - tam da bu şehre lazım olan şey.
 Intro_Message_3,Görevlerini istediğin sırayla tamamla.
 Intro_Message_3.1,İlginç seçimler yapmaktan korkma.
 Intro_Message_3.2,Ve <color=#8C5D28>midenin sesini</color> dinlemeyi unutma.
 Intro_Message_4,Kampanya seni 1. seviyeden 6. seviyeye taşıyacak. Yaklaşık 5 ila 8 oturum oynayacağız.
-Intro_Message_5,"Bunu bir araya getirmek uzun bir yolculuktu.
+Intro_Message_5,"Bunu ortaya çıkarmak uzun bir yolculuktu.
 Umarım güzel vakit geçirirsin.
 <i>-Chris</i>"
 Intro_Message_Comment_Finish,(Ve sık sık kaydetmeyi unutma. Resmen HİÇ canın yok.)
-SpellTutorial,"<b>Büyü Hazırlama</b>. Sağda, kullanabileceğin tüm büyülerin bir listesini görebilirsin. Büyü yapabilmek için önce şehre dağılmış mabetlere yaklaşarak onları hazırlaman gerekir. Hazırlamak istediğin her büyü için sağdaki boş yuvasını doldur. Bir büyüyü yalnızca karşılık gelen seviyede kullanılabilir bir Büyü Yuvası bulunuyorsa hazırlayabilirsin.
+SpellTutorial,"<b>Büyü Hazırlama</b>. Sağda, kullanabileceğin tüm büyülerin listesini görebilirsin. Büyü yapabilmek için önce şehrin dört bir yanındaki mabetlere giderek onları hazırlaman gerekir. Hazırlamak istediğin her büyü için sağdaki boş yuvasını doldur. Bir büyüyü hazırlayabilmen için o seviyede kullanılabilir bir Büyü Yuvası bulunmalı.
 
-<b>Büyü Yuvaları</b>. Sol altta mevcut Büyü Yuvalarını görebilirsin. Her daire, bir büyü yapmak için harcayabileceğin bir yuvayı temsil eder. Büyüleri yalnızca bir kullanım yeri olduğunda yapabilirsin. Bir büyü diyaloglardaki belirli durumlarda yapılabiliyorsa, o büyünün büyü karosu düğmesi yanar. Büyü karosu düğmeleri, büyülerini hazırlamayı bitirdiğinde Büyü Yuvalarının yanında bulunur."
+<b>Büyü Yuvaları</b>. Sol altta mevcut Büyü Yuvalarını görebilirsin. Her daire, büyü yapmak için harcayabileceğin bir yuvayı gösterir. Büyüleri yalnızca işe yarayacakları bir durum olduğunda yapabilirsin. Diyaloglarda belirli bir durumda yapılabilecek bir büyü varsa o büyünün düğmesi yanar. Büyülerini hazırlamayı bitirdiğinde büyü düğmelerini Büyü Yuvalarının yanında bulabilirsin."
 DicePart_vs,vs

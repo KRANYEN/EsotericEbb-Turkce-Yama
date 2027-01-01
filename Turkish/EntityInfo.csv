@@ -1,6 +1,6 @@
 ID,Speaker,TR
 EntityDescription_0,OBJ,Bir altcüce.
-EntityDescription_1,OBJ,Bir cüce rıhtımın öte yanına bakıyor.
+EntityDescription_1,OBJ,Bir cüce rıhtımı seyrediyor.
 EntityDescription_2,OBJ,Bir Varlık.
 EntityDescription_3,OBJ,"Sıradan, dev olmayan bir yengeç."
 EntityDescription_4,OBJ,Bir başka işçi.
@@ -21,7 +21,7 @@ EntityDescription_18,OBJ,Minik bir ilksel ruh.
 EntityDescription_19,OBJ,Heybetli bir figür.
 EntityDescription_20,OBJ,Bir karakter.
 EntityDescription_21,OBJ,Bir varlık. Hiç de ilginç değil.
-EntityDescription_22,OBJ,Minicik bir kulübe. Bacakları var. Artık her şeyi gördün!
+EntityDescription_22,OBJ,Minicik bir kulübe. Bacakları var. Artık görmediğin şey kalmadı!
 EntityDescription_23,OBJ,Bir fikir.
 EntityDescription_24,OBJ,Su burada tuhaf hareket ediyor.
 EntityDescription_25,OBJ,Bir ızgara mı? Bir de sandıklar?
@@ -44,7 +44,7 @@ EntityDescription_41,OBJ,Bu kazanda bir şey var...
 EntityDescription_42,OBJ,Burada bir Jelatinimsi Küp var.
 EntityDescription_43,OBJ,Uğursuz.
 EntityDescription_44,OBJ,Başsız bir ceset. Bir tür... <i>düzenbaza</i> benziyor.
-EntityDescription_45,OBJ,Ölü bir savaşçı. Besbelli boğulmuş. Yalnızca parçaları dışarıda kalmış.
+EntityDescription_45,OBJ,Ölü bir savaşçı. Besbelli boğulmuş. Yalnızca birkaç yeri dışarıda kalmış.
 EntityDescription_46,OBJ,Evet. Burada gizli bir geçit var.
 EntityDescription_47,OBJ,Sapların ucundaki gözleriyle sana bakıyor.
 EntityDescription_48,OBJ,Bir salyangoz kabuğu. Yolu tıkıyor.
@@ -75,14 +75,14 @@ EntityDescription_72,OBJ,Bu taşlaşmış büyücüde ilginç bir şey var.
 EntityDescription_73,OBJ,<i>Taklitçi Değil.</i>
 EntityDescription_74,OBJ,Garip bir kutu bu.
 EntityDescription_75,OBJ,<i>Tabii</i>. Güvenli görünüyor.
-EntityDescription_76,OBJ,"Tamam, peki. Aslında güvenli."
+EntityDescription_76,OBJ,"Tamam, peki. Gerçekten güvenli."
 EntityDescription_77,OBJ,Bir büyü!
 EntityDescription_78,OBJ,Bu duvar...
-EntityDescription_79,OBJ,Ah?
-EntityDescription_80,OBJ,Ah...?
+EntityDescription_79,OBJ,Aa?
+EntityDescription_80,OBJ,Aa...?
 EntityDescription_81,OBJ,Bunda sıradan ceset tozundan başka bir şey de var...
-EntityDescription_82,OBJ,Başka bir çağdan cenaze törenleri.
-EntityDescription_83,OBJ,Hâlâ insanlardan kalma.
+EntityDescription_82,OBJ,Başka bir çağın cenaze törenleri.
+EntityDescription_83,OBJ,Yine de insanlardan kalma.
 EntityDescription_84,OBJ,İlahi Çağ'dan bir duvar resmi.
 EntityDescription_85,OBJ,Bu taş tabut...
 EntityDescription_86,OBJ,Ahşap bir tabut. Çürüyor.
@@ -94,19 +94,19 @@ EntityDescription_91,OBJ,Bir savaşçının mezarı. İçi boş. Yalnızca...
 EntityDescription_92,OBJ,Bir okçunun kriptası. Boş.
 EntityDescription_93,OBJ,Garip bir kitap.
 EntityDescription_94,OBJ,O mantarın altında bir kadın var.
-EntityDescription_95,OBJ,Konuşmaları çok yüksek sesli.
+EntityDescription_95,OBJ,Çok yüksek sesle konuşuyorlar.
 EntityDescription_96,OBJ,Goblinler bu sabah çok çalışıyor.
 EntityDescription_97,OBJ,Herif işine odaklanmış.
-EntityDescription_98,OBJ,Ortadaki bir kaya.
+EntityDescription_98,OBJ,Ortada bir kaya.
 EntityDescription_99,OBJ,Eyvah. Bu yasa dışı bir büyü. Gerçi işe yarayabilir...
 EntityDescription_100,OBJ,"Bu, üstünde mantar olan bir sopadan ibaret."
 EntityDescription_101,OBJ,Mantarlar!
 EntityDescription_102,OBJ,Mağara resimleri mi?
 EntityDescription_103,OBJ,Bu bir ezoterik cep. Uzak dur.
-EntityDescription_104,OBJ,"Bak, bir Jelatinimsi Küp parçası! Yeterince dost canlısı görünüyor."
+EntityDescription_104,OBJ,"Bak, bir Jelatinimsi Küp parçası! Epey dost canlısı görünüyor."
 EntityDescription_105,OBJ,<i>Lisa'nın Serbest Cadılık ve Kehanet Hizmetleri.</i>
 EntityDescription_106,OBJ,Hayaletimsi bir teber.
-EntityDescription_107,OBJ,Buraya atlayabilirsin.
+EntityDescription_107,OBJ,Buradan aşağı atlayabilirsin.
 EntityDescription_108,OBJ,Buraya çıkabilirsin.
 EntityDescription_109,OBJ,Bir sürü harap büyü tomarı. Yalnızca biri sağlam görünüyor...
 EntityDescription_110,OBJ,Bir yığın şifreli kitap.
@@ -123,7 +123,7 @@ EntityDescription_120,OBJ,Hayalî bir fayans.
 EntityDescription_121,OBJ,İlginç.
 EntityDescription_122,OBJ,Karanlıkta bir kırık.
 EntityDescription_123,OBJ,Bütünün yalnızca bir kırığı.
-EntityDescription_124,OBJ,Pek gerçek görünmüyorlar ama tadı kesinlikle gerçek. Yemek vakti.
+EntityDescription_124,OBJ,Pek gerçek görünmüyorlar ama tatları kesinlikle gerçek. Yemek vakti.
 EntityDescription_125,OBJ,Bir mabet!
 EntityDescription_126,OBJ,Norvik'in Alev Dili.
 EntityDescription_127,OBJ,"Kafesin içinde minicik, titrek bir goblin dans ediyor."
@@ -135,7 +135,7 @@ EntityDescription_132,OBJ,Bu bir kapı değil.
 EntityDescription_133,OBJ,...
 EntityDescription_134,OBJ,Bu bir anahtar.
 EntityDescription_135,OBJ,Suyun içinde bir şey var.
-EntityDescription_136,OBJ,Onlar... <i>parlıyor</i>.
+EntityDescription_136,OBJ,Bunlar... <i>parlıyor</i>.
 EntityDescription_137,OBJ,Bunu arbede sırasında düşürmüş.
 EntityDescription_138,OBJ,Garip bir şişe...
 EntityDescription_139,OBJ,Bütün kristaller parlıyor.
@@ -148,7 +148,7 @@ EntityDescription_145,OBJ,Bu fayans gevşek. Bir zula mı?
 EntityDescription_146,OBJ,Hı?
 EntityDescription_147,OBJ,Yine bu herif. Tanrılar kahretsin.
 EntityDescription_148,OBJ,Burada bir şey donmuş.
-EntityDescription_149,OBJ,Kökler kıpırdıyor. Çok hafifçe.
+EntityDescription_149,OBJ,Kökler kıpırdıyor. Belli belirsiz.
 EntityDescription_150,OBJ,"Yukarı, Alt Şehir'e."
 EntityDescription_151,OBJ,Bir salyangoz kapısı. Girmene <i>izin veriyor</i>.
 EntityDescription_152,OBJ,"Büyük bir mantar, çevresinde... birtakım meyveler büyümüş."
@@ -156,10 +156,10 @@ EntityDescription_153,OBJ,Minik bir mantar.
 EntityDescription_154,OBJ,<i>Upuzun</i> bir mantar.
 EntityDescription_155,OBJ,Sütun daha da aşağıya doğru uzanıyor.
 EntityDescription_156,OBJ,Kafes. Açabilirsin.
-EntityDescription_157,OBJ,Bir HWBT elma sandığı. Buraya akıp gelmiş olmalı.
+EntityDescription_157,OBJ,Bir HWBT elma sandığı. Suyla buraya sürüklenmiş olmalı.
 EntityDescription_158,OBJ,"Başsız, çürümekte olan bir beden. Anlaşılan bir tür druide aitmiş."
 EntityDescription_159,OBJ,Bu sarmaşıklara tırmanabilirsin.
-EntityDescription_160,OBJ,Evet. Şimdi inelim.
+EntityDescription_160,OBJ,Evet. İnelim artık.
 EntityDescription_161,OBJ,"Taze bir elma. Buraya, ta aşağıya nasıl gelmiş?"
 EntityDescription_162,OBJ,Bir kemer kesesi. Islak ve... mantarla kaplı. Harika.
 EntityDescription_163,OBJ,Önünde bir labirent...
@@ -167,7 +167,7 @@ EntityDescription_164,OBJ,Bu yol ta harabelerin içine kadar gidiyor.
 EntityDescription_165,OBJ,Burada bir sandık gömülü!
 EntityDescription_166,OBJ,Salyangoz kızartan koca bir ejderha.
 EntityDescription_167,OBJ,Kadim bir mabet. İş görür.
-EntityDescription_168,OBJ,Trolün en pahalı ganimet parçası...
+EntityDescription_168,OBJ,Trolün en pahalı ganimeti...
 EntityDescription_169,OBJ,Eski bir kalkan. <i>Gerçekten</i> eski bir kalkan.
 EntityDescription_170,OBJ,Bir ayna. Arkasında bir şey... var.
 EntityDescription_171,OBJ,Üstünde not olan bir büyü parşömeni: 'ACİL DURUMLAR İÇİN.'
@@ -184,14 +184,14 @@ EntityDescription_181,OBJ,Bunlar sahneye giden yolu kapatıyor.
 EntityDescription_182,OBJ,"[NEARLY, HER AKŞAM GİTAR ÇALIYOR.]"
 EntityDescription_183,OBJ,Goblin kımıldamıyor.
 EntityDescription_184,OBJ,Adam işin iyi tarafına bakıyor.
-EntityDescription_185,OBJ,Kadının sesi hafifçe sinirli geliyor.
+EntityDescription_185,OBJ,Kadının sesi biraz sinirli geliyor.
 EntityDescription_186,OBJ,Gururlu bir goblin.
 EntityDescription_187,OBJ,"Bir başka goblin, ikna etmeye çalışıyor."
 EntityDescription_188,OBJ,Yorgun görünen bir cüce.
 EntityDescription_189,OBJ,Bayrakla uğraşıyor gibi görünen iri yarı biri.
 EntityDescription_190,OBJ,Daha genç bir cüce. Gergin görünüyor.
 EntityDescription_191,OBJ,Azgal'dan bir hanım. Ciddi görünüyor.
-EntityDescription_192,OBJ,Boyu uzunca bir cüce. Sana bakıyor.
+EntityDescription_192,OBJ,Boyu uzunca bir cüce. Gözünü sana dikmiş.
 EntityDescription_193,OBJ,Omzunda küçük bir Azgal varmış gibi çalışıyor.
 EntityDescription_194,OBJ,Bu kayanın altında bir şey var...
 EntityDescription_195,OBJ,Eski bir kuyu.
@@ -225,13 +225,13 @@ EntityDescription_222,OBJ,Zanaatında ustalaşmış bir bahçıvan.
 EntityDescription_223,OBJ,Kaslı bir goblin.
 EntityDescription_224,OBJ,Şık giyimli bir goblin.
 EntityDescription_225,OBJ,Tüysüz bir goblin. Havalı.
-EntityDescription_226,OBJ,Kabukla ciltlenmiş kalın bir kitap. Bir türlü açamıyorsun...
-EntityDescription_227,OBJ,Bahçeden çık.
+EntityDescription_226,OBJ,Ağaç kabuğuyla ciltlenmiş kalın bir kitap. Bir türlü açamıyorsun...
+EntityDescription_227,OBJ,Bahçenin dışına.
 EntityDescription_228,OBJ,Nehre giden bir tünel.
 EntityDescription_229,OBJ,Bir kutu malzeme. Rahatça biraz alabilirsin...
 EntityDescription_230,OBJ,Orta Tolstad'a giden bir tünel.
 EntityDescription_231,OBJ,Aşağı İn'e giden bir tünel.
-EntityDescription_232,OBJ,Köşeye gizlenmiş saksıda bir mantar.
+EntityDescription_232,OBJ,"Saksıda bir mantar, köşeye gizlenmiş."
 EntityDescription_233,OBJ,"Becerikli birinin yetiştirdiği, saksıda bir mantar."
 EntityDescription_234,OBJ,<i>Bahçeyle ilgileniyorum. Öğle yemeğinden sonra dönerim. -Nessan</i>
 EntityDescription_235,OBJ,Büyük bir kutu. İçeriden bir ses geliyor.
@@ -253,21 +253,21 @@ EntityDescription_250,OBJ,Yanından geçerken gözleri seni izliyor.
 EntityDescription_251,OBJ,Sinsi bir goblin.
 EntityDescription_252,OBJ,Bir goblin gözcü.
 EntityDescription_253,OBJ,Sarışın adam binanın cephesine bakıp duruyor.
-EntityDescription_254,OBJ,Bir Urth Halkı kadını. Bu civarda ender görülen bir manzara.
+EntityDescription_254,OBJ,Urth Halkı'ndan bir kadın. Bu civarda pek rastlanmaz.
 EntityDescription_255,OBJ,Kapı kilidiyle uğraşan bir denizadamı.
 EntityDescription_256,OBJ,Yüzünde sert bir ifade olan bir goblin.
-EntityDescription_257,OBJ,Yorgun görünen bir goblin. İleri giden yolu tıkıyor.
-EntityDescription_258,OBJ,Bir tabela: 'YURT - HİZMET DIŞI.' [sic]
+EntityDescription_257,OBJ,Yorgun görünen bir goblin. Yolu tıkıyor.
+EntityDescription_258,OBJ,Bir tabela: 'YURT - HİZMET DİŞI.' [sic]
 EntityDescription_259,OBJ,Suyolu Manzarası'na giden tünel. Rıhtımların sesi öte taraftan yankılanıyor.
-EntityDescription_260,OBJ,Kapıdaki işarette 'Strokeback'in oğlu Simii' yazıyor.
+EntityDescription_260,OBJ,Kapının üzerinde 'Strokeback'in oğlu Simii' yazıyor.
 EntityDescription_261,OBJ,"Posta yuvasında 'Snell, HWBT' yazıyor."
-EntityDescription_262,OBJ,Kapıya kaba bir oyma: 'R&A'.
+EntityDescription_262,OBJ,Kapıya kabaca 'R&A' kazınmış.
 EntityDescription_263,OBJ,"Goblin Bahçesi'ne giden tünel. Ağır, boğucu bir koku var."
 EntityDescription_264,OBJ,Sarhoş Sfenks'in ana girişi.
 EntityDescription_265,OBJ,"<i>SARHOŞ SFENKS, SAAT 18:00'DE AÇILIR.</i>"
 EntityDescription_266,OBJ,Tolstad'a çıkan yol.
 EntityDescription_267,OBJ,Kıvrımlı bir patika. Er geç dışarı çıkıyor.
-EntityDescription_268,OBJ,Göze çarpan dar bir sürünme boşluğu.
+EntityDescription_268,OBJ,"Göze batan, ancak sürünerek geçilebilecek dar bir boşluk."
 EntityDescription_269,OBJ,Duvardaki güzel bir tabelada 'Thalassos Glaukodopolis' yazıyor.
 EntityDescription_270,OBJ,Kapıda 'Tadilat 4-4-26'da başlayacak.' yazıyor.
 EntityDescription_271,OBJ,"Neredeyse sapasağlam, sonsuza dek yükselen bir Sütun. Norvik'in kalbi."
@@ -292,10 +292,10 @@ EntityDescription_289,OBJ,Bir Urth heykeli. Kim bırakmış bunu buraya?
 EntityDescription_290,OBJ,İşçilerinin emeği arasında duran bir Urth heykeli.
 EntityDescription_291,OBJ,Gösterişli bir goblin.
 EntityDescription_292,OBJ,Cüce duvarı inceliyor.
-EntityDescription_293,OBJ,Yaşlı bir adam suyun kıyısında kutuları taşıyor.
-EntityDescription_294,OBJ,Adam sırılsıklam. Iliklerine kadar.
+EntityDescription_293,OBJ,Yaşlı bir adam suyun kıyısında kutu taşıyor.
+EntityDescription_294,OBJ,Adam sırılsıklam. İliklerine kadar.
 EntityDescription_295,OBJ,"[NEARLY, İKİNCİ GÜN GİTAR ÇALIYOR.]"
-EntityDescription_296,OBJ,Birkaç bozuk para. Hiç gerçekleşmeyen dilekler.
+EntityDescription_296,OBJ,Birkaç bozuk para. Hiç gerçekleşmemiş dilekler.
 EntityDescription_297,OBJ,"Hey, bu kaya... biraz gevşek."
 EntityDescription_298,OBJ,Sütun Geçidi'ne giden uzun tünel.
 EntityDescription_299,OBJ,Askanii-Reeds Ticaret Şirketi.
@@ -309,22 +309,22 @@ EntityDescription_306,OBJ,Su kenarında bir patika.
 EntityDescription_307,OBJ,Yukarı çıkıyor.
 EntityDescription_308,OBJ,Aşağı iniyor. Çok aşağı.
 EntityDescription_309,OBJ,Aşağıdaki kapı depoya açılıyor. Yalnızca Hürgezerler ve lonca işçileri girebiliyor.
-EntityDescription_310,OBJ,Bir eşya kapağı. İç tarafta bir ip var.
+EntityDescription_310,OBJ,Bir yük kapağı. İç tarafta bir ip var.
 EntityDescription_311,OBJ,'S. Yêlan ve Oğulları' yazıyor.
 EntityDescription_312,OBJ,Bir sokak tabelası. Üzerinde 'Üst: S. Manzarası - Alt: S. Rıhtımı' yazıyor.
 EntityDescription_313,OBJ,'Askanii-Reeds Ticaret Şirketi' - o meşhur Hürgezer logosuyla.
 EntityDescription_314,OBJ,Kapıda bir yuva var.
 EntityDescription_315,OBJ,Kapıdaki not: 'Gün batımında açılır.'
-EntityDescription_316,OBJ,Bir eşya kapağı.
+EntityDescription_316,OBJ,Bir yük kapağı.
 EntityDescription_317,OBJ,Bozulmuş gazlı içeceklerle dolu bir sandık. İçlerinden biri içilebilir görünüyor.
 EntityDescription_318,OBJ,Bu kapı... umut verici görünüyor.
 EntityDescription_319,OBJ,Bu çöp kutusu ses çıkarıyor. Tuhaf bir ses. Ne tuhaf.
 EntityDescription_320,OBJ,Sikke Lordu'nun arka kapısı. Heh.
 EntityDescription_321,OBJ,Rengârenk bir balina.
 EntityDescription_322,OBJ,Arkada gizli bir bölme var...
-EntityDescription_323,OBJ,Şövalye miğferi! Arta kalmış olmalı. Al.
-EntityDescription_324,OBJ,"Norvik'ten bir LR, bir kıza ait bir LR ve Sikke Lordu hakkında bir gazete kupürü."
-EntityDescription_325,OBJ,"Yukarıda, yüksekte bir sandık."
+EntityDescription_323,OBJ,Şövalye miğferi! Birinden kalmış olmalı. Al.
+EntityDescription_324,OBJ,"Norvik'in bir LR'si, bir kızın LR'si ve Sikke Lordu hakkında bir gazete kupürü."
+EntityDescription_325,OBJ,Ta yukarıda bir sandık.
 EntityDescription_326,OBJ,Çıkış yolu.
 EntityDescription_327,OBJ,Biricik Urth'a adanmış şanlı bir mabet.
 EntityDescription_328,OBJ,Yatmak için güzel bir yer. Görece tabii.
@@ -333,24 +333,24 @@ EntityDescription_330,OBJ,Resmî şehir mühürleriyle kaplı bir yığın defte
 EntityDescription_331,OBJ,Bakır bir takvim!
 EntityDescription_332,OBJ,[Demoyu oynadığın için teşekkürler!]
 EntityDescription_333,OBJ,[Demoyu oynadığın için teşekkürler! İşte küçük bir başlangıç ödülü.]
-EntityDescription_334,OBJ,Bir herif. Kararsız görünüyor.
-EntityDescription_335,OBJ,Bir herif. Kımıldamıyor.
+EntityDescription_334,OBJ,Adamın biri. Kararsız görünüyor.
+EntityDescription_335,OBJ,Adamın biri. Kımıldamıyor.
 EntityDescription_336,OBJ,Bu tünelin içinde bir kapı var.
 EntityDescription_337,OBJ,Sarmal bir merdiven. Kadim mimari.
 EntityDescription_338,OBJ,Alt Şehir'in derinliklerine inen merdivenler.
-EntityDescription_339,OBJ,Bu varile kırık bir kılıç saplanmış. Eski görünüyor.
+EntityDescription_339,OBJ,Bu fıçıya kırık bir kılıç saplanmış. Eski görünüyor.
 EntityDescription_340,OBJ,"Bu senin değil, değil mi?"
 EntityDescription_341,OBJ,Bir ceset. Bir battaniyenin altında.
 EntityDescription_342,OBJ,Yaprak dolu bir vazo. Güzel kokuyor.
 EntityDescription_343,OBJ,Bu güzel görünüyor.
 EntityDescription_344,OBJ,Bir yığın elma.
 EntityDescription_345,OBJ,Elmalarla kaplı ilahi bir mabet.
-EntityDescription_346,OBJ,"İlahi yazı, ait olmadığı yerde."
+EntityDescription_346,OBJ,"İlahi bir metin, hiç ait olmadığı bir yerde."
 EntityDescription_347,OBJ,Bir elma. Yığındakilerden daha iyi görünüyor.
 EntityDescription_348,OBJ,Çok önemli bir kâğıt parçası.
 EntityDescription_349,OBJ,Kum dolu bir sandık.
 EntityDescription_350,OBJ,Bir sepet elma. Bazıları idare eder gibi.
-EntityDescription_351,OBJ,Neredeyse boş bir kutu; yalnızca bayat bir ikram ve bir kese var.
+EntityDescription_351,OBJ,Neredeyse boş bir kutu; yalnızca bayat bir atıştırmalık ve bir kese var.
 EntityDescription_352,OBJ,'Urth'un İlahileri' yazıyor.
 EntityDescription_353,OBJ,Eyvah! Biri ölmüş!
 EntityDescription_354,OBJ,Arkan bir büyü parşömeni. Eski.
@@ -358,16 +358,16 @@ EntityDescription_355,OBJ,Bir ruhban kordonuyla bağlanmış bir tomar.
 EntityDescription_356,OBJ,Zamanı geldi. Uyanacaksın.
 EntityDescription_357,OBJ,"Biraz kırık, standart tip bir Urth Muhafızları kılıcı."
 EntityDescription_358,OBJ,Tanrılar aşkına. Burada bir sürü bayat fırın ürünü var.
-EntityDescription_359,OBJ,Silindirhane işçileri arşivlerinde defterlerden fazlasını tutmuş.
+EntityDescription_359,OBJ,Silindirhane işçileri arşivlerinde defterden fazlasını saklamış.
 EntityDescription_360,OBJ,"Dur, o...?"
-EntityDescription_361,OBJ,Düşmek için uzun bir yol. Güvenli olmalı.
+EntityDescription_361,OBJ,Buradan düşmek epey sürer. Güvenli olmalı.
 EntityDescription_362,OBJ,Dişliye bir şey yapışmış...
 EntityDescription_363,OBJ,Merdivenler. Yükselmenin en dosdoğru hâli.
-EntityDescription_364,OBJ,Suyun yakınında. Bir daha düşme.
+EntityDescription_364,OBJ,Suya yakın. Yine içine düşme.
 EntityDescription_365,OBJ,Dışarı çık.
 EntityDescription_366,OBJ,Çatıya.
-EntityDescription_367,OBJ,Bir sürü <i>İŞ YERİ GÜVENLİĞİ</i> kuralı. Sonra şöyle diyor: <i>İhlal edilirse yerel sendika temsilcinize başvurun</i>.
-EntityDescription_368,OBJ,"Bu, Silindirhane'nin geri kalanına çıkıyor olmalı."
+EntityDescription_367,OBJ,Bir sürü <i>İŞ YERİ GÜVENLİĞİ</i> kuralı. Sonra da şöyle yazıyor: <i>İhlal edilirse yerel sendika temsilcinize başvurun</i>.
+EntityDescription_368,OBJ,Burası Silindirhane'nin geri kalanına çıkıyor olmalı.
 EntityDescription_369,OBJ,Aşağı inen merdiven. Ta... Sütun Geçidi'ne kadar iniyor.
 EntityDescription_370,OBJ,Karanlık bir tünel. Uğursuz.
 EntityDescription_371,OBJ,Bir 'duvar' bu tüneli tıkıyor. Nasıl açılır?
@@ -381,26 +381,26 @@ EntityDescription_378,OBJ,Bir kutu son kullanma tarihi geçmiş iksir.
 EntityDescription_379,OBJ,Bir kutsal yazı zulası?!
 EntityDescription_380,OBJ,Bu kilitli kutunun içine bakınca... AH! HASSİKTİR!
 EntityDescription_381,OBJ,Birkaç çanta. İçlerinden biri... ilginç görünüyor.
-EntityDescription_382,OBJ,"Uzanamayacağın kadar uzakta, hem de kıl payı..."
+EntityDescription_382,OBJ,Kıl payı uzanamayacağın kadar uzakta...
 EntityDescription_383,OBJ,Elin KIL PAYI yetişmiyor.
 EntityDescription_384,OBJ,Ah... ah...!
 EntityDescription_385,OBJ,Çıkış.
-EntityDescription_386,OBJ,Eskiden müşteriler için oturma yeriymiş.
-EntityDescription_387,OBJ,Bir zamanlar porselen olan şeylerin kümeleri.
-EntityDescription_388,OBJ,Yalnızca taş taban kalmış.
+EntityDescription_386,OBJ,Eskiden müşterilerin oturduğu yermiş.
+EntityDescription_387,OBJ,Bir zamanlar porselen olan topaklar.
+EntityDescription_388,OBJ,Geriye yalnızca taş tabanı kalmış.
 EntityDescription_389,OBJ,Moloz ve is altında bir demir kapı görüyorsun.
 EntityDescription_390,OBJ,Odanın tamamen çökmemesi bir mucize.
 EntityDescription_391,OBJ,...ters çevrilmiş bir masa. Ağır görünüyor.
-EntityDescription_392,OBJ,"Kâğıt, görünüşe göre ateşe karşı zayıf."
+EntityDescription_392,OBJ,Anlaşılan kâğıdın ateşe karşı zaafı var.
 EntityDescription_393,OBJ,Resimsiz bir çerçeve.
 EntityDescription_394,OBJ,"Ah, bu da ne?"
-EntityDescription_395,OBJ,Kırık bir masa. Ya da raf? Neyse.
-EntityDescription_396,OBJ,Sırada ikinci o.
-EntityDescription_397,OBJ,"Tüylü, üstsüz bir adam inşaat alanının ortasında derin nefesler alıyor."
+EntityDescription_395,OBJ,Kırık bir masa. Yoksa raf mı? Neyse.
+EntityDescription_396,OBJ,Sıranın ikincisi.
+EntityDescription_397,OBJ,"Kıllı, üstü çıplak bir adam inşaat alanının ortasında derin derin nefes alıyor."
 EntityDescription_398,OBJ,Yaşlı kadının sesi sinirli geliyor.
-EntityDescription_399,OBJ,Kız annesini savuşturmaya çalışıyor.
+EntityDescription_399,OBJ,Kız annesini başından savmaya çalışıyor.
 EntityDescription_400,OBJ,Bu merdivenler şehrin çok altına iniyor.
-EntityDescription_401,OBJ,Sırada birinci o.
+EntityDescription_401,OBJ,Sıranın birincisi.
 EntityDescription_402,OBJ,Gergin görünüyor.
 EntityDescription_403,OBJ,"Uğursuz, demir zırhlı bir savaşçı."
 EntityDescription_404,OBJ,Zamanı geldi.
@@ -411,22 +411,22 @@ EntityDescription_408,OBJ,"Seçim çok, çok yakında."
 EntityDescription_409,OBJ,Aşağı inen bir yol. <i>Gizli</i> bir yol.
 EntityDescription_410,OBJ,Bir hava akımı mı?
 EntityDescription_411,OBJ,Norvik'in Babası Urth'un görkemli bir ahşap oyması.
-EntityDescription_412,OBJ,Bu fayans gevşek...
+EntityDescription_412,OBJ,Bu karo gevşek...
 EntityDescription_413,OBJ,Toprakta parlak bir şey görüyorsun.
 EntityDescription_414,OBJ,Üstünde not olan bir anahtar: <i>Layıksın.</i>
 EntityDescription_415,OBJ,<i>SEÇİM GÜNÜ - SIRA BURADAN BAŞLIYOR.</i>
 EntityDescription_416,OBJ,<i>BEDAVA İÇKİ - Askanii-Reeds Ticaret Şirketi sponsorluğunda.</i>
-EntityDescription_417,OBJ,Sneal önüne bir kese bırakıyor.
+EntityDescription_417,OBJ,Salyangoz önüne bir kese bırakıyor.
 EntityDescription_418,OBJ,Çok mutlu bir cüce.
 EntityDescription_419,OBJ,Balık tutma vakti.
 EntityDescription_420,OBJ,Uykusu bulaşıcı.
-EntityDescription_421,OBJ,Derin nefesler alıyor.
-EntityDescription_422,OBJ,"Yağa bulanmış iki goblin, planları konuşuyor."
+EntityDescription_421,OBJ,Derin derin nefes alıyor.
+EntityDescription_422,OBJ,"Yağa bulanmış iki goblin, planlarını konuşuyor."
 EntityDescription_423,OBJ,"Yağa bulanmış iki goblin, yağ yüzünden tartışıyor."
 EntityDescription_424,OBJ,Biraz konuşkan bir cüce.
 EntityDescription_425,OBJ,Mutlu görünüyor.
 EntityDescription_426,OBJ,Genç adam bir şeyi onarıyor.
-EntityDescription_427,OBJ,Sesi sokağın öbür ucuna kadar yankılanıyor.
+EntityDescription_427,OBJ,Sesi bütün sokakta çınlıyor.
 EntityDescription_428,OBJ,"""Evet, evet. Buradayım."""
 EntityDescription_429,OBJ,Bir fare sürüsü.
 EntityDescription_430,OBJ,Yağ dolu bir fıçı. Buradan bile kokusunu alıyorsun.
@@ -441,29 +441,29 @@ EntityDescription_438,OBJ,Evet. Bu kesinlikle bir cüce.
 EntityDescription_439,OBJ,Goblin uykuya dalıyor gibi.
 EntityDescription_440,OBJ,Sıkılmış bir goblin.
 EntityDescription_441,OBJ,Nöbet tutuyor. Ya da öyle bir şey.
-EntityDescription_442,OBJ,Sana bakıyor.
+EntityDescription_442,OBJ,Gözünü sana dikmiş.
 EntityDescription_443,OBJ,Biraz gizemli bir cüce.
 EntityDescription_444,OBJ,Sinsi görünüşlü bir cüce.
 EntityDescription_445,OBJ,"Cüppeli insan, yanından geçerken seni izliyor."
 EntityDescription_446,OBJ,İnsanlık tarihinin en işe yarar aleti.
-EntityDescription_447,OBJ,Kapıdaki küçük kapak açık. İçinden bir duman tütüyor.
+EntityDescription_447,OBJ,Kapıdaki küçük kapak açık. İçinden duman tütüyor.
 EntityDescription_448,OBJ,Çay Dükkânı'nın önünde dolanan kim?
 EntityDescription_449,OBJ,Eski bir bira fıçısı.
 EntityDescription_450,OBJ,'Boş' bir fıçı.
 EntityDescription_451,OBJ,Bir çöp kutusu. Çoğunlukla eski fanzinlerle dolu.
-EntityDescription_452,OBJ,Bir çöp kutusu. Çoğunlukla eski fanzinlerle dolu. Ve...
+EntityDescription_452,OBJ,Bir çöp kutusu. Çoğunlukla eski fanzinlerle dolu. Bir de...
 EntityDescription_453,OBJ,Boş su fıçıları.
 EntityDescription_454,OBJ,Sinsi elma.
 EntityDescription_455,OBJ,Ölüevine iniyor.
 EntityDescription_456,OBJ,Aşağıdan rutubetli bir koku geliyor.
-EntityDescription_457,OBJ,İçeride yankılar duyuyorsun. Bu yol Sütun Geçidi'ne çıkıyor.
+EntityDescription_457,OBJ,İçeriden yankılar geliyor. Bu yol Sütun Geçidi'ne çıkıyor.
 EntityDescription_458,OBJ,Sarhoş Sfenks'e inen merdivenler.
-EntityDescription_459,OBJ,Urth'un merkezi tapınağı.
+EntityDescription_459,OBJ,Urth'un merkez tapınağı.
 EntityDescription_460,OBJ,Havaya uçan çay dükkânı.
-EntityDescription_461,OBJ,Kaymakamın arka kapısı. Dar görünüyor.
+EntityDescription_461,OBJ,Kaymakam'ın arka kapısı. Dar görünüyor.
 EntityDescription_462,OBJ,Eski Muhafız Kulesi'nin girişi.
 EntityDescription_463,OBJ,Öteden tersanenin sesi geliyor.
-EntityDescription_464,OBJ,İçeride durmak bilmeyen dişli sesleri duyuyorsun.
+EntityDescription_464,OBJ,"İçeriden, durmadan dönen dişlilerin sesi geliyor."
 EntityDescription_465,OBJ,İçeride çalışan makineler var.
 EntityDescription_466,OBJ,Aşağıdaki gürültü sağır edici.
 EntityDescription_467,OBJ,Deliklere doğru giden uzun bir tünel.
@@ -471,28 +471,28 @@ EntityDescription_468,OBJ,Burada nemli küf kokusu var.
 EntityDescription_469,OBJ,Norvik'te böyle bir boru her yere çıkabilir.
 EntityDescription_470,OBJ,[Demoyu oynadığın için teşekkürler! İşte küçük bir ödül.]
 EntityDescription_471,OBJ,Bu eski vazonun içinde bir şey var...
-EntityDescription_472,OBJ,"Çiviler, sakının."
-EntityDescription_473,OBJ,Çok yukarılara yükselen bir ağaç. Doğanın gerçek gücünün gösterisi.
-EntityDescription_474,OBJ,<i>'UYUYORUM. HİZMET İÇİN GECE YARISINA DOĞRU GERİ GELİN.'</i>
+EntityDescription_472,OBJ,Çiviler düşünsün.
+EntityDescription_473,OBJ,Göklere yükselen bir ağaç. Doğanın gerçek gücünün bir göstergesi.
+EntityDescription_474,OBJ,<i>'UYUYORUM. HİZMET İÇİN GECE YARISINDAN SONRA FALAN GELİN.'</i>
 EntityDescription_475,OBJ,"Bu kulübenin içinde bir şey kıpırdıyor. Bu garip olmamalı, ama nedense öyle."
 EntityDescription_476,OBJ,Çay Dükkânı.
 EntityDescription_477,OBJ,Tolstad'ın renkli küçük bir köşesi.
 EntityDescription_478,OBJ,Toprağa gizlenmiş büyülü bir eşya var. Çok havalı.
-EntityDescription_479,OBJ,"Sarmaşmış, kadim, bir bakıma ilginç."
+EntityDescription_479,OBJ,"Otlar bürümüş, kadim, bir bakıma ilginç."
 EntityDescription_480,OBJ,Batı - Tol'un Güzergâhı. Kuzey - Darrow Evi.
 EntityDescription_481,OBJ,Parlayan büyülü harflerle 'DARROW EVİ' yazıyor.
 EntityDescription_482,OBJ,Bir bisiklet sırası. İçlerinden biri gözüne çarpıyor.
 EntityDescription_483,OBJ,Kaymakam'ın elma ağacı. Brachen cinsi.
 EntityDescription_484,OBJ,Çok güzel bir ağaç.
 EntityDescription_485,OBJ,Silindirhane bıçaklarından birine bir şey sıkışmış.
-EntityDescription_486,OBJ,Bir sokak tabelası. Ona bakabilir misin?
-EntityDescription_487,OBJ,Hayalet harfler şunu yazıyor: 'Sütun Geçidi'.
+EntityDescription_486,OBJ,Bir sokak tabelası. Bakabilirsin herhalde?
+EntityDescription_487,OBJ,Hayaletimsi harflerle 'Sütun Geçidi' yazıyor.
 EntityDescription_488,OBJ,Tabelada elinde bir kadeh şarap tutan bir Sfenks resmedilmiş.
-EntityDescription_489,OBJ,Kaba harfler şunu yazıyor: <i>LEYDİMİZİN DAİRELERİ</i>.
+EntityDescription_489,OBJ,Kaba harflerle <i>LEYDİMİZİN DAİRELERİ</i> yazıyor.
 EntityDescription_490,OBJ,"'VISKEN'İN ÖLÜEVİ' yazıyor, ama '& DİŞÇİLİK' kısmı kazınmış."
 EntityDescription_491,OBJ,Goblin duvar sanatı.
-EntityDescription_492,OBJ,"Duvara çivilenmiş eski, solmuş afişler. Okunmuyorlar."
-EntityDescription_493,OBJ,Gerçekten okunabilir afişler. Yine de epey eski.
+EntityDescription_492,OBJ,"Duvara çivilenmiş eski, solmuş afişler. Okunacak gibi değiller."
+EntityDescription_493,OBJ,Bunlar okunabiliyor işte. Yine de biraz eski afişler.
 EntityDescription_494,OBJ,Bir çanta. Yağlı görünüyor.
 EntityDescription_495,OBJ,Gizlenmiş bir kuş yuvası. Askanii martıları olabilir mi?
 EntityDescription_496,OBJ,Bu kovayı kim bırakmış buraya?
@@ -501,11 +501,11 @@ EntityDescription_498,OBJ,"Pankartta şöyle yazıyor: ""<b>Özerk İnşaat A.Ş
 EntityDescription_499,OBJ,Çatı kiremitlerinin arasına sıkıştırılmış bir mektup.
 EntityDescription_500,OBJ,Bir çuval dolusu... çimento mu? İçinde başka bir şey de var.
 EntityDescription_501,OBJ,Bu sandığın içinde bir şey var...
-EntityDescription_502,OBJ,Gerçekten kadim bir tarih parçası - bahçe süsü olarak bir köşeye dayanmış.
-EntityDescription_503,OBJ,"Bu, tilki ve/veya ekşi üzüm türünden bir durum gibi."
+EntityDescription_502,OBJ,Gerçekten kadim bir tarih parçası - bahçe süsü niyetine dikilmiş.
+EntityDescription_503,OBJ,Tam bir tilki ve/veya üzüm vakası gibi duruyor.
 EntityDescription_504,OBJ,Şunun içinde parlak bir şey var...
 EntityDescription_505,OBJ,"Çuvaldaki etikette şöyle yazıyor: ""<b>Özerk İnşaat A.Ş.</b> - 11 SSÇ'den beri Usta Görünmez İşgücü."""
-EntityDescription_506,OBJ,Taze elmalar. Çoğu.
+EntityDescription_506,OBJ,Taze elmalar. Yani çoğu.
 EntityDescription_507,OBJ,Sevimli kedi heykeli. Ama... parlayan bir gözü mü var?
 EntityDescription_508,OBJ,Bunu oraya kim koymuş?
 EntityDescription_509,OBJ,Hm...?
@@ -519,7 +519,7 @@ EntityDescription_516,OBJ,Biri. Yüzü gizli.
 EntityDescription_517,OBJ,Bir cep saati. Seninki mi?
 EntityDescription_518,OBJ,Neredeyse bütün bir kılıç.
 EntityDescription_519,OBJ,Hayır. Okunacak çok şey var.
-EntityDescription_520,OBJ,Bir gün senin de kaderin bu.
+EntityDescription_520,OBJ,Bir gün senin de sonun bu olacak.
 EntityDescription_521,OBJ,Garip taşlarla dolu bir kazan.
 EntityDescription_522,OBJ,Garip taşlarla dolu bir fıçı.
 EntityDescription_523,OBJ,Hüzünlü bir manzara.
@@ -646,7 +646,7 @@ EntityName_94,,Yığından...
 EntityName_95,,
 EntityName_96,,Akyele Takvimi
 EntityName_97,,Sorular
-EntityName_98,,Yaratık Ağzı
+EntityName_98,,Yaratığın Ağzı
 EntityName_99,,Gizem Kapısı
 EntityName_100,,Taşlaşmış Büyücü
 EntityName_101,,Taklitçi Olmayan Tabela
@@ -687,7 +687,7 @@ EntityName_135,,Yarımküre
 EntityName_136,,Eski Kuyu
 EntityName_137,,Yolu Kapatan Fıçılar
 EntityName_138,,Müzik Kutusu
-EntityName_139,,Bağış Kasesi
+EntityName_139,,Bağış Kâsesi
 EntityName_140,,İçinden Ritmik Bir Güm Güm Sesi Gelen Kasa
 EntityName_141,,Mürekkep Kartuşları
 EntityName_142,,Bozuk Cep Bisikletleri

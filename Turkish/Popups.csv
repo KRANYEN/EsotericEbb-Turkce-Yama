@@ -3,17 +3,17 @@ Popup_0,WIS,...
 Popup_1,Pinja,<i>O buradaydı.</i>
 Popup_2,Akzel,"""<i>Dev gökyüzü yere çökerken...</i>"""
 Popup_3,Moongore,"""<b>Dur</b>."""
-Popup_4,WIS,Hm. Burada bir şey ters.
+Popup_4,WIS,Hm. Burada bir terslik var.
 Popup_5,DEX,Goblinler doğudaki tüneli geri alıyor. Aşağısı çok <i>sıcak</i> olmuş.
 Popup_6,STR,Varlığını hissediyorsun.
 Popup_7,STR,Bir tanrı daha. Ama gözünde bir şey var...
 Popup_8,STR,Sapkın bir inancın sunağı. Kutsa onu!
 Popup_9,STR,Halkının dinlenme yeri.
 Popup_10,STR,Ne çok Urth Halkı. Ne çok acı.
-Popup_11,STR,"Kızıl bir ejderha, insanlığın büyüklüğü karşısında yıkılmış."
+Popup_11,STR,"Kızıl bir ejderha, insanlığın büyüklüğüne yenik düşmüş."
 Popup_12,CON,Uçurum ruhunu yutacak.
 Popup_13,INT,Bu engin bilgi yığını...
-Popup_14,WIS,Yol aniden bitiyor. Neredeyse gerçek görünmüyor.
+Popup_14,WIS,Yol aniden bitiyor. Sanki gerçek değil gibi.
 Popup_15,DEX,Şapşal görünüşlü bir kedi.
 Popup_16,WIS,Buradan tüm araziyi görebiliyorsun.
 Popup_17,DEX,Bu koridor son derece uğursuz.
@@ -26,8 +26,8 @@ Popup_23,CON,Ne. Çok. Yemek.
 Popup_24,INT,Burası Suyolu'nun altındaki lağımlar.
 Popup_25,CON,"Dikkat, ÇITIRTI."
 Popup_26,DEX,Lütfen gerçek insan kafataslarına basma.
-Popup_27,DEX,"Zindan, Tolstad'ın batı kısmının çok içlerine kadar sürüyor."
-Popup_28,WIS,Tam elma değil. Elma <i>fikri</i>.
+Popup_27,DEX,"Zindan, Tolstad'ın batısında çok uzaklara dek uzanıyor."
+Popup_28,WIS,Tam olarak elma değil. Elma <i>fikri</i>.
 Popup_29,WIS,Onu karanlıkta görüyorsun - son evlat.
 Popup_30,INT,Toulin'catl'ın sahte bir görüntüsü. Bir anı.
 Popup_31,CON,HİÇBİR YERE açılan bir kapı.
@@ -35,20 +35,20 @@ Popup_32,DEX,Suyolu'ndaki çana benziyor.
 Popup_33,STR,O burada.
 Popup_34,INT,Başlangıca. Bunların hepsi sadece bir anı mı?
 Popup_35,CHA,Şu gösterişli kırmızı kayalıklar. Ya da bir tür taklit.
-Popup_36,DEX,"Evet, bu mil mil sürüyor."
-Popup_37,CHA,Arkada hiçbir şey bulamayacaksın.
+Popup_36,DEX,"Evet, burası millerce uzanıyor."
+Popup_37,CHA,Arka tarafta bir şey bulamazsın.
 Popup_38,WIS,Bu yönde yalnızca engin bir boşluk var.
-Popup_39,STR,"Norvik'ten parçalar, daha uzağa saçılmış - burada da."
+Popup_39,STR,"Norvik'in parçaları, daha da uzağa saçılmış - buraya da."
 Popup_40,CON,Gah!
-Popup_41,INT,Bu maddi değil.
-Popup_42,DEX,"Ezoterik olan, bu dairelerden birini gerçekten de çalmış. Lanet olsun."
+Popup_41,INT,Bu maddesel değil.
+Popup_42,DEX,"Ezoterik, resmen bu dairelerden birini çalmış. Vay anasını."
 Popup_43,WIS,Burası araf. <i>Öte</i>.
-Popup_44,CON,BU YERDEN KORK. ÇABUCAK AYRIL.
+Popup_44,CON,BURADAN KORK. HEMEN UZAKLAŞ.
 Popup_45,STR,Bir ejderhanın zihninin kalbinde bir yer.
 Popup_46,CON,HEIRWATH. İLK KONUK.
-Popup_47,INT,Jor'un Canavarları'nı ilk kıran ejder soyuydu.
+Popup_47,INT,Jor'un Canavarları'nı ilk dize getiren ejder soyuydu.
 Popup_48,DEX,Hı. Bir tür turnuvaya benziyor. Eğlenceli.
-Popup_49,CHA,"Ah, bu salyangozların ne tuhaf ozansı saçmalıklar uydurduğunu duymak var ya..."
+Popup_49,CHA,"Ah, bu salyangozların ne tuhaf ozan saçmalıkları uydurduğunu duymak vardı..."
 Popup_50,WIS,<i>Sic semper tyrannis.</i>
 Popup_51,STR,Evin.
 Popup_52,WIS,Illym Ormanı.
@@ -67,23 +67,23 @@ Popup_64,STR,Bu herif... bir türlü kımıldamıyor!
 Popup_65,DEX,"Hey, buradan yürüyebilirsin!"
 Popup_66,INT,Toulin'catl harabeleri.
 Popup_67,DEX,"Vay anasını, ne yükseklik."
-Popup_68,CON,Midenin içi çalkalanıyor.
+Popup_68,CON,Miden çalkalanıyor.
 Popup_69,DEX,"Trol, Altkıyı'dan bir tüccarı soymuş olmalı."
-Popup_70,WIS,Salyangozların büyük zihinleri- otlar basmış. Unutulmuş.
-Popup_71,STR,Kıyı'daki herhangi bir adamdan daha yaşlı bir mabet.
+Popup_70,WIS,Salyangozların büyük dehaları- üstlerini ot bürümüş. Unutulmuşlar.
+Popup_71,STR,Kıyı'da yaşayan her adamdan daha yaşlı bir mabet.
 Popup_72,STR,Ne ilahi bir manzara.
 Popup_73,CHA,Bir arşive benziyor.
 Popup_74,DEX,"Çerçeveli bir makale, başlığı: 'Octavio Durelius, Suyolu Kahramanı!'"
-Popup_75,INT,En egzotik çeşitlerden baharatlar ve çıkarılmış özsular.
+Popup_75,INT,En egzotik türlerden baharatlar ve özütler.
 Popup_76,DEX,<i>Özgür Şehirler. Demokrasi. Refah.</i>
-Popup_77,CHA,Bu halı sahte bir Frukk Framm. Ne yüzsüzce.
+Popup_77,CHA,Bu halı sahte bir Frukk Framm. Ne yüzsüzlük.
 Popup_78,INT,Arkanist teknolojisi. İnanılmaz makineler.
 Popup_79,STR,Görkemli bir giriş - ya da çıkış.
 Popup_80,INT,Bir hoparlör. Duvarların içinden hatlar geçiyor olmalı.
 Popup_81,STR,Goblin sana ters ters bakıyor. Kaslarıyla.
 Popup_82,INT,Hiç de küçük olmayan bir diktatör.
 Popup_83,INT,Visken'in Ölüevi bu duvarların içinde olmalı. Biraz daha yukarıda.
-Popup_84,CON,Midenin içi düğümleniyor. Onun yanılsamasına dikkat.
+Popup_84,CON,Miden düğümleniyor. Onun yanılsamasına dikkat.
 Popup_85,STR,<i>Modern bir ejderhanın</i> tahtı.
 Popup_86,CHA,Bizzat ejderha.
 Popup_87,WIS,Burada iğrenç bir şey mayalanıyor.
@@ -98,10 +98,10 @@ Popup_95,INT,Görsel propaganda.
 Popup_96,CON,Makine inliyor.
 Popup_97,STR,Oraya pek sığmıyorsun.
 Popup_98,STR,Goblinin düzenliliği neredeyse ilahi.
-Popup_99,DEX,Duvarda kendi fotoğrafı olacak türden biri kesinlikle.
+Popup_99,DEX,Tam da duvarına kendi fotoğrafını asacak tip.
 Popup_100,CON,Aile.
 Popup_101,DEX,Ah... Bagatelle! Demek goblinin <i>biraz</i> zevki varmış.
-Popup_102,CON,Rahatlamaya ihtiyacın yok.
+Popup_102,CON,Tuvalet ihtiyacın yok.
 Popup_103,WIS,"Neredeyse ölü, ama henüz değil."
 Popup_104,INT,<i>Fordnip Birliği'nden</i> bilimsel bir takdirname.
 Popup_105,STR,Duvarda çocuk çizimleri.
@@ -130,49 +130,49 @@ Popup_127,STR,Dua etmen gerek.
 Popup_128,WIS,Mühürlü bir vazo. Üzerinde 'organ imhası' yazıyor.
 Popup_129,INT,Buranın havası serin. Ezoterik bir etki.
 Popup_130,STR,ÖLÜMÜN bittiği bir yer.
-Popup_131,DEX,İthal mallar. Alıcı 'HWBT' olarak işaretlenmiş.
+Popup_131,DEX,İthal mallar. Alıcı hanesinde 'HWBT' yazıyor.
 Popup_132,STR,Koca bir elma dağı.
 Popup_133,WIS,Bunun etiketi 'ÇEŞİTLİ'.
-Popup_134,INT,Parlak bir cam. Çok yaygın bir büyülü eşya.
+Popup_134,INT,Bir parıltı camı. Çok yaygın bir büyülü eşya.
 Popup_135,OBJ,Kapı sürgülü. Buradan girilmez.
-Popup_136,STR,"Makinenin içinde bir tür tanrı var, kesinlikle."
+Popup_136,STR,Makinenin içinde muhakkak bir tür tanrı var.
 Popup_137,OBJ,"""O <i>orospu çocuğu</i>. Arkada koca bir HAZİNE YIĞINI var!"""
-Popup_138,STR,"Üçlü D. Adam, efsane, öfkeli-delikanlı."
+Popup_138,STR,"Üçlü D. Adam, efsane, deli-mi-deli-delikanlı."
 Popup_139,OBJ,"""Dur bir dakika... bu tünel ÇAY DÜKKÂNI'na mı bağlanıyor?"""
 Popup_140,STR,Ejder Katili! Ne büyük bir sanat eseri.
 Popup_141,DEX,"Şöyle yazıyor: <i>Joanna, CEO. Maior quam ullus rex.</i>"
-Popup_142,INT,Vourgeni'ye ait bir hava bağlayıcısı gibi. Muhtemelen sahte.
+Popup_142,INT,Vourgeni yapımı bir hava bağlayıcıya benziyor. Muhtemelen sahte.
 Popup_143,CON,Onlarca yıl önce çökmüş.
 Popup_144,CON,Leş gibi kokuyor.
-Popup_145,WIS,Bu koltukları bir zamanlar kahkaha ve tartışma doldururdu.
+Popup_145,WIS,"Bu koltuklar bir zamanlar kahkahalarla, tartışmalarla dolardı."
 Popup_146,STR,Ne <i>yıkım</i>...
 Popup_147,DEX,Bu lanet yer nasıl hâlâ ayakta?
-Popup_148,STR,"'Geçen herkes benimdir, ben alıkoyarım.'"
+Popup_148,STR,"'Buradan geçen herkes benimdir, bende kalır.'"
 Popup_149,WIS,Zaman her şeyi geri alır.
 Popup_150,DEX,Suyolu'na açılan pencere.
 Popup_151,STR,Sana bakıyor.
 Popup_152,STR,Tanrını burada bulamazsın.
 Popup_153,WIS,Azgal'ın yeşil sancağı altında çalışan adamlar.
-Popup_154,DEX,Hizmetkârlar. Darrow'un ne kadar göt herif olduğunu konuştuklarını duyuyorsun.
+Popup_154,DEX,Hizmetkârlar. Darrow'un ne göt bir herif olduğundan bahsettiklerini duyuyorsun.
 Popup_155,Akzel,"""Keyfine bak, Romulus! Artıkları sonra alırsın...!"""
 Popup_156,Alfoz,"""Çekici kap! YEŞİL BİR KIYI için! <shake>AZGALCILIK ÇOK YAŞA</shake>!"""
 Popup_157,Brr,"""<i>Bi-sik-let...?</i>"""
 Popup_158,Frey,"""Hayır! Olmaz. Asla olmaz, <i>baba</i>!"""
 Popup_159,Meri,"""Ah, seçimler! Ne <shake>SEVİNDİRİCİ</shake>!"""
-Popup_160,Nearly,"""<i>Kuşatılmış, o beni yine geri bastırıyor...</i>"""
+Popup_160,Nearly,"""<i>Kuşatılmışım çepeçevre, o yine bastırıyor beni yere...</i>"""
 Popup_161,Viira,Ork seni büyük bir ilgiyle inceliyor.
 Popup_162,Kull,"""<i>Terve.</i>"""
 Popup_163,CON,Bunun için yürek lazım.
-Popup_164,WIS,"Daireyi buradan, nehrin karşısında görebiliyorsun."
-Popup_165,STR,Cüce ve Urth Halkı - birlikte.
+Popup_164,WIS,Nehrin karşısındaki daire buradan görünüyor.
+Popup_165,STR,Cüceler ve Urth Halkı - birlikte.
 Popup_166,STR,<b>URTH.</b>
 Popup_167,DEX,"Ah, hayır, hayır, hayır...! <shake>KAYMA</shake>!"
 Popup_168,STR,Kutsal nehir kızıl kayalara karşı savaşıyor.
 Popup_169,INT,Burada yağmur suyunu durduran ezoterik bir etki var.
 Popup_170,INT,Bu yürüyüş yolu Güvenlik Konseyi'nin '22 Standartları'na uymuyor.
-Popup_171,CON,Goblin Bahçesi önde. Hissediyorsun.
+Popup_171,CON,Goblin Bahçesi ileride. Hissediyorsun.
 Popup_172,WIS,Doğa çatlaklardan sızıyor.
-Popup_173,DEX,Ne sinsi bir merdiven. Güzel buluş.
+Popup_173,DEX,Epey sinsi bir merdiven. İyi buldun.
 Popup_174,DEX,Sıcacık bir köşe.
 Popup_175,INT,Bu korkuluklar Güvenlik Konseyi'nin '22 Standartları'na uygun.
 Popup_176,OBJ,Goblin sana sırıtıyor.
@@ -183,33 +183,33 @@ Popup_180,STR,Henüz değil.
 Popup_181,OBJ,"""Garip. Araba delik sığmaz. Kötü delik?"""
 Popup_182,OBJ,"""Olmaz. Bu taraftan yardım edemem."""
 Popup_183,INT,Son derece ezoterik.
-Popup_184,CON,Korkunç bir karardan sonra çabalıyorlar. Ne tanıdık.
+Popup_184,CON,Berbat bir kararın ardından bocalıyorlar. Ne tanıdık.
 Popup_185,DEX,Biraz ganimet bul!
 Popup_186,STR,Bu kesinlikle yasa dışı.
 Popup_187,OBJ,"""Gah!"""
 Popup_188,STR,"Urth adına, bu arabayı merdivenlerden nasıl indirmişler?"
 Popup_189,CON,Çağlar boyunca aşınmış.
 Popup_190,DEX,Aşağısı çok derin.
-Popup_191,CHA,Senin gibi birine yakışır bir tiyatro: bir gösteri sanatçısı.
+Popup_191,CHA,Senin gibi bir gösteri sanatçısına yaraşır bir tiyatro.
 Popup_192,STR,Bu taşlar ruhundan daha yaşlı.
 Popup_193,WIS,İçeride konuşma sesleri. Bir tartışma mı?
 Popup_194,OBJ,""""""
-Popup_195,STR,Bu merdivenler tuhaf hissettiriyor.
+Popup_195,STR,Bu merdivenlerde bir tuhaflık var.
 Popup_196,INT,Bu duvarlar sağlam cüce mimarisi. Modern. Savaşın son dönemi.
 Popup_197,WIS,Bu geçitten ağır bir koku yayılıyor. Mantar mı?
-Popup_198,CON,Kötü. Ama düşmanca değil. Dikkat.
-Popup_199,DEX,Sırt kaygan. Dikkat!
-Popup_200,OBJ,"""Rıhtım işçileri mi? Evet, bedava içki uygun olur."""
+Popup_198,CON,Kötü. Ama düşman değil. Dikkat.
+Popup_199,DEX,Tepenin sırtı kaygan. Dikkat!
+Popup_200,OBJ,"""Rıhtım işçileri mi? Evet, bedava içki sorun olmaz."""
 Popup_201,DEX,Defol buradan!
 Popup_202,WIS,Kökler hayal edebileceğinden daha derine iniyor...
 Popup_203,WIS,Bunun için özür dilemelisin.
-Popup_204,CHA,Bu sana yakışmaz. Yoluna dön.
+Popup_204,CHA,Bu sana yakışmaz. Asıl işine dön.
 Popup_205,OBJ,"""Bahçeye hoş geldin..."""
 Popup_206,CON,Kusacaksın.
 Popup_207,CON,Atlarsan ne olur?
 Popup_208,STR,Yarıyol Köprüsü. Saray'a ve güney Norvik'in geri kalanına bağlanıyor.
-Popup_209,INT,Bu yol orta Tolstad'a çıkıyor. Orada işin yok.
-Popup_210,STR,Bu yapıları onarmak için gereken ne fon var ne de odak.
+Popup_209,INT,Bu yol Tolstad'ın merkezine çıkıyor. Orada işin yok.
+Popup_210,STR,Bu yapıları onarmak için gereken ne ödenek var ne de ilgi.
 Popup_211,STR,Norvik'teki Büyük Tünek.
 Popup_212,DEX,Eski bir rejimin eski simgesi.
 Popup_213,CON,İkiye bölünmüş cüce taşı. <b>Saf şiddet</b>.
@@ -238,11 +238,11 @@ Popup_235,CON,Bir sandığın dibine tekme atıyorsun. Ayağın acıyor.
 Popup_236,INT,Burada hiçbir şey yok. Vakit kaybetme.
 Popup_237,CON,Bu çamurlu sıvıları tüketme.
 Popup_238,WIS,TEST POPUP! WISDOM!
-Popup_239,CON,Bir gün kaderin.
+Popup_239,CON,Bir gün senin kaderin de bu.
 Popup_240,CHA,Eminim bu bir zamanlar eğlenceli biriydi.
 Popup_241,INT,Şişeler ve aletler odaya saçılmış.
 Popup_242,INT,Bu taş levha masaya dönüştürülmüş. Yaratıcı.
 Popup_243,CON,Şişelerden içebilirsin. İçmemelisin.
 Popup_244,STR,Sert bir bakış altında ilahi koruma.
 Popup_245,STR,Boş kap yığınları. Onları kolayca oynatabilirsin. Belki.
-Popup_246,CHA,Hayır. Burada hiç insan yok.
+Popup_246,CHA,Yok. Burada kimsecikler yok.
